@@ -830,6 +830,7 @@ function TabooQuickSetup({ gameId }: { gameId: string }) {
 
 function MostLikelyQuickSetup({ gameId }: { gameId: string }) {
   const accent = getGame(gameId)?.accent ?? color.gameMostLikely;
+  const { t } = useT();
   const { setup, validation, persistPlayers, patchOptions } = useMostLikelySetup();
   const { startSession, clearError } = useMostLikelySession();
   const { settings } = useSettings();
@@ -865,7 +866,7 @@ function MostLikelyQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Who's Most Likely To"
+      title={t('mostLikely.name')}
       subtitle="Everyone points at once. Names are optional."
       canStart={canStart}
       footerNote={startNote(canStart, cardCount)}

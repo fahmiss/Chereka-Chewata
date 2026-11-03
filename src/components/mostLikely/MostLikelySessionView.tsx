@@ -19,6 +19,7 @@ import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { ResultHero } from '../session/ResultHero';
 import { ResultActions } from '../session/ResultActions';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameMostLikely;
 
@@ -57,6 +58,7 @@ function stageFor(phase: MostLikelySession['phase']): string {
 /** The prompt stays visible through discussion, when the room still needs it. */
 function PromptCard({ session }: { session: MostLikelySession }) {
   const { dispatch, clearSession } = useMostLikelySession();
+  const { t, uiFont } = useT();
   const prompt = currentPrompt(session);
   const enter = useEnterAnimation(1, 16);
   const phase = session.phase;
@@ -68,15 +70,15 @@ function PromptCard({ session }: { session: MostLikelySession }) {
     <SessionShell
       eyebrow={
         pointed
-          ? 'Fingers up'
-          : `Prompt ${session.index + 1} · ${remaining} left`
+          ? t('mostLikely.fingersUp')
+          : t('mostLikely.promptProgress', { n: session.index + 1, remaining })
       }
       stage={stageFor(phase)}
       stages={STAGES}
       accent={ACCENT}
       scrollable
       centerContent
-      instruction={pointed ? 'Argue it out. No official winner needed.' : 'Read aloud, then count down and point together.'}
+      instruction={pointed ? t('mostLikely.discussInstruction') : t('mostLikely.readInstruction')}
       onEndGame={() => endGame(clearSession)}
       // Prompt and discussion keep matching action slots, so the card does not
       // jump when everyone starts arguing.
@@ -84,13 +86,13 @@ function PromptCard({ session }: { session: MostLikelySession }) {
         <>
           <PrimaryButton
             label={
-              pointed ? (last ? 'Finish session' : 'Next prompt') : 'Start countdown'
+              pointed ? (last ? t('mostLikely.finishSession') : t('mostLikely.nextPrompt')) : t('mostLikely.startCountdown')
             }
             icon={pointed ? 'chevronRight' : 'users'}
             onPress={() => (pointed ? dispatch.nextPrompt() : dispatch.beginCountdown())}
           />
           <SecondaryButton
-            label="Skip prompt"
+            label={t('mostLikely.skipPrompt')}
             onPress={() => dispatch.skipPrompt()}
           />
           {prompt ? (
@@ -105,7 +107,9 @@ function PromptCard({ session }: { session: MostLikelySession }) {
     >
       <Animated.View style={[styles.body, enter]}>
         <Surface accent={ACCENT} active contentStyle={styles.promptCard}>
-          <Text style={styles.leadIn}>Who’s most likely to…</Text>
+          {session.contentLanguage === 'en' ? (
+            <Text style={[styles.leadIn, uiFont ? { fontFamily: uiFont } : null]}>{t('mostLikely.leadIn')}</Text>
+          ) : null}
           <Text
             style={[
               styles.promptText,
@@ -129,6 +133,7 @@ function PromptCard({ session }: { session: MostLikelySession }) {
 }
 
 function CountdownBeat({ value }: { value: 3 | 2 | 1 | 0 }) {
+  const { t, uiFont } = useT();
   const enter = useEnterAnimation(0, value === 0 ? 18 : 10);
   const pointNow = value === 0;
 
@@ -136,26 +141,29 @@ function CountdownBeat({ value }: { value: 3 | 2 | 1 | 0 }) {
     <Animated.View style={[styles.countdownBody, enter]}>
       <View style={[styles.countdownHalo, glow(ACCENT, 0.48, 38)]}>
         <View style={styles.countdownCore}>
-          <Text style={[styles.countdownValue, pointNow && styles.pointValue]}>
-            {pointNow ? 'POINT!' : value}
+          <Text style={[styles.countdownValue, pointNow && styles.pointValue, pointNow && uiFont ? { fontFamily: uiFont } : null]}>
+            {pointNow ? t('mostLikely.point') : value}
           </Text>
         </View>
       </View>
-      <Text style={[type.eyebrow, styles.countdownInstruction]}>
-        {pointNow ? 'EVERYONE POINTS NOW' : 'GET READY'}
+      <Text style={[type.eyebrow, styles.countdownInstruction, uiFont ? { fontFamily: uiFont } : null]}>
+        {pointNow ? t('mostLikely.everyonePoints') : t('mostLikely.getReady')}
       </Text>
-      <Text style={[type.body, styles.countdownHint]}>
-        {pointNow ? 'Hold your choice.' : 'Choose one person. Reveal together.'}
+      <Text style={[type.body, styles.countdownHint, uiFont ? { fontFamily: uiFont } : null]}>
+        {pointNow ? t('mostLikely.holdChoice') : t('mostLikely.chooseTogether')}
       </Text>
     </Animated.View>
   );
 }
 
 function CountdownPrompt({ session }: { session: MostLikelySession }) {
+  const { t, uiFont } = useT();
   const prompt = currentPrompt(session);
   return (
     <Surface accent={ACCENT} active contentStyle={styles.countdownPrompt}>
-      <Text style={[styles.leadIn, styles.countdownLeadIn]}>Who’s most likely to…</Text>
+      {session.contentLanguage === 'en' ? (
+        <Text style={[styles.leadIn, styles.countdownLeadIn, uiFont ? { fontFamily: uiFont } : null]}>{t('mostLikely.leadIn')}</Text>
+      ) : null}
       <Text
         style={[
           styles.countdownPromptText,
@@ -177,6 +185,7 @@ function CountdownPrompt({ session }: { session: MostLikelySession }) {
 
 function CountdownPhase({ session }: { session: MostLikelySession }) {
   const { dispatch, clearSession } = useMostLikelySession();
+  const { t } = useT();
   const value = session.countdownValue ?? 3;
   const playCount = useSoundEffect(COUNT_SOUND, SOUND_VOLUME.cue);
   const playPoint = useSoundEffect(POINT_SOUND, SOUND_VOLUME.result);
@@ -195,7 +204,7 @@ function CountdownPhase({ session }: { session: MostLikelySession }) {
 
   return (
     <SessionShell
-      eyebrow={value === 0 ? 'Point now' : 'Point together'}
+      eyebrow={value === 0 ? t('mostLikely.pointNow') : t('mostLikely.pointTogether')}
       scrollable
       centerContent
       stage="point"
@@ -213,10 +222,16 @@ function CountdownPhase({ session }: { session: MostLikelySession }) {
 
 function EndedPhase({ session }: { session: MostLikelySession }) {
   const { dispatch, clearSession } = useMostLikelySession();
+  const { t, uiFont } = useT();
+  const detail = session.playedCount === 0
+    ? t('mostLikely.summaryEmpty')
+    : session.playedCount === 1
+      ? t('mostLikely.summaryOne')
+      : t('mostLikely.summaryMany', { n: session.playedCount });
 
   return (
     <SessionShell
-      eyebrow="Session"
+      eyebrow={t('mostLikely.session')}
       scrollable
       centerContent
       stage={stageFor(session.phase)}
@@ -227,7 +242,7 @@ function EndedPhase({ session }: { session: MostLikelySession }) {
       }
     >
       <View style={styles.ended}>
-        <ResultHero scene="celebrate" accent={ACCENT} title="That’s a wrap" detail={session.playedCount ? `${session.playedCount} prompt${session.playedCount === 1 ? '' : 's'} completed together. Everyone’s picks are part of the fun.` : 'No prompts completed this session. Try a fresh set together.'} />
+        <ResultHero scene="celebrate" accent={ACCENT} title={t('mostLikely.wrap')} detail={detail} uiFont={uiFont} />
       </View>
     </SessionShell>
   );

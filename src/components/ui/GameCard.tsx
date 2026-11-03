@@ -59,6 +59,8 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
     ? t('liar.name')
     : game.id === 'taboo'
       ? t('taboo.name')
+      : game.id === 'most_likely'
+        ? t('mostLikely.name')
       : game.name;
   const tagline = game.id === 'impostor'
     ? t('impostor.tagline')
@@ -66,6 +68,8 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
       ? t('liar.tagline')
       : game.id === 'taboo'
         ? t('taboo.tagline')
+        : game.id === 'most_likely'
+          ? t('mostLikely.tagline')
       : game.tagline;
   const playerCountLabel =
     game.id === 'impostor'
@@ -74,6 +78,8 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
         ? t('liar.players')
         : game.id === 'taboo'
           ? t('taboo.players')
+          : game.id === 'most_likely'
+            ? t('mostLikely.players')
         : game.playerCountLabel;
   const sessionLengthLabel =
     game.id === 'impostor'
@@ -82,6 +88,8 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
         ? t('liar.duration')
         : game.id === 'taboo'
           ? t('taboo.duration')
+          : game.id === 'most_likely'
+            ? t('mostLikely.duration')
         : game.sessionLengthLabel;
 
   // Half cards have ~150pt for both chips; the icons already say "players"
@@ -135,7 +143,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
               style={[
                 styles.title,
                 wide ? styles.wideTitle : styles.halfTitle,
-                (game.id === 'whos_the_liar' || game.id === 'taboo') && uiFont ? { fontFamily: uiFont } : null,
+                (game.id === 'whos_the_liar' || game.id === 'taboo' || game.id === 'most_likely') && uiFont ? { fontFamily: uiFont } : null,
               ]}
               numberOfLines={2}
               adjustsFontSizeToFit

@@ -59,6 +59,8 @@ export default function GameDetailsScreen() {
     ? t('liar.name')
     : game.id === 'taboo'
       ? t('taboo.name')
+      : game.id === 'most_likely'
+        ? t('mostLikely.name')
       : game.name;
   const tagline = game.id === 'impostor'
     ? t('impostor.tagline')
@@ -66,6 +68,8 @@ export default function GameDetailsScreen() {
       ? t('liar.tagline')
       : game.id === 'taboo'
         ? t('taboo.tagline')
+        : game.id === 'most_likely'
+          ? t('mostLikely.tagline')
       : game.tagline;
   const playerCountLabel = game.id === 'impostor'
     ? t('impostor.players')
@@ -73,6 +77,8 @@ export default function GameDetailsScreen() {
       ? t('liar.players')
       : game.id === 'taboo'
         ? t('taboo.players')
+        : game.id === 'most_likely'
+          ? t('mostLikely.players')
       : game.playerCountLabel;
   const sessionLengthLabel = game.id === 'impostor'
     ? t('impostor.duration')
@@ -80,6 +86,8 @@ export default function GameDetailsScreen() {
       ? t('liar.duration')
       : game.id === 'taboo'
         ? t('taboo.duration')
+        : game.id === 'most_likely'
+          ? t('mostLikely.duration')
       : game.sessionLengthLabel;
   const ground = mix(color.background, game.accent, 0.14);
   const returnToGames = () => {
@@ -100,7 +108,7 @@ export default function GameDetailsScreen() {
 
         <Animated.View style={[styles.intro, enter]}>
           <Text
-            style={[styles.title, (game.id === 'whos_the_liar' || game.id === 'taboo') && uiFont ? { fontFamily: uiFont } : null]}
+            style={[styles.title, (game.id === 'whos_the_liar' || game.id === 'taboo' || game.id === 'most_likely') && uiFont ? { fontFamily: uiFont } : null]}
             accessibilityRole="header"
           >
             {gameName}

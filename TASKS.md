@@ -188,6 +188,16 @@ Icons + splash are branded. Skip EAS build profiles until a store submit is real
 
 ## Shipped
 
+### Who's Most Likely To Amharic interface Batch 5 (2026-11-03)
+
+- Localized the catalog, how-to, prompt/discussion actions, countdown, and
+  zero/one/many session results through the existing `useT()` architecture.
+- Kept physical simultaneous pointing, countdown timing, prompts, skipping,
+  reporting, and rematches unchanged; no content-deck files changed.
+- Avoided duplicating the English-style lead-in before complete Amharic/Mixed
+  questions; mapping and native-review notes live in
+  `docs/i18n-batch5-most-likely.md`.
+
 ### Taboo Amharic interface Batch 4 (2026-11-03)
 
 - Localized the Taboo catalog, how-to, round-ready, active timer/card controls,
