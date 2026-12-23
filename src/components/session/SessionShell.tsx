@@ -10,6 +10,7 @@ import { Icon } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
 import { ProgressRail } from '../ui/ProgressRail';
 import { Screen } from '../ui/Screen';
+import { markRestart } from '../../analytics/GameplayTracker';
 import { useSessionControls } from './SessionControlsContext';
 import { SessionMenu } from './SessionMenu';
 
@@ -215,6 +216,7 @@ export function SessionShell({
             confirmTone="danger"
             onConfirm={() => {
               setRestartVisible(false);
+              markRestart();
               sessionControls?.onRestartRound();
             }}
             cancelLabel={t('session.keepPlaying')}

@@ -110,6 +110,8 @@ type SegmentedProps<T extends string | number> = {
   value: T;
   onChange: (value: T) => void;
   accent?: string;
+  /** Solid gold fill, like the settings language switch. */
+  filled?: boolean;
 };
 
 /**
@@ -121,6 +123,7 @@ export function Segmented<T extends string | number>({
   value,
   onChange,
   accent = color.brandPrimary,
+  filled = false,
 }: SegmentedProps<T>) {
   const reduced = useReducedMotion();
   const activeIndex = Math.max(
@@ -159,8 +162,8 @@ export function Segmented<T extends string | number>({
             styles.segThumb,
             {
               width: thumbWidth,
-              backgroundColor: alpha(accent, 0.2),
-              borderColor: alpha(accent, 0.5),
+              backgroundColor: filled ? accent : alpha(accent, 0.2),
+              borderColor: filled ? accent : alpha(accent, 0.5),
               transform: [
                 {
                   translateX: thumb.interpolate({
@@ -188,7 +191,18 @@ export function Segmented<T extends string | number>({
             style={[styles.segButton, option.disabled && styles.disabled]}
           >
             <Text
-              style={[type.label, { color: active ? accent : color.textSecondary }]}
+              style={[
+                type.label,
+                {
+                  color: active
+                    ? filled
+                      ? color.void
+                      : accent
+                    : filled
+                      ? color.textPrimary
+                      : color.textSecondary,
+                },
+              ]}
               numberOfLines={1}
             >
               {option.label}
@@ -207,6 +221,7 @@ export function Segmented<T extends string | number>({
 type ToggleProps = {
   label: string;
   hint?: string;
+  icon?: IconName;
   value: boolean;
   onPress: () => void;
   accent?: string;
@@ -215,7 +230,14 @@ type ToggleProps = {
 const TRACK_WIDTH = 52;
 const KNOB = 24;
 
-export function Toggle({ label, hint, value, onPress, accent = color.brandPrimary }: ToggleProps) {
+export function Toggle({
+  label,
+  hint,
+  icon,
+  value,
+  onPress,
+  accent = color.brandPrimary,
+}: ToggleProps) {
   const progress = useRef(new Animated.Value(value ? 1 : 0)).current;
   const reduced = useReducedMotion();
 
@@ -242,6 +264,7 @@ export function Toggle({ label, hint, value, onPress, accent = color.brandPrimar
       scaleTo={0.99}
       style={styles.toggleRow}
     >
+      {icon ? <Icon name={icon} size={20} color={color.textPrimary} /> : null}
       <View style={styles.rowCopy}>
         <Text style={[type.bodyStrong, styles.rowTitle]}>{label}</Text>
         {hint ? <Text style={[type.bodySm, styles.rowBody]}>{hint}</Text> : null}

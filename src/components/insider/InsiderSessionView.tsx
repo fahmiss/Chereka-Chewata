@@ -36,6 +36,7 @@ import { MetaChip } from '../ui/Chip';
 import { HoldHint, HoldToReveal, useHoldReveal } from '../session/HoldToReveal';
 import { PassPhoneHandoff } from '../session/PassPhoneHandoff';
 import { PlayerPicker } from '../session/PlayerPicker';
+import { ReportCardButton } from '../session/ReportCardButton';
 import { SessionShell } from '../session/SessionShell';
 import { PrivateScreenGuard } from '../session/PrivateScreenGuard';
 import { useCountdown, useSessionKeepAwake } from '../session/useCountdown';
@@ -437,6 +438,7 @@ function ResultPhase({ session }: { session: InsiderSession }) {
           <Text style={[type.titleMd, styles.primary]}>{insider}</Text>
           <Text style={[type.eyebrow, { color: color.brandPrimary }]}>{t('insider.wordLabel')}</Text>
           <Text style={[type.titleMd, styles.primary, wordFont(session)]}>{insiderWordText(session)}</Text>
+          <ReportCardButton game="insider" cardId={session.word.id} />
         </Surface>
 
         {summary.length > 0 ? (

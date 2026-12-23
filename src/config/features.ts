@@ -3,12 +3,12 @@
  * Keep paused language and content work intact for later releases.
  */
 export const featureFlags = {
-  /** Settings + first-launch gate for EN/AM interface and content. */
-  languageSelection: true,
-  /** Persist and apply Amharic interface chrome (menus, Impostor Batch 2/2B). */
-  amharicInterface: true,
+  /** Settings + first-launch gate for EN/AM interface and content. Off until Amharic is ready. */
+  languageSelection: false,
+  /** Persist and apply Amharic interface chrome. Off until native review is signed off. */
+  amharicInterface: false,
   /** Allow content-language preference; decks still fall back when AM missing. */
-  amharicContent: true,
+  amharicContent: false,
   spicyContent: false,
 } as const;
 

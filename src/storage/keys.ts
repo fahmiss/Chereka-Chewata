@@ -6,4 +6,9 @@ export const storageKeys = {
   reportedCards: 'chereka.content.reported.v1',
   hasCompletedLanguageGate: 'chereka.onboarding.languageGate.v1',
   lastPlayedGame: 'chereka.session.lastPlayedGame.v1',
+  installId: 'chereka.analytics.installId.v1',
+  analyticsConsent: 'chereka.analytics.consent.v1',
+  analyticsQueue: 'chereka.analytics.queue.v1',
+  ratingPrompt: 'chereka.analytics.ratingPrompt.v1',
+  homeInstallPrompt: 'chereka.install.homePrompt.v1',
 } as const;

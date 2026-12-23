@@ -10,6 +10,19 @@ _Last updated: 2026-12-23._
 
 ## Open
 
+### Home Screen install prompt (2026-12-23)
+
+- [x] Suggest adding the web app to the Home Screen on phones, after the first visit or a finished game
+- [x] Keep an Add to Home Screen row in Settings until the web app is already installed
+- [ ] Physical-device checks on iPhone Safari and Android Chrome
+
+### Amharic review lock (2026-12-23)
+
+- [x] Keep Amharic strings in the repo for native review
+- [x] Show Amharic as Coming soon on the language gate and Settings
+- [x] Skip the first-launch language prompt while Amharic is locked
+- [x] Keep the public app in English until that review is signed off
+
 ### Hybrid offline gameplay (2026-12-23)
 
 - [x] Keep online play available with no mandatory download
@@ -205,6 +218,22 @@ Vertical slice is playable. Follow-ups once someone runs a real table:
 ### Store listing / EAS profiles (deferred)
 
 Icons + splash are branded. Skip EAS build profiles until a store submit is real.
+
+### Feedback, analytics, and beta monitoring (2026-12-23)
+
+- [x] Schema, RLS, ingest function, and private local admin dashboard
+- [x] Consent, install id, offline queue, Settings feedback, richer card reports
+- [x] Gameplay session tracking, playtime, sampled result ratings, first-party errors
+- [ ] Deploy the Expo/Vercel app only after explicit approval
+- [ ] Physical-device checks for consent, offline queue flush, and report upload
+
+### Telegram contact (2026-12-23)
+
+- [x] Settings and Feedback open @cherekachewatabot
+- [x] Bot replies to /start and stores incoming messages for the command center
+- [x] Show the Settings/Feedback buttons on the live web build
+- [x] Restyle the local command center and shorten the login code
+- [x] Physical check: message the bot from Telegram and confirm it lands in the command center
 
 ### Analytics + remote report upload (deferred)
 

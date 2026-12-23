@@ -28,6 +28,8 @@ type SettingsContextValue = {
   setContentLanguage: (value: ContentLanguage) => void;
   /** Persist a full language pair (used by the first-launch gate). */
   setLanguages: (interfaceLanguage: InterfaceLanguage, contentLanguage: ContentLanguage) => void;
+  /** One choice for both menus and game cards. */
+  setLanguage: (language: InterfaceLanguage) => void;
   resetCardHistory: () => Promise<void>;
 };
 
@@ -41,13 +43,22 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     let alive = true;
     void loadSettings().then((loaded) => {
       if (!alive) return;
+      const interfaceLanguage = featureFlags.amharicInterface ? loaded.interfaceLanguage : 'en';
       const effective = {
         ...loaded,
-        interfaceLanguage: featureFlags.amharicInterface ? loaded.interfaceLanguage : 'en',
-        contentLanguage: featureFlags.amharicContent ? loaded.contentLanguage : 'en',
+        interfaceLanguage,
+        // One language now drives both menus and cards. Old mixed/split
+        // choices collapse onto the interface language.
+        contentLanguage: featureFlags.amharicContent ? interfaceLanguage : 'en',
       } satisfies AppSettings;
       setSettings(effective);
       setSettingsSnapshot(effective);
+      if (
+        loaded.interfaceLanguage !== effective.interfaceLanguage ||
+        loaded.contentLanguage !== effective.contentLanguage
+      ) {
+        void saveSettings(effective);
+      }
       setReady(true);
     });
     return () => {
@@ -56,10 +67,11 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const commit = useCallback((next: AppSettings) => {
+    const interfaceLanguage = featureFlags.amharicInterface ? next.interfaceLanguage : 'en';
     const effective = {
       ...next,
-      interfaceLanguage: featureFlags.amharicInterface ? next.interfaceLanguage : 'en',
-      contentLanguage: featureFlags.amharicContent ? next.contentLanguage : 'en',
+      interfaceLanguage,
+      contentLanguage: featureFlags.amharicContent ? interfaceLanguage : 'en',
     } satisfies AppSettings;
     setSettings(effective);
     setSettingsSnapshot(effective);
@@ -77,6 +89,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       setContentLanguage: (contentLanguage) => commit({ ...settings, contentLanguage }),
       setLanguages: (interfaceLanguage, contentLanguage) =>
         commit({ ...settings, interfaceLanguage, contentLanguage }),
+      setLanguage: (language) =>
+        commit({ ...settings, interfaceLanguage: language, contentLanguage: language }),
       resetCardHistory: () => clearContentHistory(),
     }),
     [settings, ready, commit],

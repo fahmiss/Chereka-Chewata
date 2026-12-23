@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { Animated, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { duration, easeOut, useReducedMotion } from '../../theme/motion';
 import { alpha, color, overlay, radius, space } from '../../theme/tokens';
@@ -30,6 +30,7 @@ type Props = {
   /** Omit both for a single-button notice dialog. */
   cancelLabel?: string;
   onCancel?: () => void;
+  children?: ReactNode;
 };
 
 /**
@@ -50,6 +51,7 @@ export function Dialog({
   confirmTone = 'danger',
   cancelLabel,
   onCancel,
+  children,
 }: Props) {
   const { t, uiFont } = useT();
   const progress = useRef(new Animated.Value(0)).current;
@@ -121,6 +123,7 @@ export function Dialog({
             </View>
             <Text style={[type.titleLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{title}</Text>
             {message ? <Text style={[type.body, styles.message]}>{message}</Text> : null}
+            {children}
             <View style={styles.actions}>
               <PrimaryButton label={confirmLabel} tone={confirmTone} onPress={onConfirm} />
               {cancelLabel && onCancel ? (

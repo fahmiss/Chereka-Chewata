@@ -19,7 +19,7 @@ One Expo app. Earliest build keeps navigation minimal:
 | Quiz mode choice | Pass & Play or Compete, selected before Quiz setup |
 | Setup chain | Players → categories → content level → options → review |
 | Session | State-machine-driven gameplay screens |
-| Settings | Language, sound, vibration, reduce motion, optional web offline downloads, legal |
+| Settings | Language, sound, vibration, reduce motion, optional web offline downloads, feedback, analytics consent, legal |
 
 No mandatory onboarding carousel. No bottom tabs with empty destinations. Packs may open as a secondary screen later.
 
@@ -52,7 +52,7 @@ Framework route names may differ slightly; product states map roughly to:
 ## Impostor round lifecycle
 
 First vertical slice. One Impostor by default; two-Impostor mode is available
-for groups of 8 or more and follows the second-cycle branch below.
+for groups of 4 or more and follows the second-cycle branch below.
 
 ```mermaid
 stateDiagram-v2

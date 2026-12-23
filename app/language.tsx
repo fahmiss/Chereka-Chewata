@@ -4,11 +4,12 @@ import { useState } from 'react';
 import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { featureFlags } from '../src/config/features';
+import { Dialog } from '../src/components/ui/Dialog';
 import { OptionRow } from '../src/components/ui/Selectable';
 import { PrimaryButton } from '../src/components/ui/PrimaryButton';
 import { Screen } from '../src/components/ui/Screen';
 import { useSettings } from '../src/domain/settings/SettingsContext';
-import type { ContentLanguage, InterfaceLanguage } from '../src/domain/settings/types';
+import type { InterfaceLanguage } from '../src/domain/settings/types';
 import { translate } from '../src/i18n';
 import { markLanguageGateComplete } from '../src/storage/onboarding';
 import { useAppLayout } from '../src/theme/layout';
@@ -22,24 +23,21 @@ const HERO_HEIGHT = 300;
 const AMHARIC = '\u1328\u1228\u1243 \u1328\u12CB\u1273';
 
 /**
- * First-launch language gate. Content language applies to all five game decks.
+ * First-launch language gate. One choice sets both menus and game cards.
  */
 export default function LanguageGateScreen() {
-  const { settings, setLanguages } = useSettings();
-  const [interfaceLanguage, setInterfaceLanguage] = useState<InterfaceLanguage>(
-    settings.interfaceLanguage,
+  const { settings, setLanguage } = useSettings();
+  const [language, setLanguageChoice] = useState<InterfaceLanguage>(
+    featureFlags.amharicInterface ? settings.interfaceLanguage : 'en',
   );
-  const [contentLanguage, setContentLanguage] = useState<ContentLanguage>(
-    settings.contentLanguage,
-  );
-  // Preview copy in the language being chosen before persist.
-  const t = (key: Parameters<typeof translate>[1]) => translate(interfaceLanguage, key);
-  const uiFont = interfaceLanguage === 'am' ? family.ethiopic.medium : undefined;
+  const [comingSoonVisible, setComingSoonVisible] = useState(false);
+  const t = (key: Parameters<typeof translate>[1]) => translate(language, key);
+  const uiFont = language === 'am' ? family.ethiopic.medium : undefined;
   const { contentWidth: width } = useAppLayout();
   const insets = useSafeAreaInsets();
 
   const onContinue = async () => {
-    setLanguages(interfaceLanguage, contentLanguage);
+    setLanguage(featureFlags.amharicInterface ? language : 'en');
     await markLanguageGateComplete();
     router.replace('/home');
   };
@@ -49,7 +47,6 @@ export default function LanguageGateScreen() {
   }
 
   return (
-    // Top edge by hand so the room runs under the status bar.
     <Screen accent={color.brandPrimary} edges={['bottom']}>
       <View style={styles.root}>
         <ScrollView
@@ -88,48 +85,28 @@ export default function LanguageGateScreen() {
           </View>
 
           <View style={styles.section}>
-            <Text style={[type.eyebrow, styles.label, uiFont ? { fontFamily: uiFont } : null]}>
-              {t('language.interface')}
-            </Text>
             <OptionRow
               title={t('language.english')}
               description={t('language.interfaceEn')}
-              selected={interfaceLanguage === 'en'}
-              onPress={() => setInterfaceLanguage('en')}
+              selected={language === 'en'}
+              onPress={() => setLanguageChoice('en')}
               accent={color.brandPrimary}
             />
             <OptionRow
               title={t('language.amharic')}
-              description={`${AMHARIC} — ${t('language.interfaceAm')}`}
-              selected={interfaceLanguage === 'am'}
-              onPress={() => setInterfaceLanguage('am')}
-              accent={color.brandPrimary}
-            />
-          </View>
-
-          <View style={styles.section}>
-            <Text style={[type.eyebrow, styles.label, uiFont ? { fontFamily: uiFont } : null]}>
-              {t('language.content')}
-            </Text>
-            <OptionRow
-              title={t('language.english')}
-              description={t('language.contentEn')}
-              selected={contentLanguage === 'en'}
-              onPress={() => setContentLanguage('en')}
-              accent={color.brandPrimary}
-            />
-            <OptionRow
-              title={t('language.amharic')}
-              description={t('language.contentAm')}
-              selected={contentLanguage === 'am'}
-              onPress={() => setContentLanguage('am')}
-              accent={color.brandPrimary}
-            />
-            <OptionRow
-              title={t('language.mixed')}
-              description={t('language.contentMixed')}
-              selected={contentLanguage === 'mixed'}
-              onPress={() => setContentLanguage('mixed')}
+              description={
+                featureFlags.amharicInterface
+                  ? `${AMHARIC} — ${t('language.interfaceAm')}`
+                  : `${AMHARIC} — ${t('game.comingSoon')}`
+              }
+              selected={language === 'am'}
+              onPress={() => {
+                if (!featureFlags.amharicInterface) {
+                  setComingSoonVisible(true);
+                  return;
+                }
+                setLanguageChoice('am');
+              }}
               accent={color.brandPrimary}
             />
           </View>
@@ -148,6 +125,16 @@ export default function LanguageGateScreen() {
           />
         </View>
       </View>
+      <Dialog
+        visible={comingSoonVisible}
+        icon="globe"
+        accent={color.brandPrimary}
+        title={t('game.comingSoon')}
+        message={t('settings.languageComingSoon')}
+        confirmLabel={t('common.gotIt')}
+        confirmTone="honey"
+        onConfirm={() => setComingSoonVisible(false)}
+      />
     </Screen>
   );
 }
@@ -185,7 +172,6 @@ const styles = StyleSheet.create({
   brand: {
     alignItems: 'center',
     gap: space[2],
-    // The logo sits on the faded foot of the room.
     marginTop: -110,
   },
   amharic: {
@@ -200,9 +186,6 @@ const styles = StyleSheet.create({
   },
   section: {
     gap: space[3],
-  },
-  label: {
-    color: color.textMuted,
   },
   footer: {
     paddingHorizontal: space[4],

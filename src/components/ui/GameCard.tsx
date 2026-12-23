@@ -5,7 +5,7 @@ import type { GameCatalogEntry, GameId } from '../../domain/games';
 import { useT } from '../../i18n';
 import { localizedGame } from '../../i18n/gameCatalog';
 import { useEnterAnimation } from '../../theme/motion';
-import { alpha, color, glow, mix, overlay, radius, space } from '../../theme/tokens';
+import { alpha, color, mix, overlay, radius, space } from '../../theme/tokens';
 import { family } from '../../theme/typography';
 import { GAME_ART } from '../brand/gameArt';
 import { Icon, type IconName } from './Icon';
@@ -42,8 +42,7 @@ const TINT_STRENGTH: Partial<Record<GameId, number>> = { bomb: 0.45 };
 /**
  * Home catalog card. Dark ground tinted by the game colour, the game's
  * illustrated moment on the art side, brush title in a zone the art never
- * covers, and real player / length stats. Lit by a coloured glow and a warm
- * top hairline instead of a bright outline.
+ * covers, and real player / length stats. Kept quiet: a hairline edge, no glow.
  */
 export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) {
   const enter = useEnterAnimation(index, 14);
@@ -70,7 +69,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
 
   return (
     <Animated.View
-      style={[styles.shell, !wide && styles.half, glow(accent, 0.34, 20), enter]}
+      style={[styles.shell, !wide && styles.half, enter]}
       onLayout={(event) => setWidth(event.nativeEvent.layout.width)}
     >
       <PressableScale
@@ -91,8 +90,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
           {
             height,
             backgroundColor: ground,
-            borderColor: alpha(accent, 0.32),
-            borderTopColor: alpha(accent, 0.6),
+            borderColor: overlay.hairline,
           },
           locked && styles.locked,
         ]}

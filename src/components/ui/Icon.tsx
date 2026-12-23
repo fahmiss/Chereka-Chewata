@@ -200,6 +200,37 @@ const ICONS = {
     </>
   ),
   pause: (s) => <Path d="M8 5v14M16 5v14" stroke={s} />,
+  globe: (s) => (
+    <>
+      <Circle cx={12} cy={12} r={10} stroke={s} />
+      <Path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke={s} />
+    </>
+  ),
+  volume: (s) => (
+    <>
+      <Path d="M11 5 6 9H2v6h4l5 4V5z" stroke={s} />
+      <Path d="M15.54 8.46a5 5 0 0 1 0 7.07" stroke={s} />
+    </>
+  ),
+  download: (s) => (
+    <>
+      <Path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke={s} />
+      <Path d="m7 10 5 5 5-5M12 15V3" stroke={s} />
+    </>
+  ),
+  send: (s) => (
+    <>
+      <Path d="m22 2-7 20-4-9-9-4Z" stroke={s} />
+      <Path d="M22 2 11 13" stroke={s} />
+    </>
+  ),
+  shield: (s) => <Path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke={s} />,
+  fileText: (s) => (
+    <>
+      <Path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke={s} />
+      <Path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke={s} />
+    </>
+  ),
   settings: (s) => (
     <>
       <Path

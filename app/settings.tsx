@@ -1,130 +1,152 @@
-import { useState } from 'react';
+import { router } from 'expo-router';
+import { useEffect, useState } from 'react';
 import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { onConsentChanged } from '../src/analytics/client';
+import { getConsent, loadConsent, setConsent, subscribeConsent } from '../src/analytics/consent';
 import { WORDMARK } from '../src/components/brand/gameArt';
+import { openTelegramSupport } from '../src/config/contact';
 import { featureFlags } from '../src/config/features';
 import { Dialog } from '../src/components/ui/Dialog';
+import { Icon, type IconName } from '../src/components/ui/Icon';
 import { Screen } from '../src/components/ui/Screen';
 import { PageHeader } from '../src/components/ui/PageHeader';
-import { SecondaryButton } from '../src/components/ui/SecondaryButton';
+import { PressableScale } from '../src/components/ui/PressableScale';
 import { Segmented, Toggle } from '../src/components/ui/Selectable';
 import { Surface } from '../src/components/ui/Surface';
 import { useSettings } from '../src/domain/settings/SettingsContext';
-import type { ContentLanguage, InterfaceLanguage } from '../src/domain/settings/types';
+import type { InterfaceLanguage } from '../src/domain/settings/types';
 import { useT } from '../src/i18n';
+import { SettingsHomeInstall } from '../src/install/SettingsHomeInstall';
 import { OfflineSettingsCard } from '../src/offline/OfflineSettingsCard';
-import { color, space } from '../src/theme/tokens';
+import { color, overlay, space } from '../src/theme/tokens';
 import { family, type } from '../src/theme/typography';
 
 const AMHARIC = '\u1328\u1228\u1243 \u1328\u12CB\u1273';
 
 export default function SettingsScreen() {
-  const {
-    settings,
-    setSoundEnabled,
-    setVibrationEnabled,
-    setReduceMotion,
-    setInterfaceLanguage,
-    setContentLanguage,
-    resetCardHistory,
-  } = useSettings();
+  const { settings, setSoundEnabled, setVibrationEnabled, setLanguage, resetCardHistory } =
+    useSettings();
   const { t, uiFont } = useT();
   const [resetVisible, setResetVisible] = useState(false);
   const [resetDone, setResetDone] = useState(false);
   const [privacyVisible, setPrivacyVisible] = useState(false);
   const [termsVisible, setTermsVisible] = useState(false);
+  const [languageSoonVisible, setLanguageSoonVisible] = useState(false);
+  const [consent, setConsentState] = useState(getConsent());
   const font = uiFont ? { fontFamily: uiFont } : null;
+
+  useEffect(() => {
+    void loadConsent().then(setConsentState);
+    return subscribeConsent(setConsentState);
+  }, []);
 
   return (
     <Screen accent={color.brandPrimary} intensity={0.8}>
-      <ScrollView
-        contentContainerStyle={styles.content}
-        showsVerticalScrollIndicator={false}
-      >
+      <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <PageHeader title={t('settings.title')} />
 
         {featureFlags.languageSelection ? (
           <Surface contentStyle={styles.card}>
-            <Text style={[type.eyebrow, styles.cardLabel, font]}>{t('settings.language')}</Text>
-            <Text style={[type.bodySm, styles.cardBody, font]}>
-              {t('settings.interfaceLanguage')}
-            </Text>
+            <View style={styles.heading}>
+              <Icon name="globe" size={20} color={color.textPrimary} />
+              <View style={styles.headingCopy}>
+                <Text style={[type.bodyStrong, styles.title, font]}>{t('settings.language')}</Text>
+                <Text style={[type.bodySm, styles.hint, font]}>{t('settings.languageHint')}</Text>
+              </View>
+            </View>
             <Segmented<InterfaceLanguage>
+              filled
               accent={color.brandPrimary}
               value={settings.interfaceLanguage}
-              onChange={setInterfaceLanguage}
+              onChange={(value) => {
+                if (value === 'am' && !featureFlags.amharicInterface) {
+                  setLanguageSoonVisible(true);
+                  return;
+                }
+                setLanguage(value);
+              }}
               options={[
                 { value: 'en', label: t('language.english') },
                 { value: 'am', label: t('language.amharic') },
               ]}
             />
-            <Text style={[type.bodySm, styles.cardBody, font]}>
-              {t('settings.contentLanguage')}
-            </Text>
-            <Segmented<ContentLanguage>
-              accent={color.gameImpostor}
-              value={settings.contentLanguage}
-              onChange={setContentLanguage}
-              options={[
-                { value: 'en', label: t('language.english') },
-                { value: 'am', label: t('language.amharic') },
-                { value: 'mixed', label: t('language.mixed') },
-              ]}
-            />
-            <Text style={[type.bodySm, styles.cardBody, font]}>{t('settings.contentNote')}</Text>
           </Surface>
         ) : null}
 
+        <SettingsHomeInstall />
+
         <OfflineSettingsCard />
 
-        <Surface contentStyle={styles.card}>
-          <Text style={[type.eyebrow, styles.cardLabel, font]}>{t('settings.feel')}</Text>
+        <Surface contentStyle={styles.stack}>
           <Toggle
-            label={t('settings.sound')}
-            hint={t('settings.soundHint')}
+            icon="volume"
+            label={t('settings.soundEffects')}
             value={settings.soundEnabled}
             onPress={() => setSoundEnabled(!settings.soundEnabled)}
           />
           <View style={styles.divider} />
           <Toggle
+            icon="phone"
             label={t('settings.vibration')}
-            hint={t('settings.vibrationHint')}
             value={settings.vibrationEnabled}
             onPress={() => setVibrationEnabled(!settings.vibrationEnabled)}
           />
-          <View style={styles.divider} />
-          <Toggle
-            label={t('settings.reduceMotion')}
-            hint={t('settings.reduceMotionHint')}
-            value={settings.reduceMotion}
-            onPress={() => setReduceMotion(!settings.reduceMotion)}
-          />
         </Surface>
 
-        <Surface contentStyle={styles.card}>
-          <Text style={[type.eyebrow, styles.cardLabel, font]}>{t('settings.content')}</Text>
-          <Text style={[type.bodySm, styles.cardBody, font]}>{t('settings.resetBody')}</Text>
-          <SecondaryButton
-            label={t('settings.resetLabel')}
+        <Surface contentStyle={styles.stack}>
+          <NavRow
             icon="refresh"
+            title={t('settings.resetLabel')}
+            hint={t('settings.resetHint')}
+            font={font}
             onPress={() => setResetVisible(true)}
           />
         </Surface>
 
-        <Surface contentStyle={styles.card}>
-          <Text style={[type.eyebrow, styles.cardLabel, font]}>{t('settings.about')}</Text>
-          <SecondaryButton
-            label={t('settings.privacy')}
-            icon="eye"
+        <Surface contentStyle={styles.stack}>
+          <NavRow
+            icon="pencil"
+            title={t('settings.sendFeedback')}
+            hint={t('settings.feedbackHint')}
+            font={font}
+            onPress={() => router.push('/feedback' as '/settings')}
+          />
+          <View style={styles.divider} />
+          <NavRow
+            icon="send"
+            title={t('settings.contactTelegram')}
+            hint={t('settings.contactTelegramHint')}
+            font={font}
+            onPress={() => {
+              void openTelegramSupport();
+            }}
+          />
+          <View style={styles.divider} />
+          <Toggle
+            label={t('settings.analytics')}
+            hint={t('settings.analyticsHint')}
+            value={consent === 'accepted'}
+            onPress={() => {
+              const next = consent === 'accepted' ? 'declined' : 'accepted';
+              void setConsent(next).then(() => onConsentChanged(next === 'accepted'));
+            }}
+          />
+        </Surface>
+
+        <Surface contentStyle={styles.stack}>
+          <NavRow
+            icon="shield"
+            title={t('settings.privacyPolicy')}
+            font={font}
             onPress={() => setPrivacyVisible(true)}
           />
-          <Text style={[type.bodySm, styles.cardBody, font]}>{t('settings.privacyHint')}</Text>
           <View style={styles.divider} />
-          <SecondaryButton
-            label={t('settings.terms')}
-            icon="layers"
+          <NavRow
+            icon="fileText"
+            title={t('settings.termsOfService')}
+            font={font}
             onPress={() => setTermsVisible(true)}
           />
-          <Text style={[type.bodySm, styles.cardBody, font]}>{t('settings.termsHint')}</Text>
         </Surface>
 
         <View style={styles.brand}>
@@ -173,6 +195,17 @@ export default function SettingsScreen() {
       />
 
       <Dialog
+        visible={languageSoonVisible}
+        icon="globe"
+        accent={color.brandPrimary}
+        title={t('game.comingSoon')}
+        message={t('settings.languageComingSoon')}
+        confirmLabel={t('common.gotIt')}
+        confirmTone="honey"
+        onConfirm={() => setLanguageSoonVisible(false)}
+      />
+
+      <Dialog
         visible={privacyVisible}
         moon="ready"
         accent={color.brandPrimary}
@@ -197,31 +230,83 @@ export default function SettingsScreen() {
   );
 }
 
+function NavRow({
+  icon,
+  title,
+  hint,
+  font,
+  onPress,
+}: {
+  icon: IconName;
+  title: string;
+  hint?: string;
+  font: { fontFamily: string } | null;
+  onPress: () => void;
+}) {
+  return (
+    <PressableScale
+      accessibilityRole="button"
+      accessibilityLabel={hint ? `${title}. ${hint}` : title}
+      onPress={onPress}
+      haptic="selection"
+      scaleTo={0.99}
+      style={styles.navRow}
+    >
+      <Icon name={icon} size={20} color={color.textPrimary} />
+      <View style={styles.headingCopy}>
+        <Text style={[type.bodyStrong, styles.title, font]}>{title}</Text>
+        {hint ? <Text style={[type.bodySm, styles.hint, font]}>{hint}</Text> : null}
+      </View>
+      <Icon name="chevronRight" size={18} color={color.textMuted} />
+    </PressableScale>
+  );
+}
+
 const styles = StyleSheet.create({
   content: {
     paddingHorizontal: space[4],
     paddingTop: space[2],
     paddingBottom: space[10],
-    gap: space[5],
-  },
-  card: {
-    padding: space[5],
     gap: space[4],
   },
-  cardLabel: {
-    color: color.textMuted,
+  card: {
+    padding: space[4],
+    gap: space[4],
   },
-  cardBody: {
+  stack: {
+    paddingHorizontal: space[4],
+    paddingVertical: space[3],
+    gap: space[2],
+  },
+  heading: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space[3],
+  },
+  headingCopy: {
+    flex: 1,
+    gap: 2,
+  },
+  title: {
+    color: color.textPrimary,
+  },
+  hint: {
     color: color.textSecondary,
   },
   divider: {
     height: 1,
-    backgroundColor: 'rgba(246,239,226,0.08)',
+    backgroundColor: overlay.hairline,
+  },
+  navRow: {
+    minHeight: 52,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space[3],
   },
   brand: {
     alignItems: 'center',
     gap: space[2],
-    paddingTop: space[4],
+    paddingTop: space[2],
   },
   wordmark: {
     width: 150,

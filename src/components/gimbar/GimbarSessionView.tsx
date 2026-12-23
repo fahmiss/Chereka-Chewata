@@ -37,6 +37,7 @@ import { useSoundEffect } from '../../theme/useSoundEffect';
 import { ResultHero } from '../session/ResultHero';
 import { ResultActions } from '../session/ResultActions';
 import { leaders, Standings } from '../session/Scoreboards';
+import { ReportCardButton } from '../session/ReportCardButton';
 import { SessionShell } from '../session/SessionShell';
 import { useCountdown, useSessionKeepAwake } from '../session/useCountdown';
 import { Dialog } from '../ui/Dialog';
@@ -444,6 +445,7 @@ function SummaryPhase({ session }: { session: GimbarSession }) {
           );
         })}
       </ScrollView>
+      {session.plays[0] ? <ReportCardButton game="gimbar" cardId={session.plays[session.plays.length - 1]!.cardId} /> : null}
     </SessionShell>
   );
 }

@@ -1,6 +1,7 @@
 import { pickImpostorWord } from '../../content/impostor';
 import {
   createId,
+  IMPOSTOR_TWO_MIN_PLAYERS,
   type ContentLanguage,
   type ImpostorSession,
   type ImpostorSetup,
@@ -108,7 +109,7 @@ export function createImpostorSession(
   }
 
   const impostorCount: 1 | 2 =
-    setup.impostorCount === 2 && setup.players.length >= 8
+    setup.impostorCount === 2 && setup.players.length >= IMPOSTOR_TWO_MIN_PLAYERS
       ? 2
       : 1;
 

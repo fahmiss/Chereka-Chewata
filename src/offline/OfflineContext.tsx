@@ -18,6 +18,7 @@ import {
   removeOptionalOfflineFiles,
 } from './client';
 import type { OfflineDownloadProgress, OfflinePackage, OfflineStatus } from './types';
+import { track } from '../analytics/client';
 
 type OfflineContextValue = {
   status: OfflineStatus | null;
@@ -73,11 +74,14 @@ export function OfflineProvider({ children }: { children: ReactNode }) {
       setLastPack(pack);
       setDownloading(pack);
       setProgress({ completed: 0, total: 0, bytes: 0, totalBytes: 0 });
+      void track('offline_download_start', { pack });
       try {
         await downloadOfflinePackage(pack, setProgress);
+        void track('offline_download_complete', { pack });
         await refresh();
       } catch (caught) {
         const code = caught instanceof Error ? caught.message : 'failed';
+        void track(code === 'cancelled' ? 'offline_download_cancel' : 'offline_download_fail', { pack, code });
         setError(code);
         await refresh();
         throw caught;
@@ -99,9 +103,11 @@ export function OfflineProvider({ children }: { children: ReactNode }) {
       download,
       cancel: () => {
         cancelOfflineDownload();
+        void track('offline_download_cancel');
       },
       removeOptional: async () => {
         await removeOptionalOfflineFiles();
+        void track('offline_remove');
         await refresh();
       },
       applyUpdate: async () => {
@@ -114,6 +120,7 @@ export function OfflineProvider({ children }: { children: ReactNode }) {
         setDownloading(pack);
         try {
           await applyOfflineUpdate(pack, setProgress);
+          void track('offline_update', { pack });
           await refresh();
         } catch (caught) {
           const code = caught instanceof Error ? caught.message : 'failed';

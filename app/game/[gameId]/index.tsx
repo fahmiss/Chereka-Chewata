@@ -28,6 +28,7 @@ import { Icon } from '../../../src/components/ui/Icon';
 import { Dialog } from '../../../src/components/ui/Dialog';
 import { FallbackImage } from '../../../src/components/ui/FallbackImage';
 import { useOfflinePlay } from '../../../src/offline/useOfflinePlay';
+import { markSetupStart, track } from '../../../src/analytics/client';
 
 /** Tall enough that the scene reads as a place, not a thumbnail. */
 const HERO_HEIGHT = 340;
@@ -46,6 +47,12 @@ export default function GameDetailsScreen() {
   useEffect(() => {
     void seatSavedPlayers();
   }, [gameId]);
+
+  useEffect(() => {
+    if (!game) return;
+    markSetupStart(game.id);
+    void track('game_detail_view', {}, { gameId: game.id });
+  }, [game]);
 
   if (!game) {
     return (

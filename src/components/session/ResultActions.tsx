@@ -1,8 +1,10 @@
 import { router } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
+import { markRematch } from '../../analytics/GameplayTracker';
 import type { GameId } from '../../domain/games';
 import { color, space } from '../../theme/tokens';
 import { type } from '../../theme/typography';
+import { ResultRating } from '../beta/ResultRating';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { useT } from '../../i18n';
@@ -20,8 +22,16 @@ export function ResultActions({ gameId, onPlayAgain, onLeave, replayHint, altern
   const { t, uiFont } = useT();
   return (
     <View style={styles.actions}>
+      <ResultRating gameId={gameId} />
       {replayHint ? <Text style={[type.bodySm, styles.hint, uiFont ? { fontFamily: uiFont } : null]}>{replayHint}</Text> : null}
-      <PrimaryButton label={t('common.playAgain')} icon="refresh" onPress={onPlayAgain} />
+      <PrimaryButton
+        label={t('common.playAgain')}
+        icon="refresh"
+        onPress={() => {
+          markRematch();
+          onPlayAgain();
+        }}
+      />
       <View style={styles.row}>
         <SecondaryButton label={t('common.changeSetup')} style={styles.half} onPress={() => {
           router.replace({ pathname: '/game/[gameId]/setup/review', params: { gameId } });

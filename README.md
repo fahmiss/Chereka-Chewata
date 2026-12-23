@@ -45,8 +45,10 @@ so offline web play is helpful rather than permanent.
 - Native builds bundle all gameplay content for offline sessions.
 - Web play stays available online without a download; Settings can save an
   optional offline package after sizes are read from the production manifest.
-- No account or gameplay backend is required.
-- The `main` branch deploys automatically to Vercel.
+- No account is required. Secrets, votes, and player names stay on the device.
+- Optional beta feedback and consented anonymous analytics post to a private ingest endpoint. The public app cannot read those submissions.
+- Settings and Feedback can open the public Telegram bot @cherekachewatabot. The bot token stays on the server.
+- The `main` branch deploys automatically to Vercel. Do not deploy a new web build until that is explicitly approved.
 
 ## Games
 
@@ -118,9 +120,12 @@ Decks live under `content/` and are validated before release. See
 - AsyncStorage for settings, saved groups, card history, and local reports
 - Bundled JSON content for offline play
 - Vercel for the static web deployment
+- Supabase for optional beta feedback, consented analytics, and private admin reads
 
-There is no gameplay backend in the MVP. Active secrets remain in memory and
-are cleared when a session ends.
+There is no gameplay backend. Active secrets remain in memory and are cleared
+when a session ends. The private command center lives in `admin/` and is meant
+to run locally with `npm run admin`. Enter the short login code from `admin/.env`.
+It is not part of the Expo app.
 
 ## Architecture
 

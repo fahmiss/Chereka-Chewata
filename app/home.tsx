@@ -3,6 +3,8 @@ import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
 import { Animated, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ConsentBanner } from '../src/components/beta/ConsentBanner';
+import { HomeInstallPrompt } from '../src/install/HomeInstallPrompt';
 import { GAME_ART, HERO_HOME, WORDMARK } from '../src/components/brand/gameArt';
 import { FallbackImage } from '../src/components/ui/FallbackImage';
 import { GameCard } from '../src/components/ui/GameCard';
@@ -16,7 +18,7 @@ import { loadLastPlayedGame } from '../src/storage/lastPlayedGame';
 import { loadLastPlayerGroup } from '../src/storage/players';
 import { useAppLayout } from '../src/theme/layout';
 import { useEnterAnimation } from '../src/theme/motion';
-import { alpha, color, glow, mix, overlay, radius, space } from '../src/theme/tokens';
+import { alpha, color, mix, overlay, radius, space } from '../src/theme/tokens';
 import { family } from '../src/theme/typography';
 
 const GUTTER = space[4];
@@ -99,6 +101,7 @@ export default function HomeScreen() {
   return (
     // Both edges by hand: the scene runs under the status bar.
     <Screen edges={[]} accent={color.brandPrimary}>
+      <HomeInstallPrompt />
       <ScrollView
         contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space[8] }]}
         showsVerticalScrollIndicator={false}
@@ -159,6 +162,7 @@ export default function HomeScreen() {
         </View>
 
         <View style={styles.body}>
+          <ConsentBanner />
           {lastGame ? (
             <FeatureRow
               game={lastGame}
@@ -242,10 +246,8 @@ function FeatureRow({ game, eyebrow, icon, actionLabel, onPress }: FeatureRowPro
         {
           // Warm surface with a touch of the game colour — not a grey slab.
           backgroundColor: mix(color.surface, accent, 0.14),
-          borderColor: alpha(accent, 0.35),
-          borderTopColor: alpha(accent, 0.6),
+          borderColor: overlay.hairline,
         },
-        glow(accent, 0.3, 20),
       ]}
     >
       <View style={[styles.featureThumb, { borderColor: alpha(accent, 0.5) }]}>

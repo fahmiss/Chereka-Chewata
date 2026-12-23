@@ -1,6 +1,8 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { Component, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
+import { GameplayTracker } from '../../src/analytics/GameplayTracker';
+import { snapshotSession } from '../../src/analytics/snapshot';
 import { SessionControlsProvider } from '../../src/components/session/SessionControlsContext';
 import { Icon } from '../../src/components/ui/Icon';
 import { PrimaryButton } from '../../src/components/ui/PrimaryButton';
@@ -142,6 +144,7 @@ function withSessionControls<TSetup>(
   startSession: (setup: TSetup) => StartResult,
   child: ReactNode,
   rules: string[],
+  session: { sessionId: string; phase: string; contentLanguage?: string; setup?: object },
 ) {
   const restart = () => {
     const result = startSession(setup);
@@ -154,6 +157,7 @@ function withSessionControls<TSetup>(
   return (
     <SessionControlsProvider rules={rules} onRestartRound={restart}>
       {signature ? <SignatureCue source={signature} /> : null}
+      <GameplayTracker snapshot={snapshotSession(gameId, session)} />
       <SessionChunkBoundary>
         <Suspense fallback={<SessionLoading />}>{child}</Suspense>
       </SessionChunkBoundary>
@@ -166,6 +170,12 @@ class SessionChunkBoundary extends Component<{ children: ReactNode }, { failed: 
 
   static getDerivedStateFromError() {
     return { failed: true };
+  }
+
+  componentDidCatch(error: Error) {
+    void import('../../src/analytics/client').then(({ recordError }) => {
+      void recordError(error.message || 'session-chunk', error.stack);
+    });
   }
 
   render() {
@@ -221,6 +231,7 @@ export default function SessionScreen() {
       impostor.startSession,
       <ImpostorSessionView session={impostor.session} />,
       rulesFor('impostor'),
+      impostor.session,
     );
   }
 
@@ -231,6 +242,7 @@ export default function SessionScreen() {
       liar.startSession,
       <LiarSessionView session={liar.session} />,
       rulesFor('whos_the_liar'),
+      liar.session,
     );
   }
 
@@ -241,6 +253,7 @@ export default function SessionScreen() {
       taboo.startSession,
       <TabooSessionView session={taboo.session} />,
       rulesFor('taboo'),
+      taboo.session,
     );
   }
 
@@ -251,6 +264,7 @@ export default function SessionScreen() {
       mostLikely.startSession,
       <MostLikelySessionView session={mostLikely.session} />,
       rulesFor('most_likely'),
+      mostLikely.session,
     );
   }
   if (wouldRather.session && wouldRather.session.sessionId === sessionId) {
@@ -260,6 +274,7 @@ export default function SessionScreen() {
       wouldRather.startSession,
       <WouldRatherSessionView session={wouldRather.session} />,
       rulesFor('would_you_rather'),
+      wouldRather.session,
     );
   }
   if (bomb.session && bomb.session.sessionId === sessionId) {
@@ -269,6 +284,7 @@ export default function SessionScreen() {
       bomb.startSession,
       <BombSessionView session={bomb.session} />,
       rulesFor('bomb'),
+      bomb.session,
     );
   }
   if (quiz.session && quiz.session.sessionId === sessionId) {
@@ -278,6 +294,7 @@ export default function SessionScreen() {
       quiz.startSession,
       <QuizSessionView session={quiz.session} />,
       rulesFor('quiz'),
+      quiz.session,
     );
   }
   if (gimbar.session && gimbar.session.sessionId === sessionId) {
@@ -287,6 +304,7 @@ export default function SessionScreen() {
       gimbar.startSession,
       <GimbarSessionView session={gimbar.session} />,
       rulesFor('gimbar'),
+      gimbar.session,
     );
   }
   if (mesob.session && mesob.session.sessionId === sessionId) {
@@ -296,6 +314,7 @@ export default function SessionScreen() {
       mesob.startSession,
       <MesobSessionView session={mesob.session} />,
       rulesFor('mesob'),
+      mesob.session,
     );
   }
   if (mizan.session && mizan.session.sessionId === sessionId) {
@@ -305,6 +324,7 @@ export default function SessionScreen() {
       mizan.startSession,
       <MizanSessionView session={mizan.session} />,
       rulesFor('mizan'),
+      mizan.session,
     );
   }
   if (winkKiller.session && winkKiller.session.sessionId === sessionId) {
@@ -314,6 +334,7 @@ export default function SessionScreen() {
       winkKiller.startSession,
       <WinkKillerSessionView session={winkKiller.session} />,
       rulesFor('wink_killer'),
+      winkKiller.session,
     );
   }
   if (insider.session && insider.session.sessionId === sessionId) {
@@ -323,6 +344,7 @@ export default function SessionScreen() {
       insider.startSession,
       <InsiderSessionView session={insider.session} />,
       rulesFor('insider'),
+      insider.session,
     );
   }
   if (ewnet.session && ewnet.session.sessionId === sessionId) {
@@ -332,6 +354,7 @@ export default function SessionScreen() {
       ewnet.startSession,
       <EwnetWeysSaksSessionView session={ewnet.session} />,
       rulesFor('ewnet_weys_saks'),
+      ewnet.session,
     );
   }
   if (manNegn.session && manNegn.session.sessionId === sessionId) {
@@ -341,6 +364,7 @@ export default function SessionScreen() {
       manNegn.startSession,
       <ManNegnSessionView session={manNegn.session} />,
       rulesFor('man_negn'),
+      manNegn.session,
     );
   }
 

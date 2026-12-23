@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chereka Chewata command center</title>
+    <link rel="icon" href="/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --void: #0a0806;
+        --bg: #110d0a;
+        --panel: #1d1612;
+        --raised: #28201a;
+        --text: #f6efe2;
+        --muted: rgba(246, 239, 226, 0.62);
+        --line: rgba(246, 239, 226, 0.12);
+        --honey: #ffb646;
+        --success: #3fd6a8;
+        --danger: #f0563c;
+        --ease: cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      * { box-sizing: border-box; }
+      html, body { min-height: 100%; }
+      body {
+        margin: 0;
+        font: 15px/1.45 "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+        background:
+          radial-gradient(900px 420px at 50% -8%, rgba(255, 182, 70, 0.18), transparent 58%),
+          var(--bg);
+        color: var(--text);
+      }
+      button, input, select { font: inherit; }
+      button { cursor: pointer; }
+      button:active { transform: scale(0.97); }
+      .hidden { display: none !important; }
+
+      .gate {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 28px 18px;
+      }
+      .gate-card {
+        width: min(420px, 100%);
+        background: linear-gradient(180deg, var(--raised), var(--panel));
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: 28px 24px 24px;
+        text-align: center;
+      }
+      .gate-card img.moon { width: 72px; height: 72px; }
+      .gate-card img.wordmark { width: min(260px, 100%); height: auto; margin: 8px auto 0; display: block; }
+      .amharic {
+        margin: 8px 0 0;
+        color: var(--honey);
+        font-family: "Noto Sans Ethiopic", sans-serif;
+        font-size: 15px;
+      }
+      .gate h1 { margin: 18px 0 6px; font-size: 28px; letter-spacing: -0.03em; }
+      .gate p { margin: 0 0 18px; color: var(--muted); }
+      .gate form { display: grid; gap: 10px; }
+      .gate input {
+        width: 100%;
+        min-height: 52px;
+        text-align: center;
+        letter-spacing: 0.18em;
+        font-size: 20px;
+        background: var(--void);
+        color: var(--text);
+        border: 1px solid rgba(246, 239, 226, 0.18);
+        border-radius: 16px;
+        padding: 12px 14px;
+      }
+      .gate input:focus { outline: 2px solid rgba(255, 182, 70, 0.7); outline-offset: 2px; }
+      .primary {
+        min-height: 52px;
+        border: 0;
+        border-radius: 16px;
+        background: var(--honey);
+        color: var(--void);
+        font-weight: 700;
+        transition: transform 140ms var(--ease);
+      }
+      .quiet {
+        background: transparent;
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 8px 14px;
+        transition: transform 140ms var(--ease), background 140ms var(--ease);
+      }
+      .error { min-height: 1.4em; margin: 10px 0 0; color: var(--danger); }
+
+      .app { max-width: 1120px; margin: 0 auto; padding: 22px 18px 56px; }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .brand { display: flex; align-items: center; gap: 12px; }
+      .brand img.moon { width: 48px; height: 48px; }
+      .brand img.wordmark { width: 168px; height: auto; display: block; }
+      .kicker { margin: 0; color: var(--honey); letter-spacing: 0.14em; text-transform: uppercase; font-size: 11px; font-weight: 700; }
+      h1.app-title { margin: 2px 0 0; font-size: 28px; letter-spacing: -0.03em; }
+      .toolbar, nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .toolbar { margin-top: 18px; }
+      select, .toolbar button {
+        background: var(--panel);
+        color: inherit;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 10px 12px;
+      }
+      .toolbar button.primary {
+        background: var(--honey);
+        color: var(--void);
+        border-color: var(--honey);
+        font-weight: 700;
+      }
+      nav { margin-top: 16px; }
+      nav button {
+        border-radius: 999px;
+        padding: 8px 14px;
+        background: var(--panel);
+        color: var(--text);
+        border: 1px solid var(--line);
+        transition: transform 140ms var(--ease), background 140ms var(--ease);
+      }
+      nav button.active { background: var(--honey); color: var(--void); border-color: var(--honey); font-weight: 700; }
+      #status { margin: 16px 0 0; color: var(--muted); }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 16px; }
+      .card {
+        background: linear-gradient(180deg, var(--raised), var(--panel));
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 16px;
+      }
+      .card span { color: var(--muted); font-size: 13px; }
+      .card strong { display: block; font-size: 28px; margin-top: 6px; letter-spacing: -0.03em; }
+      .card.alert strong { color: var(--honey); }
+      .lede { margin: 12px 0 0; color: var(--muted); max-width: 68ch; }
+      h2 { font-size: 18px; margin: 24px 0 10px; }
+      .list { display: grid; gap: 10px; }
+      .item {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 14px 16px;
+        display: grid;
+        gap: 8px;
+      }
+      .item header { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+      .meta { color: var(--muted); font-size: 13px; }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        padding: 3px 9px;
+        font-size: 12px;
+        border: 1px solid var(--line);
+        color: var(--muted);
+      }
+      .pill.open { color: var(--honey); border-color: rgba(255, 182, 70, 0.35); }
+      .pill.resolved { color: var(--success); border-color: rgba(63, 214, 168, 0.35); }
+      .empty {
+        border: 1px dashed var(--line);
+        border-radius: 18px;
+        padding: 22px 16px;
+        color: var(--muted);
+        text-align: center;
+      }
+      table { width: 100%; border-collapse: collapse; margin-top: 12px; background: var(--panel); border-radius: 16px; overflow: hidden; }
+      th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; font-size: 13px; }
+      @media (prefers-reduced-motion: reduce) {
+        button, .primary, .quiet, nav button { transition: none; }
+        button:active { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <section id="gate" class="gate">
+      <div class="gate-card">
+        <img class="moon" src="/splash-logo.png" alt="" />
+        <img class="wordmark" src="/wordmark.webp" alt="Chereka Chewata" />
+        <p class="amharic">ጨረቃ ጨዋታ</p>
+        <h1>Command center</h1>
+        <p>Private dashboard for this computer. Enter the short login code.</p>
+        <form id="login">
+          <input id="token" type="password" inputmode="text" autocomplete="current-password" placeholder="Login code" />
+          <button class="primary" type="submit">Enter</button>
+        </form>
+        <p id="login-error" class="error"></p>
+      </div>
+    </section>
+
+    <div id="app" class="app hidden">
+      <div class="top">
+        <div class="brand">
+          <img class="moon" src="/splash-logo.png" alt="" />
+          <div>
+            <img class="wordmark" src="/wordmark.webp" alt="Chereka Chewata" />
+            <p class="kicker">Command center</p>
+          </div>
+        </div>
+        <button id="signout" class="quiet" type="button">Sign out</button>
+      </div>
+      <div class="toolbar">
+        <select id="days">
+          <option value="1">1 day</option>
+          <option value="7" selected>7 days</option>
+          <option value="30">30 days</option>
+          <option value="90">90 days</option>
+        </select>
+        <select id="env">
+          <option value="production" selected>Production</option>
+          <option value="preview">Preview</option>
+          <option value="development">Development</option>
+          <option value="all">All traffic</option>
+        </select>
+        <button id="load" class="primary" type="button">Refresh</button>
+        <button id="csv" class="quiet" type="button">Export CSV</button>
+      </div>
+      <nav>
+        <button data-page="overview" class="active">Overview</button>
+        <button data-page="games">Games</button>
+        <button data-page="participation">Participation</button>
+        <button data-page="offline">Offline</button>
+        <button data-page="feedback">Inbox</button>
+        <button data-page="quality">Quality</button>
+      </nav>
+      <main>
+        <p id="status">Loading…</p>
+        <section id="overview"></section>
+        <section id="games" class="hidden"></section>
+        <section id="participation" class="hidden"></section>
+        <section id="offline" class="hidden"></section>
+        <section id="feedback" class="hidden"></section>
+        <section id="quality" class="hidden"></section>
+      </main>
+    </div>
+
+    <script>
+      const ENDPOINT = window.ADMIN_API || 'https://vdcpqvmbrusbxsklwokc.supabase.co/functions/v1/admin-api';
+      const STORE = 'chereka.admin.token';
+      const GAMES = {
+        impostor: 'Impostor',
+        whos_the_liar: "Who's the Liar?",
+        taboo: 'Taboo',
+        most_likely: "Who's Most Likely To",
+        would_you_rather: 'Would You Rather',
+        bomb: 'Tikus Dinich',
+        quiz: 'Quiz',
+        gimbar: 'Gimbar',
+        mesob: 'Mesob',
+        mizan: 'Mizan',
+        wink_killer: 'Wink Killer',
+        insider: 'Insider',
+        ewnet_weys_saks: 'Ewnet weys Saks',
+        man_negn: 'Man Negn',
+      };
+      let data = null;
+      const $ = (id) => document.getElementById(id);
+
+      document.querySelectorAll('nav button').forEach((button) => {
+        button.onclick = () => {
+          document.querySelectorAll('nav button').forEach((item) => item.classList.remove('active'));
+          button.classList.add('active');
+          document.querySelectorAll('main section').forEach((section) => section.classList.add('hidden'));
+          $(button.dataset.page).classList.remove('hidden');
+        };
+      });
+
+      function currentToken() {
+        return $('token').value.trim() || localStorage.getItem(STORE) || '';
+      }
+
+      async function api(body) {
+        const token = currentToken();
+        const response = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+          body: JSON.stringify(body),
+        });
+        if (response.status === 401) {
+          localStorage.removeItem(STORE);
+          throw new Error('That code did not work.');
+        }
+        if (!response.ok) throw new Error('Could not load the dashboard.');
+        return response.json();
+      }
+
+      function showApp() {
+        $('gate').classList.add('hidden');
+        $('app').classList.remove('hidden');
+      }
+
+      function showGate(message) {
+        $('app').classList.add('hidden');
+        $('gate').classList.remove('hidden');
+        $('login-error').textContent = message || '';
+        $('token').focus();
+      }
+
+      function card(label, value, alert) {
+        return '<div class="card' + (alert ? ' alert' : '') + '"><span>' + label + '</span><strong>' + value + '</strong></div>';
+      }
+
+      function when(value) {
+        if (!value) return '';
+        const date = new Date(value);
+        return Number.isNaN(date.getTime()) ? value : date.toLocaleString();
+      }
+
+      function gameName(id) {
+        return GAMES[id] || id || '';
+      }
+
+      function empty(text) {
+        return '<div class="empty">' + text + '</div>';
+      }
+
+      function render() {
+        if (!data) return;
+        const o = data.overview;
+        $('overview').innerHTML = '<div class="cards">' +
+          card('Estimated installs', o.estimated_installs) +
+          card('New installs', o.new_installs) +
+          card('Games started', o.games_started) +
+          card('Completed', o.games_completed) +
+          card('Open inbox', (o.open_feedback || 0) + (o.open_telegram || 0) + (o.open_reports || 0), true) +
+          card('Open Telegram', o.open_telegram || 0, true) +
+          card('Open reports', o.open_reports) +
+          card('Errors', o.errors) +
+          '</div><p class="lede">' + data.labels.installs + ' Install counts are browsers or apps, not people.</p>';
+
+        const rows = Object.entries(data.games || {}).map(([game, stats]) =>
+          '<tr><td>' + gameName(game) + '</td><td>' + stats.started + '</td><td>' + stats.completed + '</td><td>' + stats.abandoned + '</td><td>' + stats.rematch + '</td><td>' + Math.round(stats.play / Math.max(stats.started, 1)) + '</td></tr>'
+        ).join('');
+        $('games').innerHTML = rows
+          ? '<table><thead><tr><th>Game</th><th>Started</th><th>Completed</th><th>Abandoned</th><th>Rematch</th><th>Avg play s</th></tr></thead><tbody>' + rows + '</tbody></table>'
+          : empty('No games in this range yet.');
+
+        $('participation').innerHTML = '<div class="cards">' +
+          card('Participations', o.participations) +
+          card('Known group sessions', o.known_group_sessions) +
+          card('Unknown group sessions', o.unknown_group_sessions) +
+          card('Average group size', o.average_group_size == null ? '—' : o.average_group_size.toFixed(1)) +
+          '</div><p class="lede">' + data.labels.participations + '</p>';
+
+        $('offline').innerHTML = (data.offline || []).length
+          ? '<div class="list">' + data.offline.map((row) => '<article class="item"><div>' + escapeHtml(row.name) + '</div><div class="meta">' + when(row.occurred_at) + '</div></article>').join('') + '</div>'
+          : empty('No offline download events in this range.');
+
+        $('feedback').innerHTML =
+          '<h2>Telegram</h2>' + messageList(data.telegram, 'telegram', 'No Telegram messages yet.') +
+          '<h2>App feedback</h2>' + messageList(data.feedback, 'feedback', 'No app feedback yet.') +
+          '<h2>Content reports</h2>' + messageList(data.reports, 'report', 'No content reports yet.');
+
+        $('quality').innerHTML = (data.errors || []).length
+          ? '<div class="list">' + data.errors.map((row) => '<article class="item"><header><strong>' + escapeHtml(row.message) + '</strong><span class="meta">' + when(row.occurred_at) + '</span></header><div class="meta">' + escapeHtml([gameName(row.game_id), row.platform].filter(Boolean).join(' · ')) + '</div></article>').join('') + '</div>'
+          : empty('No errors in this range.');
+      }
+
+      function messageList(rows, kind, emptyText) {
+        if (!rows || !rows.length) return empty(emptyText);
+        return '<div class="list">' + rows.map((row) => {
+          const who = kind === 'telegram'
+            ? (row.username ? '@' + row.username : (row.first_name || 'Telegram'))
+            : (kind === 'report' ? gameName(row.game_id) : (row.kind || 'Feedback'));
+          const detail = kind === 'report'
+            ? (row.card_id + ' · ' + row.reason + (row.comment ? ' — ' + row.comment : ''))
+            : row.message;
+          const pill = '<span class="pill ' + escapeHtml(row.status) + '">' + escapeHtml(row.status) + '</span>';
+          const action = row.status === 'resolved'
+            ? ''
+            : '<button class="quiet" data-kind="' + kind + '" data-id="' + row.id + '" data-status="resolved">Resolve</button>';
+          return '<article class="item"><header><div><strong>' + escapeHtml(who) + '</strong><div class="meta">' + when(row.created_at) + '</div></div>' + pill + '</header><div>' + escapeHtml(detail) + '</div>' + action + '</article>';
+        }).join('') + '</div>';
+      }
+
+      function escapeHtml(value) {
+        return String(value || '').replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[char]));
+      }
+
+      async function loadDashboard() {
+        $('status').textContent = 'Loading…';
+        data = await api({ action: 'overview', days: Number($('days').value), env: $('env').value });
+        render();
+        $('status').textContent = 'Updated just now.';
+        showApp();
+      }
+
+      $('login').onsubmit = async (event) => {
+        event.preventDefault();
+        $('login-error').textContent = '';
+        const token = $('token').value.trim();
+        if (!token) {
+          $('login-error').textContent = 'Enter the login code.';
+          return;
+        }
+        localStorage.setItem(STORE, token);
+        try {
+          await loadDashboard();
+        } catch (error) {
+          showGate(error.message);
+        }
+      };
+
+      $('load').onclick = async () => {
+        try {
+          await loadDashboard();
+        } catch (error) {
+          showGate(error.message);
+        }
+      };
+
+      $('signout').onclick = () => {
+        localStorage.removeItem(STORE);
+        $('token').value = '';
+        data = null;
+        showGate('');
+      };
+
+      document.body.addEventListener('click', async (event) => {
+        const button = event.target.closest('button[data-id]');
+        if (!button) return;
+        await api({ action: 'set_status', kind: button.dataset.kind, id: button.dataset.id, status: button.dataset.status });
+        $('load').click();
+      });
+
+      $('csv').onclick = () => {
+        if (!data) return;
+        const lines = ['game,started,completed,abandoned,rematch'];
+        for (const [game, stats] of Object.entries(data.games || {})) {
+          lines.push([game, stats.started, stats.completed, stats.abandoned, stats.rematch].join(','));
+        }
+        const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'chereka-games.csv';
+        link.click();
+      };
+
+      if (localStorage.getItem(STORE)) {
+        loadDashboard().catch((error) => showGate(error.message));
+      } else {
+        showGate('');
+      }
+    </script>
+  </body>
+</html>

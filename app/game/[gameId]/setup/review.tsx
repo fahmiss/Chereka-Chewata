@@ -30,6 +30,7 @@ import { useBombSession } from '../../../../src/domain/bomb/SessionContext';
 import { useBombSetup } from '../../../../src/domain/bomb/SetupContext';
 import { useSession } from '../../../../src/domain/impostor/SessionContext';
 import { useSetup } from '../../../../src/domain/impostor/SetupContext';
+import { IMPOSTOR_TWO_MIN_PLAYERS } from '../../../../src/domain/impostor/types';
 import { useLiarSession } from '../../../../src/domain/liar/SessionContext';
 import { useLiarSetup } from '../../../../src/domain/liar/SetupContext';
 import { useMostLikelySession } from '../../../../src/domain/mostLikely/SessionContext';
@@ -586,7 +587,7 @@ function ImpostorQuickSetup({ gameId }: { gameId: string }) {
             icon="mask"
             title={t('setup.impostors')}
             hint={
-              setup.players.length < 8
+              setup.players.length < IMPOSTOR_TWO_MIN_PLAYERS
                 ? t('setup.twoImpostorsLocked')
                 : t('setup.twoImpostorsHint')
             }
@@ -598,7 +599,7 @@ function ImpostorQuickSetup({ gameId }: { gameId: string }) {
                 {
                   value: 2,
                   label: t('setup.twoImpostors'),
-                  disabled: setup.players.length < 8,
+                  disabled: setup.players.length < IMPOSTOR_TWO_MIN_PLAYERS,
                 },
               ]}
               value={setup.impostorCount}

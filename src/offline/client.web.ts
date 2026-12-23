@@ -51,11 +51,22 @@ export function isOfflineSupported() {
   return typeof window !== 'undefined' && 'serviceWorker' in navigator && 'caches' in window;
 }
 
+function wait(ms: number) {
+  return new Promise<never>((_, reject) => {
+    window.setTimeout(() => reject(new Error('offline-timeout')), ms);
+  });
+}
+
 async function worker() {
   if (!isOfflineSupported()) return null;
-  registration = registration ?? (await navigator.serviceWorker.register('/sw.js'));
-  await navigator.serviceWorker.ready;
-  return navigator.serviceWorker.controller ?? registration.active;
+  try {
+    registration =
+      registration ?? (await Promise.race([navigator.serviceWorker.register('/sw.js'), wait(4000)]));
+    await Promise.race([navigator.serviceWorker.ready, wait(4000)]);
+    return navigator.serviceWorker.controller ?? registration.active;
+  } catch {
+    return null;
+  }
 }
 
 function ask<T>(message: object, timeoutMs = 30000): Promise<T> {
@@ -80,7 +91,10 @@ function ask<T>(message: object, timeoutMs = 30000): Promise<T> {
 async function loadManifest(): Promise<OfflineManifest | null> {
   try {
     const response = await fetch('/offline-manifest.json', { cache: 'no-store' });
-    if (response.ok) return response.json();
+    if (response.ok) {
+      const type = response.headers.get('content-type') || '';
+      if (type.includes('json')) return response.json();
+    }
   } catch {
     // Fall through to the cached copy.
   }
@@ -104,9 +118,7 @@ function remainingBytes(manifest: OfflineManifest, urls: string[], present: Set<
 }
 
 export async function registerOfflineWorker() {
-  if (!isOfflineSupported()) return null;
-  registration = await navigator.serviceWorker.register('/sw.js');
-  await navigator.serviceWorker.ready;
+  await worker();
   return registration;
 }
 

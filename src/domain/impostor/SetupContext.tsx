@@ -15,6 +15,7 @@ import {
   defaultPlayers,
   IMPOSTOR_MAX_PLAYERS,
   IMPOSTOR_MIN_PLAYERS,
+  IMPOSTOR_TWO_MIN_PLAYERS,
   type ContentLevel,
   type ImpostorSetup,
   type Player,
@@ -73,7 +74,7 @@ export function SetupProvider({ children }: { children: ReactNode }) {
     setSetup((prev) => ({
       ...prev,
       players,
-      impostorCount: players.length < 8 ? 1 : prev.impostorCount,
+      impostorCount: players.length < IMPOSTOR_TWO_MIN_PLAYERS ? 1 : prev.impostorCount,
     }));
   }, []);
 
@@ -100,7 +101,7 @@ export function SetupProvider({ children }: { children: ReactNode }) {
       return {
         ...prev,
         players,
-        impostorCount: players.length < 8 ? 1 : prev.impostorCount,
+        impostorCount: players.length < IMPOSTOR_TWO_MIN_PLAYERS ? 1 : prev.impostorCount,
       };
     });
   }, []);
@@ -141,7 +142,7 @@ export function SetupProvider({ children }: { children: ReactNode }) {
     setSetup((prev) => ({
       ...prev,
       players: group,
-      impostorCount: group.length < 8 ? 1 : prev.impostorCount,
+      impostorCount: group.length < IMPOSTOR_TWO_MIN_PLAYERS ? 1 : prev.impostorCount,
     }));
     return true;
   }, [lastGroup]);

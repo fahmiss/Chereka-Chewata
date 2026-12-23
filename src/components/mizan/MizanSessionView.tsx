@@ -32,6 +32,7 @@ import { ResultActions } from '../session/ResultActions';
 import { HoldHint, HoldToReveal, useHoldReveal } from '../session/HoldToReveal';
 import { PassPhoneHandoff } from '../session/PassPhoneHandoff';
 import { TeamScoreStrip } from '../session/Scoreboards';
+import { ReportCardButton } from '../session/ReportCardButton';
 import { SessionShell } from '../session/SessionShell';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
@@ -223,6 +224,7 @@ function GuessPhase({ session }: { session: MizanSession }) {
           onChange={(value) => apply((current) => setGuess(current, value))}
         />
         <SpectrumLabels session={session} />
+        <ReportCardButton game="mizan" cardId={session.spectrum.id} onReported={() => apply(skipSpectrum)} />
       </View>
     </SessionShell>
   );

@@ -90,6 +90,7 @@ export type ImpostorSession = {
 };
 
 export const IMPOSTOR_MIN_PLAYERS = 3;
+export const IMPOSTOR_TWO_MIN_PLAYERS = 4;
 export const IMPOSTOR_MAX_PLAYERS = 15;
 
 export function defaultImpostorSetup(players?: Player[]): ImpostorSetup {

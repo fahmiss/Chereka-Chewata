@@ -169,7 +169,7 @@ function startImpostor(count, extras = {}) {
   return session;
 }
 
-for (const [count, impostorCount] of [[3, 1], [8, 1], [8, 2], [15, 2]]) {
+for (const [count, impostorCount] of [[3, 1], [4, 1], [4, 2], [8, 1], [8, 2], [15, 2]]) {
   const session = startImpostor(count, { impostorCount, showCategoryToImpostor: true });
   const crew = session.roles.find((role) => role.role === 'crew');
   const spies = session.roles.filter((role) => role.role === 'impostor');
@@ -194,6 +194,9 @@ for (const [count, impostorCount] of [[3, 1], [8, 1], [8, 2], [15, 2]]) {
   });
   assert.equal(impostor.privateReveal(hidden, hidden.roles.find((role) => role.role === 'crew').playerId).showCategory, true);
 }
+const tooSmall = startImpostor(3, { impostorCount: 2 });
+assert.equal(tooSmall.setup.impostorCount, 1);
+assert.equal(tooSmall.roles.filter((role) => role.role === 'impostor').length, 1);
 console.log('PASS Impostor: crew sees category and word; Impostor category setting hides word and hint');
 
 let oneSpy = revealAllImpostor(startImpostor(5, { votingMode: 'group' }), impostor);
@@ -225,7 +228,7 @@ assert.notEqual(rematch.word.id, crewWin.word.id);
 assert.equal(rematch.setup.players.length, 5);
 console.log('PASS Impostor: one-Impostor accusation, final guess and rematch');
 
-let two = revealAllImpostor(startImpostor(8, { impostorCount: 2, votingMode: 'group' }), impostor);
+let two = revealAllImpostor(startImpostor(4, { impostorCount: 2, votingMode: 'group' }), impostor);
 assert.equal(two.setup.impostorCount, 2);
 two = impostor.nextClueOrDiscuss(two);
 two = impostor.startVoting(two);

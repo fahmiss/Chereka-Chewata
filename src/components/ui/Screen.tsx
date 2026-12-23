@@ -57,7 +57,7 @@ export function IconButton({ name, onPress, label, tint, disabled }: IconButtonP
       scaleTo={0.92}
       style={[styles.iconButton, disabled && styles.iconButtonDisabled]}
     >
-      <Icon name={name} size={20} color={tint ?? color.textSecondary} />
+      <Icon name={name} size={20} color={tint ?? color.textPrimary} strokeWidth={2.2} />
     </PressableScale>
   );
 }
@@ -75,8 +75,8 @@ const styles = StyleSheet.create({
     height: touchTarget.minimum,
     borderRadius: radius.pill,
     backgroundColor: overlay.glass,
-    borderWidth: 1,
-    borderColor: color.borderSubtle,
+    borderWidth: 1.5,
+    borderColor: 'rgba(246,239,226,0.88)',
     alignItems: 'center',
     justifyContent: 'center',
   },
