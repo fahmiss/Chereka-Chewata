@@ -1,7 +1,7 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
-import { Animated, Image, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Animated, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GAME_ART, HERO_HOME, WORDMARK } from '../src/components/brand/gameArt';
 import { GameCard } from '../src/components/ui/GameCard';
@@ -10,8 +10,10 @@ import { PressableScale } from '../src/components/ui/PressableScale';
 import { IconButton, Screen } from '../src/components/ui/Screen';
 import { GAMES, getGame, type GameCatalogEntry, type GameId } from '../src/domain/games';
 import { useT } from '../src/i18n';
+import { localizedGame } from '../src/i18n/gameCatalog';
 import { loadLastPlayedGame } from '../src/storage/lastPlayedGame';
 import { loadLastPlayerGroup } from '../src/storage/players';
+import { useAppLayout } from '../src/theme/layout';
 import { useEnterAnimation } from '../src/theme/motion';
 import { alpha, color, glow, mix, overlay, radius, space } from '../src/theme/tokens';
 import { family } from '../src/theme/typography';
@@ -63,7 +65,7 @@ function tonightsPick(): GameCatalogEntry {
 
 export default function HomeScreen() {
   const { t, uiFont } = useT();
-  const { width } = useWindowDimensions();
+  const { contentWidth: width } = useAppLayout();
   const insets = useSafeAreaInsets();
   const enter = useEnterAnimation(0, 16);
   const rows = useMemo(gridRows, []);
@@ -223,12 +225,14 @@ type FeatureRowProps = {
  * which repeated a scene the grid already shows.
  */
 function FeatureRow({ game, eyebrow, icon, actionLabel, onPress }: FeatureRowProps) {
+  const { t, uiFont } = useT();
+  const localized = localizedGame(game, t);
   const accent = game.accent;
   const art = GAME_ART[game.id]?.half ?? GAME_ART[game.id]?.wide;
   return (
     <PressableScale
       accessibilityRole="button"
-      accessibilityLabel={`${eyebrow}: ${game.name}. ${game.playerCountLabel}, ${game.sessionLengthLabel}`}
+      accessibilityLabel={`${eyebrow}: ${localized.name}. ${localized.playerCountLabel}, ${localized.sessionLengthLabel}`}
       onPress={onPress}
       haptic="medium"
       scaleTo={0.98}
@@ -256,15 +260,15 @@ function FeatureRow({ game, eyebrow, icon, actionLabel, onPress }: FeatureRowPro
         ) : null}
       </View>
       <View style={styles.featureCopy}>
-        <Text style={[styles.featureEyebrow, { color: accent }]}>{eyebrow}</Text>
-        <Text style={styles.featureTitle} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
-          {game.name}
+        <Text style={[styles.featureEyebrow, { color: accent }, uiFont ? { fontFamily: uiFont } : null]}>{eyebrow}</Text>
+        <Text style={[styles.featureTitle, uiFont ? { fontFamily: uiFont } : null]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+          {localized.name}
         </Text>
         <View style={styles.featureMeta}>
           <Icon name="users" size={13} color={color.textSecondary} />
-          <Text style={styles.featureMetaText}>{game.playerCountLabel}</Text>
+          <Text style={[styles.featureMetaText, uiFont ? { fontFamily: uiFont } : null]}>{localized.playerCountLabel}</Text>
           <Icon name="clock" size={13} color={color.textSecondary} />
-          <Text style={styles.featureMetaText}>{game.sessionLengthLabel}</Text>
+          <Text style={[styles.featureMetaText, uiFont ? { fontFamily: uiFont } : null]}>{localized.sessionLengthLabel}</Text>
         </View>
       </View>
       <View style={styles.featureAction}>

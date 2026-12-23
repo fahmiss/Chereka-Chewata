@@ -155,6 +155,7 @@ function useStartGame() {
  * ------------------------------------------------------------------ */
 
 function ManNegnQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameManNegn;
   const { setup, validation, persistPlayers } = useManNegnSetup();
   const { startSession, clearError } = useManNegnSession();
@@ -178,14 +179,14 @@ function ManNegnQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Man Negn?"
-      subtitle="See everyone else's secret identity, then discover your own with yes/no questions."
+      title={t('manNegn.name')}
+      subtitle={t('setup.manNegnSubtitle')}
       canStart={canStart}
-      footerNote={canStart ? 'Each player gets two chances to guess.' : 'Add 2–5 named players and choose categories with enough identities.'}
+      footerNote={canStart ? t('setup.manNegnReady') : t('setup.manNegnBlocked')}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => { void onStart(); }}
-      links={[playersLink(gameId, setup.players), categoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'identities')]}
+      links={[usePlayersLink(gameId, setup.players), useCategoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'identities')]}
     />
   );
 }
@@ -195,6 +196,7 @@ function ManNegnQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function EwnetQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameEwnetWeysSaks;
   const { setup, validation, persistPlayers, patchOptions } = useEwnetSetup();
   const { startSession, clearError } = useEwnetSession();
@@ -225,23 +227,23 @@ function EwnetQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Ewnet weys Saks"
-      subtitle="Write convincing lies, vote for the truth, and earn points when friends believe you."
+      title={t('ewnet.name')}
+      subtitle={t('setup.ewnetSubtitle')}
       canStart={canStart}
-      footerNote={canStart && cardCount < setup.roundCount ? `${cardCount} unique rounds available. Add categories for a longer match.` : startNote(canStart, cardCount)}
+      footerNote={canStart && cardCount < setup.roundCount ? t('setup.availableRounds', { count: cardCount }) : useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => { void onStart(); }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'questions'),
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'questions'),
       ]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="layers"
-            title="Rounds"
-            hint="Every round includes one bluff and one vote from every player."
+            title={t('setup.rounds')}
+            hint={t('setup.roundHint')}
             accent={accent}
           >
             <Segmented<3 | 5 | 7 | 10>
@@ -249,7 +251,7 @@ function EwnetQuickSetup({ gameId }: { gameId: string }) {
               value={setup.roundCount}
               onChange={(roundCount) => patchOptions({ roundCount })}
               options={[
-                { value: 3, label: '3 · Quick' },
+                { value: 3, label: `3 · ${t('setup.quickLabel')}` },
                 { value: 5, label: '5' },
                 { value: 7, label: '7' },
                 { value: 10, label: '10' },
@@ -267,6 +269,7 @@ function EwnetQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function QuizQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameQuiz;
   const { setup, validation, persistPlayers, patchOptions } = useQuizSetup();
   const { startSession, clearError } = useQuizSession();
@@ -299,16 +302,16 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
   const links: QuickLink[] = [
     {
       icon: setup.playMode === 'compete' ? 'trophy' : 'phone',
-      title: 'Play mode',
-      value: setup.playMode === 'compete' ? 'Compete' : 'Pass & Play',
+      title: t('setup.quizPlayMode'),
+      value: t(setup.playMode === 'compete' ? 'quiz.compete' : 'quiz.passPlay'),
       detail:
         setup.playMode === 'compete'
-          ? 'Named players · scoring · leaderboard'
-          : 'No names · no scores · pass after each answer',
+          ? t('setup.quizCompeteDetail')
+          : t('setup.quizCasualDetail'),
       href: '/game/quiz/mode',
     },
-    ...(setup.playMode === 'compete' ? [playersLink(gameId, setup.players)] : []),
-    categoriesLink(
+    ...(setup.playMode === 'compete' ? [usePlayersLink(gameId, setup.players)] : []),
+    useCategoriesLink(
       gameId,
       setup.categoryIds.length,
       totalCategories,
@@ -320,20 +323,20 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Quiz"
+      title={t('quiz.name')}
       subtitle={
         setup.playMode === 'compete'
-          ? 'Round-robin trivia with one point per correct answer.'
-          : 'Quick casual trivia. Answer, reveal, then pass the phone.'
+          ? t('setup.quizCompeteSubtitle')
+          : t('setup.quizCasualSubtitle')
       }
       canStart={canStart}
       footerNote={
         questionCount === 0
-          ? 'No questions match these categories and difficulty.'
+          ? t('setup.noQuestions')
           : !validation.playersOk
-            ? 'Add 2–12 named players before starting Compete.'
+            ? t('setup.quizPlayersBlocked')
             : questionCount < plannedQuestions
-              ? `${questionCount} unique questions match; the deck will recycle safely.`
+              ? t('setup.quizRecycle', { count: questionCount })
               : undefined
       }
       startError={startError}
@@ -344,8 +347,8 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
         <QuickControls>
           <QuickControlBlock
             icon="question"
-            title="Difficulty"
-            hint="Knowledge difficulty, separate from content maturity."
+            title={t('setup.difficulty')}
+            hint={t('setup.difficultyHint')}
             accent={accent}
           >
             <Segmented<QuizDifficultyFilter>
@@ -353,18 +356,18 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
               value={setup.difficulty}
               onChange={(difficulty) => patchOptions({ difficulty })}
               options={[
-                { value: 'easy', label: 'Easy' },
-                { value: 'medium', label: 'Medium' },
-                { value: 'hard', label: 'Hard' },
-                { value: 'mixed', label: 'Mixed' },
+                { value: 'easy', label: t('quiz.easy') },
+                { value: 'medium', label: t('quiz.medium') },
+                { value: 'hard', label: t('quiz.hard') },
+                { value: 'mixed', label: t('setup.mixed') },
               ]}
             />
           </QuickControlBlock>
           <QuickDivider />
           <QuickControlBlock
             icon="layers"
-            title={setup.playMode === 'compete' ? 'Rounds per player' : 'Questions'}
-            hint={setup.playMode === 'compete' ? `${setup.roundsPerPlayer} questions each · ${setup.roundsPerPlayer * setup.players.length} total. Each round uses the same difficulty for everyone.` : 'Total questions for the whole session.'}
+            title={t(setup.playMode === 'compete' ? 'setup.roundsPerPlayer' : 'setup.questionsTotal')}
+            hint={setup.playMode === 'compete' ? t('setup.quizRoundHint', { each: setup.roundsPerPlayer, total: setup.roundsPerPlayer * setup.players.length }) : t('setup.quizTotalHint')}
             accent={accent}
           >
             {setup.playMode === 'compete' ? <Segmented<3 | 5 | 10>
@@ -395,6 +398,7 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
 
 function BombQuickSetup({ gameId }: { gameId: string }) {
   const accent = getGame(gameId)?.accent ?? color.gameBomb;
+  const { t } = useT();
   const { setup, validation, persistPlayers } = useBombSetup();
   const { startSession, clearError } = useBombSession();
   const { settings } = useSettings();
@@ -430,77 +434,82 @@ function BombQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Tikus Dinich"
-      subtitle="Say a valid answer, then pass the hot potato before it becomes too hot."
+      title={t('bomb.name')}
+      subtitle={t('setup.bombSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => { void onStart(); }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'categories'),
-        contentLink(gameId, setup.contentLevels),
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'categories'),
+        useContentLink(gameId, setup.contentLevels),
       ]}
     />
   );
 }
 
-function playersLink(
+function usePlayersLink(
   gameId: string,
   players: Player[],
   { optional = false }: { optional?: boolean } = {},
 ): QuickLink {
+  const { t } = useT();
   const names = players
-    .map((player, index) => player.displayName.trim() || `Player ${index + 1}`)
+    .map((player, index) => player.displayName.trim() || `${t('manNegn.player')} ${index + 1}`)
     .join(', ');
   return {
     icon: 'users',
-    title: optional ? 'Names (optional)' : 'Players',
+    title: optional ? t('setup.namesOptional') : t('setup.players'),
     value: players.length
-      ? `${players.length} at the table`
-      : 'No names — pointing only',
-    detail: names || 'Add names to make prompts personal',
+      ? t('setup.atTable', { count: players.length })
+      : t('setup.noNames'),
+    detail: names || t('setup.addNames'),
     href: `/game/${gameId}/setup/players`,
   };
 }
 
-function categoriesLink(
+function useCategoriesLink(
   gameId: string,
   selected: number,
   total: number,
   cardCount: number,
   noun: string,
 ): QuickLink {
+  const { t } = useT();
+  const nounKey = (`setup.${noun}`) as Parameters<typeof t>[0];
   return {
     icon: 'layers',
-    title: 'Categories',
+    title: t('setup.categories'),
     value: selected === total ? `${total}` : `${selected}/${total}`,
-    detail: `${cardCount} ${noun} available`,
+    detail: t('setup.categoriesAvailable', { count: cardCount, noun: t(nounKey) }),
     href: `/game/${gameId}/setup/categories`,
   };
 }
 
-function contentLink(gameId: string, levels: string[]): QuickLink {
+function useContentLink(gameId: string, levels: string[]): QuickLink {
+  const { t } = useT();
   const availableLevels = levels.filter(isContentLevelAvailable);
   return {
     icon: 'lock',
     title: 'Content',
     value: availableLevels.length
-      ? availableLevels.map((level) => level[0]!.toUpperCase() + level.slice(1)).join(' + ')
-      : 'Choose content',
+      ? availableLevels.map((level) => t(`setup.${level}` as Parameters<typeof t>[0])).join(' + ')
+      : t('setup.chooseContent'),
     detail: featureFlags.spicyContent
-      ? 'Family · Friends · Spicy'
-      : 'Family · Friends · Spicy coming soon',
+      ? t('setup.contentLevels')
+      : t('setup.contentLevelsSoon'),
     href: `/game/${gameId}/setup/content-level`,
   };
 }
 
-function startNote(canStart: boolean, cardCount: number): string | undefined {
+function useStartNote(canStart: boolean, cardCount: number): string | undefined {
+  const { t } = useT();
   if (canStart) return undefined;
   return cardCount === 0
-    ? 'No cards match these categories and levels.'
-    : 'Finish the highlighted setup before starting.';
+    ? t('setup.noCards')
+    : t('setup.finishHighlighted');
 }
 
 /* ------------------------------------------------------------------ *
@@ -508,6 +517,7 @@ function startNote(canStart: boolean, cardCount: number): string | undefined {
  * ------------------------------------------------------------------ */
 
 function ImpostorQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameImpostor;
   const { setup, validation, persistPlayers, patchOptions } = useSetup();
   const { startSession, clearError } = useSession();
@@ -544,50 +554,50 @@ function ImpostorQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Impostor"
+      title={t('impostor.name')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(
           gameId,
           setup.categoryIds.length,
           totalCategories,
           cardCount,
           'cards',
         ),
-        contentLink(gameId, setup.contentLevels),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       more={{
         icon: 'sliders',
-        title: 'More options',
-        value: setup.votingMode === 'private' ? 'Private voting' : 'Group decides',
-        detail: `Random start ${setup.randomStartPlayer ? 'on' : 'off'}`,
+        title: t('setup.moreOptions'),
+        value: t(setup.votingMode === 'private' ? 'setup.privateVotingValue' : 'setup.groupDecides'),
+        detail: t('setup.randomStart', { state: t(setup.randomStartPlayer ? 'setup.on' : 'setup.off') }),
         href: `/game/${gameId}/setup/options`,
       }}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="mask"
-            title="Impostors"
+            title={t('setup.impostors')}
             hint={
               setup.players.length < 8
-                ? 'Two Impostors unlock with 8 or more players.'
-                : 'Two is an advanced game with a second clue and vote cycle.'
+                ? t('setup.twoImpostorsLocked')
+                : t('setup.twoImpostorsHint')
             }
             accent={accent}
           >
             <Segmented<1 | 2>
               options={[
-                { value: 1, label: '1 Impostor' },
+                { value: 1, label: t('setup.oneImpostor') },
                 {
                   value: 2,
-                  label: '2 Impostors',
+                  label: t('setup.twoImpostors'),
                   disabled: setup.players.length < 8,
                 },
               ]}
@@ -599,8 +609,8 @@ function ImpostorQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="Category hint"
-            hint="The Impostor sees the category, never the word."
+            label={t('setup.categoryHint')}
+            hint={t('setup.categoryHintHint')}
             value={setup.showCategoryToImpostor}
             onPress={() =>
               patchOptions({ showCategoryToImpostor: !setup.showCategoryToImpostor })
@@ -609,8 +619,8 @@ function ImpostorQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="2-minute discussion timer"
-            hint="Optional. The group can vote early."
+            label={t('setup.discussionTimer')}
+            hint={t('setup.discussionTimerHint')}
             value={setup.discussionTimerSeconds === 120}
             onPress={() =>
               patchOptions({
@@ -668,37 +678,37 @@ function LiarQuickSetup({ gameId }: { gameId: string }) {
       accent={accent}
       title={t('liar.name')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(
           gameId,
           setup.categoryIds.length,
           totalCategories,
           cardCount,
           'pairs',
         ),
-        contentLink(gameId, setup.contentLevels),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       controls={
         <QuickControls>
           <Toggle
             accent={accent}
-            label="Random answer order"
-            hint="On by default. The Liar may go first."
+            label={t('setup.randomOrder')}
+            hint={t('setup.randomOrderHint')}
             value={setup.randomAnswerOrder}
             onPress={() => patchOptions({ randomAnswerOrder: !setup.randomAnswerOrder })}
           />
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="Private pass-the-phone voting"
-            hint="Off by default. Group decides in the room, then taps one name."
+            label={t('setup.privateVoting')}
+            hint={t('setup.privateVotingHint')}
             value={setup.votingMode === 'private'}
             onPress={() =>
               patchOptions({
@@ -755,38 +765,38 @@ function TabooQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('taboo.name')}
-      subtitle="Two random balanced teams. Change only what your group needs."
+      subtitle={t('setup.tabooSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(
           gameId,
           setup.categoryIds.length,
           totalCategories,
           cardCount,
           'cards',
         ),
-        contentLink(gameId, setup.contentLevels),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       more={{
         icon: 'sliders',
-        title: 'More options',
-        value: setup.skipPenalty ? 'Skip costs a point' : 'Free skips',
-        detail: 'Max 3 skips per turn · violation −1',
+        title: t('setup.moreOptions'),
+        value: t(setup.skipPenalty ? 'setup.skipCosts' : 'setup.freeSkips'),
+        detail: t('setup.tabooMoreHint'),
         href: `/game/${gameId}/setup/options`,
       }}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="clock"
-            title="Turn length"
-            hint="Sudden-death turns always use 30 seconds."
+            title={t('setup.turnLength')}
+            hint={t('setup.suddenDeathHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -803,8 +813,8 @@ function TabooQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <QuickControlBlock
             icon="trophy"
-            title="Play to"
-            hint="Both teams get the same number of turns."
+            title={t('setup.playTo')}
+            hint={t('setup.equalTurnsHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -867,31 +877,31 @@ function MostLikelyQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('mostLikely.name')}
-      subtitle="Everyone points at once. Names are optional."
+      subtitle={t('setup.mostLikelySubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players, { optional: true }),
-        categoriesLink(
+        usePlayersLink(gameId, setup.players, { optional: true }),
+        useCategoriesLink(
           gameId,
           setup.categoryIds.length,
           totalCategories,
           cardCount,
           'prompts',
         ),
-        contentLink(gameId, setup.contentLevels),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="layers"
-            title="Session length"
-            hint="How many prompts before the wrap-up."
+            title={t('setup.sessionLength')}
+            hint={t('setup.promptCountHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -917,6 +927,7 @@ function MostLikelyQuickSetup({ gameId }: { gameId: string }) {
 
 function WouldRatherQuickSetup({ gameId }: { gameId: string }) {
   const accent = getGame(gameId)?.accent ?? color.gameWouldRather;
+  const { t } = useT();
   const { setup, validation, patchOptions } = useWouldRatherSetup();
   const { startSession, clearError } = useWouldRatherSession();
   const { settings } = useSettings();
@@ -947,29 +958,29 @@ function WouldRatherQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Would You Rather"
-      subtitle="No names needed. Argue, then tap the winner."
+      title={t('wouldRather.name')}
+      subtitle={t('setup.wouldSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={onStart}
       links={[
-        categoriesLink(
+        useCategoriesLink(
           gameId,
           setup.categoryIds.length,
           totalCategories,
           cardCount,
           'dilemmas',
         ),
-        contentLink(gameId, setup.contentLevels),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="layers"
-            title="Session length"
-            hint="How many dilemmas before the wrap-up."
+            title={t('setup.sessionLength')}
+            hint={t('setup.dilemmaCountHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -994,6 +1005,7 @@ function WouldRatherQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function GimbarQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameGimbar;
   const { setup, validation, persistPlayers, patchOptions } = useGimbarSetup();
   const { startSession, clearError } = useGimbarSession();
@@ -1030,23 +1042,23 @@ function GimbarQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Gimbar"
-      subtitle="Phone on the forehead, friends act it out. Every player takes a turn guessing."
+      title={t('gimbar.name')}
+      subtitle={t('setup.gimbarSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'cards'),
-        contentLink(gameId, setup.contentLevels),
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'cards'),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       controls={
         <QuickControls>
-          <QuickControlBlock icon="clock" title="Turn length" accent={accent}>
+          <QuickControlBlock icon="clock" title={t('setup.turnLength')} accent={accent}>
             <Segmented<number>
               accent={accent}
               value={setup.turnSeconds}
@@ -1061,8 +1073,8 @@ function GimbarQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <QuickControlBlock
             icon="refresh"
-            title="Turns each"
-            hint="How many times every player guesses."
+            title={t('setup.turnsEach')}
+            hint={t('setup.turnsEachHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -1081,8 +1093,8 @@ function GimbarQuickSetup({ gameId }: { gameId: string }) {
               <QuickDivider />
               <Toggle
                 accent={accent}
-                label="Tilt to answer"
-                hint="Off: tap the left or right half of the screen instead."
+                label={t('setup.tiltAnswer')}
+                hint={t('setup.tiltHint')}
                 value={setup.control === 'tilt'}
                 onPress={() =>
                   patchOptions({ control: setup.control === 'tilt' ? 'tap' : 'tilt' })
@@ -1101,6 +1113,7 @@ function GimbarQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function MesobQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameMesob;
   const { setup, validation, persistPlayers, patchOptions } = useMesobSetup();
   const { startSession, clearError } = useMesobSession();
@@ -1124,23 +1137,23 @@ function MesobQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Mesob"
+      title={t('mesob.name')}
       example="mesob"
-      subtitle="Two random teams. Everyone writes slips in private, then three rounds with the same slips."
+      subtitle={t('setup.mesobSubtitle')}
       canStart={canStart}
-      footerNote={canStart ? undefined : 'Add 4–20 named players before starting.'}
+      footerNote={canStart ? undefined : t('setup.addPlayers420')}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
-      links={[playersLink(gameId, setup.players), contentLink(gameId, setup.contentLevels)]}
+      links={[usePlayersLink(gameId, setup.players), useContentLink(gameId, setup.contentLevels)]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="pencil"
-            title="Slips each"
-            hint="Each player writes this many names or things."
+            title={t('setup.slipsEach')}
+            hint={t('setup.slipsEachHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -1155,7 +1168,7 @@ function MesobQuickSetup({ gameId }: { gameId: string }) {
             />
           </QuickControlBlock>
           <QuickDivider />
-          <QuickControlBlock icon="clock" title="Turn length" accent={accent}>
+          <QuickControlBlock icon="clock" title={t('setup.turnLength')} accent={accent}>
             <Segmented<number>
               accent={accent}
               value={setup.turnSeconds}
@@ -1170,8 +1183,8 @@ function MesobQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="Add deck slips"
-            hint="Two extra slips per player from the Gimbar deck, for groups short on ideas."
+            label={t('setup.addDeckSlips')}
+            hint={t('setup.addDeckSlipsHint')}
             value={setup.deckTopUp}
             onPress={() => patchOptions({ deckTopUp: !setup.deckTopUp })}
           />
@@ -1186,6 +1199,7 @@ function MesobQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function MizanQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameMizan;
   const { setup, validation, persistPlayers, patchOptions } = useMizanSetup();
   const { startSession, clearError } = useMizanSession();
@@ -1218,26 +1232,26 @@ function MizanQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Mizan"
+      title={t('mizan.name')}
       example="mizan"
-      subtitle="One clue, one hidden point between two opposites. Read each other's minds."
+      subtitle={t('setup.mizanSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
-      links={[playersLink(gameId, setup.players), contentLink(gameId, setup.contentLevels)]}
+      links={[usePlayersLink(gameId, setup.players), useContentLink(gameId, setup.contentLevels)]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="users"
-            title="Mode"
+            title={t('setup.mode')}
             hint={
               teamsAllowed
-                ? 'Teams race to a score. Together plays a set of rounds as one side.'
-                : 'Teams unlock with 4 or more players.'
+                ? t('setup.modeTeamsHint')
+                : t('setup.modeLockedHint')
             }
             accent={accent}
           >
@@ -1246,14 +1260,14 @@ function MizanQuickSetup({ gameId }: { gameId: string }) {
               value={mode}
               onChange={(next) => patchOptions({ mode: next })}
               options={[
-                { value: 'teams', label: 'Teams', disabled: !teamsAllowed },
-                { value: 'together', label: 'Together' },
+                { value: 'teams', label: t('setup.teams'), disabled: !teamsAllowed },
+                { value: 'together', label: t('setup.together') },
               ]}
             />
           </QuickControlBlock>
           <QuickDivider />
           {mode === 'teams' ? (
-            <QuickControlBlock icon="trophy" title="Play to" accent={accent}>
+            <QuickControlBlock icon="trophy" title={t('setup.playTo')} accent={accent}>
               <Segmented<number>
                 accent={accent}
                 value={setup.pointsToWin}
@@ -1266,7 +1280,7 @@ function MizanQuickSetup({ gameId }: { gameId: string }) {
               />
             </QuickControlBlock>
           ) : (
-            <QuickControlBlock icon="layers" title="Rounds" accent={accent}>
+            <QuickControlBlock icon="layers" title={t('setup.rounds')} accent={accent}>
               <Segmented<number>
                 accent={accent}
                 value={setup.rounds}
@@ -1290,6 +1304,7 @@ function MizanQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function WinkKillerQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameWinkKiller;
   const { setup, validation, persistPlayers, patchOptions } = useWinkKillerSetup();
   const { startSession, clearError } = useWinkKillerSession();
@@ -1315,23 +1330,23 @@ function WinkKillerQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Wink Killer"
-      subtitle="Sit in a circle where everyone can see each other's eyes. The phone deals secret roles."
+      title={t('wink.name')}
+      subtitle={t('setup.winkSubtitle')}
       canStart={canStart}
-      footerNote={canStart ? undefined : 'Add 4–30 named players before starting.'}
+      footerNote={canStart ? undefined : t('setup.addPlayers430')}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
-      links={[playersLink(gameId, setup.players)]}
+      links={[usePlayersLink(gameId, setup.players)]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="eyeOff"
-            title="Killers"
+            title={t('setup.killers')}
             hint={
-              twoAllowed ? 'Two killers know each other.' : 'Two killers unlock with 8 or more players.'
+              twoAllowed ? t('setup.twoKillersHint') : t('setup.twoKillersLocked')
             }
             accent={accent}
           >
@@ -1340,19 +1355,19 @@ function WinkKillerQuickSetup({ gameId }: { gameId: string }) {
               value={twoAllowed ? setup.killerCount : 1}
               onChange={(killerCount) => patchOptions({ killerCount })}
               options={[
-                { value: 1, label: '1 Killer' },
-                { value: 2, label: '2 Killers', disabled: !twoAllowed },
+                { value: 1, label: t('setup.oneKiller') },
+                { value: 2, label: t('setup.twoKillers'), disabled: !twoAllowed },
               ]}
             />
           </QuickControlBlock>
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="Public Detective"
+            label={t('setup.detective')}
             hint={
               detectiveAllowed
-                ? 'One known Detective makes every accusation, with 3 guesses.'
-                : 'Needs 5 or more players. Off: anyone may accuse.'
+                ? t('setup.detectiveHint')
+                : t('setup.detectiveLocked')
             }
             value={detectiveAllowed && setup.detective}
             onPress={() => {
@@ -1370,6 +1385,7 @@ function WinkKillerQuickSetup({ gameId }: { gameId: string }) {
  * ------------------------------------------------------------------ */
 
 function InsiderQuickSetup({ gameId }: { gameId: string }) {
+  const { t } = useT();
   const accent = getGame(gameId)?.accent ?? color.gameInsider;
   const { setup, validation, persistPlayers, patchOptions } = useInsiderSetup();
   const { startSession, clearError } = useInsiderSession();
@@ -1406,27 +1422,27 @@ function InsiderQuickSetup({ gameId }: { gameId: string }) {
   return (
     <QuickSetup
       accent={accent}
-      title="Insider"
+      title={t('insider.name')}
       example="insider"
-      subtitle="Twenty questions against the clock, with a hidden helper among you."
+      subtitle={t('setup.insiderSubtitle')}
       canStart={canStart}
-      footerNote={startNote(canStart, cardCount)}
+      footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
       onClearError={() => setStartError(null)}
       onStart={() => {
         void onStart();
       }}
       links={[
-        playersLink(gameId, setup.players),
-        categoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'words'),
-        contentLink(gameId, setup.contentLevels),
+        usePlayersLink(gameId, setup.players),
+        useCategoriesLink(gameId, setup.categoryIds.length, totalCategories, cardCount, 'words'),
+        useContentLink(gameId, setup.contentLevels),
       ]}
       controls={
         <QuickControls>
           <QuickControlBlock
             icon="clock"
-            title="Time to find the word"
-            hint="Run out and everyone loses."
+            title={t('setup.findTime')}
+            hint={t('setup.findTimeHint')}
             accent={accent}
           >
             <Segmented<number>
@@ -1443,8 +1459,8 @@ function InsiderQuickSetup({ gameId }: { gameId: string }) {
           <QuickDivider />
           <Toggle
             accent={accent}
-            label="Private pass-the-phone voting"
-            hint="Off by default. Group decides in the room, then taps one name."
+            label={t('setup.privateVoting')}
+            hint={t('setup.privateVotingHint')}
             value={setup.votingMode === 'private'}
             onPress={() =>
               patchOptions({ votingMode: setup.votingMode === 'private' ? 'group' : 'private' })

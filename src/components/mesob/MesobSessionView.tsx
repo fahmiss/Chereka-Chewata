@@ -35,8 +35,7 @@ import {
   submitSlips,
   undoGuess,
 } from '../../domain/mesob/machine';
-import { MESOB_ROUND_RULES, type MesobSession } from '../../domain/mesob/types';
-import { teamLabel } from '../../domain/shared/utils';
+import type { MesobSession } from '../../domain/mesob/types';
 import { hapticSuccess } from '../../theme/haptics';
 import { useEnterAnimation } from '../../theme/motion';
 import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
@@ -55,6 +54,8 @@ import { PressableScale } from '../ui/PressableScale';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
+import { useT } from '../../i18n';
+import type { MessageKey } from '../../i18n/en';
 
 const ACCENT = color.gameMesob;
 const STAGES = ['fill', 'play', 'summary', 'result'] as const;
@@ -73,19 +74,28 @@ function endGame(clearSession: () => void) {
   clearSession();
 }
 
+function useRoundRule(round: 1 | 2 | 3) {
+  const { t } = useT();
+  return {
+    title: t(`mesob.round${round}Title` as MessageKey),
+    rule: t(`mesob.round${round}Rule` as MessageKey),
+  };
+}
+
 function EntryHandoff({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMesobSession();
   const writerId = currentWriterId(session);
   return (
     <PassPhoneHandoff
-      name={writerId ? getMesobPlayerName(session, writerId) : 'Player'}
+      name={writerId ? getMesobPlayerName(session, writerId) : t('mesob.player')}
       index={session.entryIndex + 1}
       total={session.entryOrder.length}
       accent={ACCENT}
-      eyebrow="Fill the mesob"
+      eyebrow={t('mesob.fill')}
       stage="fill"
       stages={STAGES}
-      note="You'll write a few slips in private. Keep them secret until the game."
+      note={t('mesob.fillNote')}
       onReady={() => apply(beginEntry)}
       onEndGame={() => endGame(clearSession)}
     />
@@ -115,34 +125,35 @@ function MesobScores({
 }
 
 function EntryPhase({ session }: { session: MesobSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useMesobSession();
   const count = session.setup.wordsPerPlayer;
   const [texts, setTexts] = useState<string[]>(() => Array.from({ length: count }, () => ''));
   const writerId = currentWriterId(session);
-  const name = writerId ? getMesobPlayerName(session, writerId) : 'Player';
+  const name = writerId ? getMesobPlayerName(session, writerId) : t('mesob.player');
 
   const problems = useMemo(() => {
     const keys = texts.map((text) => normalizeSlip(text).toLowerCase());
     return texts.map((text, index) => {
       const key = keys[index]!;
       if (!key) return null;
-      if (keys.indexOf(key) !== index) return 'You already wrote this one.';
-      if (isDuplicateSlip(session, text)) return 'Already in the mesob. Try another.';
+      if (keys.indexOf(key) !== index) return t('mesob.duplicateOwn');
+      if (isDuplicateSlip(session, text)) return t('mesob.duplicateBasket');
       return null;
     });
-  }, [session, texts]);
+  }, [session, t, texts]);
 
   const filled = texts.filter((text) => normalizeSlip(text)).length;
   const ready = filled === count && problems.every((problem) => !problem);
 
   return (
     <SessionShell
-      eyebrow={`Slips · ${session.entryIndex + 1}/${session.entryOrder.length}`}
+      eyebrow={t('mesob.slipsProgress', { n: session.entryIndex + 1, total: session.entryOrder.length })}
       stage="fill"
       stages={STAGES}
-      title={`${name}, add ${count}`}
+      title={t('mesob.addCount', { name, count })}
       headingStyle="context"
-      subtitle="Names, places or things the whole room could guess. Famous people, family jokes, foods."
+      subtitle={t('mesob.entryHint')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
     >
@@ -173,14 +184,14 @@ function EntryPhase({ session }: { session: MesobSession }) {
                       current.map((item, itemIndex) => (itemIndex === index ? value : item)),
                     )
                   }
-                  placeholder={index === 0 ? 'e.g. Abebe Bikila' : 'Another slip'}
+                  placeholder={t(index === 0 ? 'mesob.example' : 'mesob.anotherSlip')}
                   placeholderTextColor={color.textMuted}
                   maxLength={MESOB_SLIP_MAX_LENGTH}
                   autoCapitalize="words"
                   autoCorrect={false}
                   returnKeyType={index === count - 1 ? 'done' : 'next'}
-                  style={[type.titleMd, styles.input]}
-                  accessibilityLabel={`Slip ${index + 1}`}
+                  style={[type.titleMd, styles.input, uiFont ? { fontFamily: uiFont } : null]}
+                  accessibilityLabel={t('mesob.slipsProgress', { n: index + 1, total: count })}
                 />
               </View>
               {problems[index] ? (
@@ -190,13 +201,13 @@ function EntryPhase({ session }: { session: MesobSession }) {
           ))}
 
           <PrimaryButton
-            label="Drop them in"
+            label={t('mesob.dropIn')}
             icon="box"
             disabled={!ready}
             onPress={() => apply((current) => submitSlips(current, texts))}
           />
           <SecondaryButton
-            label="Let the deck pick for me"
+            label={t('mesob.deckPick')}
             quiet
             onPress={() => apply(fillFromDeck)}
           />
@@ -207,15 +218,16 @@ function EntryPhase({ session }: { session: MesobSession }) {
 }
 
 function RoundIntroPhase({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMesobSession();
-  const rule = MESOB_ROUND_RULES[session.round];
+  const rule = useRoundRule(session.round);
   const enter = useEnterAnimation(1, 16);
   const describerId = currentDescriberId(session);
   const carrySeconds = session.carryMs ? Math.ceil(session.carryMs / 1000) : null;
 
   return (
     <SessionShell
-      eyebrow={`Round ${session.round} of 3`}
+      eyebrow={t('mesob.roundOf', { round: session.round })}
       stage="play"
       stages={STAGES}
       title={rule.title}
@@ -223,7 +235,7 @@ function RoundIntroPhase({ session }: { session: MesobSession }) {
       subtitle={rule.rule}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Start round" icon="chevronRight" onPress={() => apply(startRound)} />}
+      footer={<PrimaryButton label={t('mesob.startRound')} icon="chevronRight" onPress={() => apply(startRound)} />}
     >
       <Animated.View style={[styles.stack, enter]}>
         {session.round > 1 ? (
@@ -231,16 +243,16 @@ function RoundIntroPhase({ session }: { session: MesobSession }) {
         ) : null}
         <Surface accent={ACCENT} active contentStyle={styles.card}>
           <Text style={[type.eyebrow, { color: ACCENT }]}>
-            {session.slips.length} slips in the mesob
+            {t('mesob.slipsIn', { count: session.slips.length })}
           </Text>
           <Text style={[type.body, styles.secondary]}>
             {session.round === 1
-              ? 'Same slips all game. Remember them: they come back in rounds 2 and 3.'
-              : 'Every slip goes back in. Same slips, harder rule.'}
+              ? t('mesob.sameSlips')
+              : t('mesob.harderRule')}
           </Text>
           {carrySeconds && describerId ? (
             <Text style={[type.bodyStrong, { color: ACCENT }]}>
-              {getMesobPlayerName(session, describerId)} keeps going with {carrySeconds}s.
+              {t('mesob.keepsGoing', { name: getMesobPlayerName(session, describerId), seconds: carrySeconds })}
             </Text>
           ) : null}
         </Surface>
@@ -250,41 +262,43 @@ function RoundIntroPhase({ session }: { session: MesobSession }) {
 }
 
 function TurnReadyPhase({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMesobSession();
   const describerId = currentDescriberId(session);
-  const name = describerId ? getMesobPlayerName(session, describerId) : 'Player';
+  const name = describerId ? getMesobPlayerName(session, describerId) : t('mesob.player');
   const seconds = Math.ceil(session.turnMs / 1000);
-  const rule = MESOB_ROUND_RULES[session.round];
+  const rule = useRoundRule(session.round);
   const enter = useEnterAnimation(1, 16);
 
   return (
     <SessionShell
-      eyebrow={`Round ${session.round} · ${rule.title}`}
+      eyebrow={t('mesob.roundRule', { round: session.round, rule: rule.title })}
       stage="play"
       stages={STAGES}
-      title={`${teamLabel(session.activeTeam)}: ${name}`}
+      title={t('mesob.teamPlayer', { team: t(session.activeTeam === 'a' ? 'common.teamA' : 'common.teamB'), name })}
       headingStyle="context"
-      instruction={`Only ${name} looks at the phone. ${rule.rule}`}
+      instruction={t('mesob.onlyLooks', { name, rule: rule.rule })}
       scrollable
       centerContent
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label={`Start ${seconds}s`} icon="clock" onPress={() => apply(beginTurn)} />}
+      footer={<PrimaryButton label={t('mesob.startSeconds', { seconds })} icon="clock" onPress={() => apply(beginTurn)} />}
     >
       <Animated.View style={[styles.stack, enter]}>
         <MesobScores session={session} activeTeam={session.activeTeam} />
-        <Text style={[type.mono, styles.secondary]}>{session.basket.length} slips left this round</Text>
+        <Text style={[type.mono, styles.secondary]}>{t('mesob.slipsLeft', { count: session.basket.length })}</Text>
       </Animated.View>
     </SessionShell>
   );
 }
 
 function PlayingPhase({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMesobSession();
   const paused = session.phase === 'paused';
   const playCorrect = useSoundEffect(CORRECT_SOUND, SOUND_VOLUME.cue);
   const playTick = useSoundEffect(TICK_SOUND, SOUND_VOLUME.soft);
-  const rule = MESOB_ROUND_RULES[session.round];
+  const rule = useRoundRule(session.round);
   const slip = slipById(session, session.currentSlipId);
 
   useSessionKeepAwake(!paused);
@@ -313,8 +327,8 @@ function PlayingPhase({ session }: { session: MesobSession }) {
 
   return (
     <SessionShell
-      eyebrow={paused ? 'Paused' : `Round ${session.round} · ${rule.title}`}
-      instruction={paused ? 'The slip stays hidden until you resume.' : rule.rule}
+      eyebrow={paused ? t('mesob.paused') : t('mesob.roundRule', { round: session.round, rule: rule.title })}
+      instruction={paused ? t('mesob.hiddenPaused') : rule.rule}
       stage="play"
       stages={STAGES}
       accent={urgent ? color.dangerUrgency : ACCENT}
@@ -323,7 +337,7 @@ function PlayingPhase({ session }: { session: MesobSession }) {
         <>
           <PressableScale
             accessibilityRole="button"
-            accessibilityLabel="Got it"
+            accessibilityLabel={t('mesob.gotIt')}
             disabled={paused || !slip}
             onPress={() => {
               playCorrect();
@@ -335,12 +349,12 @@ function PlayingPhase({ session }: { session: MesobSession }) {
             style={[styles.correctButton, paused && styles.dim]}
           >
             <Icon name="check" size={22} color={color.void} strokeWidth={2.8} />
-            <Text style={[type.button, styles.correctLabel]}>Got it</Text>
+            <Text style={[type.button, styles.correctLabel]}>{t('mesob.gotIt')}</Text>
           </PressableScale>
           <View style={styles.row}>
             <View style={styles.half}>
               <SecondaryButton
-                label="Skip"
+                label={t('mesob.skip')}
                 icon="shuffle"
                 disabled={paused || session.basket.length < 2}
                 onPress={() => apply(markSkip)}
@@ -348,7 +362,7 @@ function PlayingPhase({ session }: { session: MesobSession }) {
             </View>
             <View style={styles.half}>
               <SecondaryButton
-                label={paused ? 'Resume' : 'Pause'}
+                label={t(paused ? 'mesob.resume' : 'mesob.pause')}
                 onPress={() => apply(paused ? resumeTurn : pauseTurn)}
               />
             </View>
@@ -361,7 +375,7 @@ function PlayingPhase({ session }: { session: MesobSession }) {
           {String(leftSeconds).padStart(2, '0')}
         </Text>
         <Text style={[type.mono, styles.secondary]}>
-          +{session.turnGuessed.length} · {session.basket.length} left
+          {t('mesob.turnProgress', { guessed: session.turnGuessed.length, left: session.basket.length })}
         </Text>
       </View>
       <View style={styles.track}>
@@ -376,7 +390,7 @@ function PlayingPhase({ session }: { session: MesobSession }) {
       <ScrollView style={styles.flex} showsVerticalScrollIndicator={false} contentContainerStyle={styles.slipArea}>
         <Surface accent={ACCENT} active contentStyle={styles.slipCard}>
           {paused ? (
-            <Text style={[type.body, styles.secondary]}>Paused. The slip is hidden.</Text>
+            <Text style={[type.body, styles.secondary]}>{t('mesob.pausedHidden')}</Text>
           ) : (
             <>
               <Text style={[type.eyebrow, { color: ACCENT }]}>{rule.title}</Text>
@@ -392,26 +406,27 @@ function PlayingPhase({ session }: { session: MesobSession }) {
 }
 
 function TurnSummaryPhase({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMesobSession();
   const playTimeUp = useSoundEffect(TIME_UP_SOUND, SOUND_VOLUME.result);
-  const team = teamLabel(session.activeTeam);
+  const team = t(session.activeTeam === 'a' ? 'common.teamA' : 'common.teamB');
 
   useEffect(() => playTimeUp(), [playTimeUp]);
 
   return (
     <SessionShell
-      eyebrow="Time"
+      eyebrow={t('mesob.time')}
       stage="summary"
       stages={STAGES}
-      title={`${team} got ${session.turnGuessed.length}`}
+      title={t('mesob.teamGot', { team, count: session.turnGuessed.length })}
       subtitle={
         session.turnGuessed.length
-          ? 'Tap a slip to put it back if it was not really guessed.'
-          : 'Nothing guessed this turn.'
+          ? t('mesob.fixSlip')
+          : t('mesob.noneGuessed')
       }
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Next team" icon="chevronRight" onPress={() => apply(confirmTurn)} />}
+      footer={<PrimaryButton label={t('mesob.nextTeam')} icon="chevronRight" onPress={() => apply(confirmTurn)} />}
     >
       <MesobScores session={session} activeTeam={session.activeTeam} />
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.guessList}>
@@ -429,7 +444,7 @@ function TurnSummaryPhase({ session }: { session: MesobSession }) {
             <Text style={[type.titleMd, styles.guessText]} numberOfLines={2}>
               {slipById(session, slipId)?.text ?? ''}
             </Text>
-            <Text style={[type.label, styles.secondary]}>Undo</Text>
+            <Text style={[type.label, styles.secondary]}>{t('mesob.undo')}</Text>
           </PressableScale>
         ))}
       </ScrollView>
@@ -438,34 +453,35 @@ function TurnSummaryPhase({ session }: { session: MesobSession }) {
 }
 
 function FinalPhase({ session }: { session: MesobSession }) {
+  const { t } = useT();
   const { rematch, clearSession } = useMesobSession();
   const playWin = useSoundEffect(WIN_SOUND, SOUND_VOLUME.result);
   const headline =
     session.winner === 'tie'
-      ? 'It’s a tie'
+      ? t('mesob.tie')
       : session.winner
-        ? `${teamLabel(session.winner)} wins`
-        : 'Game over';
+        ? t('mesob.teamWins', { team: t(session.winner === 'a' ? 'common.teamA' : 'common.teamB') })
+        : t('mesob.gameOver');
 
   useEffect(() => playWin(), [playWin]);
 
   return (
     <SessionShell
-      eyebrow="Mesob empty"
+      eyebrow={t('mesob.empty')}
       stage="result"
       stages={STAGES}
       accent={ACCENT}
       footer={
-        <ResultActions gameId="mesob" onPlayAgain={() => rematch()} onLeave={clearSession} replayHint="New slips and shuffled teams." />
+        <ResultActions gameId="mesob" onPlayAgain={() => rematch()} onLeave={clearSession} replayHint={t('mesob.replayHint')} />
       }
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.stack}>
         <ResultHero scene="celebrate" accent={ACCENT} title={headline} detail={session.winner === 'tie'
-          ? `Both teams guessed ${session.scores.a} slips across the three rounds.`
-          : `${session.winner === 'a' || session.winner === 'b' ? teamLabel(session.winner) : 'The leading team'} guessed the most slips across all three rounds. Final score: ${session.scores.a}–${session.scores.b} (Team A–Team B).`} />
+          ? t('mesob.tieDetail', { score: session.scores.a })
+          : t('mesob.winDetail', { team: session.winner === 'a' || session.winner === 'b' ? t(session.winner === 'a' ? 'common.teamA' : 'common.teamB') : '', a: session.scores.a, b: session.scores.b })} />
         <MesobScores session={session} activeTeam={null} />
         <Surface contentStyle={styles.card}>
-          <Text style={[type.eyebrow, styles.secondary]}>What was in the mesob</Text>
+          <Text style={[type.eyebrow, styles.secondary]}>{t('mesob.contents')}</Text>
           <Text style={[type.body, styles.secondary]}>
             {session.slips.map((slip) => slip.text).join(' · ')}
           </Text>

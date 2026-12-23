@@ -5,6 +5,7 @@ import { color, overlay, radius, touchTarget } from '../../theme/tokens';
 import { Backdrop } from './Backdrop';
 import { Icon, type IconName } from './Icon';
 import { PressableScale } from './PressableScale';
+import { ScreenFrame } from './ScreenFrame';
 
 type ScreenProps = {
   children: ReactNode;
@@ -27,9 +28,11 @@ export function Screen({
   return (
     <View style={styles.root}>
       <Backdrop accent={accent} intensity={intensity} />
-      <SafeAreaView style={[styles.safe, style]} edges={edges}>
-        {children}
-      </SafeAreaView>
+      <ScreenFrame>
+        <SafeAreaView style={[styles.safe, style]} edges={edges}>
+          {children}
+        </SafeAreaView>
+      </ScreenFrame>
     </View>
   );
 }

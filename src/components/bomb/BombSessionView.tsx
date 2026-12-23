@@ -20,6 +20,7 @@ import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { GlyphDisk } from '../ui/GlyphDisk';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameBomb;
 const STAGES = ['ready', 'pass', 'boom'] as const;
@@ -108,24 +109,25 @@ function useHeatAnimation() {
 
 function ReadyPhase({ session }: { session: BombSession }) {
   const { dispatch, clearSession } = useBombSession();
+  const { t, uiFont } = useT();
   const starter = getBombPlayerName(session, session.startingPlayerId);
   const card = currentBombCard(session);
   const enter = useEnterAnimation(1, 16);
 
   return (
     <SessionShell
-      eyebrow={`Round ${session.roundNumber}`}
-      title={`${starter} starts`}
+      eyebrow={t('bomb.round', { n: session.roundNumber })}
+      title={t('bomb.starter', { starter })}
       headingStyle="context"
-      instruction="Give an answer, then pass the phone. The ending time stays hidden."
+      instruction={t('bomb.instruction')}
       stage="ready"
       stages={STAGES}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <>
-          <PrimaryButton label="Heat the potato" icon="flame" onPress={dispatch.startBomb} />
-          <SecondaryButton label="Skip category" onPress={dispatch.skipCard} />
+          <PrimaryButton label={t('bomb.heat')} icon="flame" onPress={dispatch.startBomb} />
+          <SecondaryButton label={t('bomb.skip')} onPress={dispatch.skipCard} />
           {card ? <ReportCardButton game="bomb" cardId={card.id} onReported={dispatch.skipCard} /> : null}
         </>
       }
@@ -134,7 +136,7 @@ function ReadyPhase({ session }: { session: BombSession }) {
         <Animated.View style={enter}>
           <Surface accent={ACCENT} active contentStyle={styles.categoryCard}>
             <GlyphDisk icon="potato" accent={ACCENT} size={86} />
-            <Text style={[type.eyebrow, { color: ACCENT }]}>Category</Text>
+            <Text style={[type.eyebrow, { color: ACCENT }, uiFont ? { fontFamily: uiFont } : null]}>{t('bomb.category')}</Text>
             <Text
               style={[
                 styles.category,
@@ -152,6 +154,7 @@ function ReadyPhase({ session }: { session: BombSession }) {
 
 function PlayingPhase({ session }: { session: BombSession }) {
   const { dispatch, clearSession } = useBombSession();
+  const { t, uiFont, uiFontBold } = useT();
   const starter = getBombPlayerName(session, session.startingPlayerId);
   const enter = useEnterAnimation(1, 12);
   const heatAnimation = useHeatAnimation();
@@ -184,7 +187,7 @@ function PlayingPhase({ session }: { session: BombSession }) {
 
   return (
     <SessionShell
-      eyebrow="Live round"
+      eyebrow={t('bomb.liveRound')}
       scrollable
       centerContent
       stage="pass"
@@ -194,7 +197,7 @@ function PlayingPhase({ session }: { session: BombSession }) {
     >
       <Animated.View style={[styles.playingBody, enter]}>
         <Surface accent={ACCENT} active style={styles.promptSurface} contentStyle={styles.promptCard}>
-          <Text style={[type.eyebrow, styles.promptLabel]}>Your category</Text>
+          <Text style={[type.eyebrow, styles.promptLabel, uiFont ? { fontFamily: uiFont } : null]}>{t('bomb.yourCategory')}</Text>
           <Text
             style={[
               styles.playingCategory,
@@ -211,16 +214,16 @@ function PlayingPhase({ session }: { session: BombSession }) {
           </Animated.View>
           <View style={styles.liveBadge}>
             <Animated.View style={[styles.liveDot, { opacity: heatAnimation.ring.opacity }]} />
-            <Text style={[type.mono, styles.liveBadgeText]}>POTATO HOT</Text>
+            <Text style={[type.mono, styles.liveBadgeText, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('bomb.hot')}</Text>
           </View>
         </View>
 
         <View style={styles.passRule}>
-          <Text style={styles.passRuleStrong}>ONE ANSWER</Text>
+          <Text style={[styles.passRuleStrong, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('bomb.oneAnswer')}</Text>
           <Icon name="chevronRight" size={18} color={ACCENT} strokeWidth={2.5} />
-          <Text style={styles.passRuleStrong}>PASS IT</Text>
+          <Text style={[styles.passRuleStrong, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('bomb.passIt')}</Text>
         </View>
-        <Text style={[type.label, styles.starterLabel]}>STARTED WITH {starter.toUpperCase()} · NO REPEATS</Text>
+        <Text style={[type.label, styles.starterLabel, uiFont ? { fontFamily: uiFont } : null]}>{t('bomb.started', { starter })}</Text>
       </Animated.View>
     </SessionShell>
   );
@@ -228,6 +231,7 @@ function PlayingPhase({ session }: { session: BombSession }) {
 
 function ExplodedPhase(_: { session: BombSession }) {
   const { dispatch, clearSession } = useBombSession();
+  const { t, uiFont, uiFontBold } = useT();
 
   useEffect(() => {
     hapticHeavy();
@@ -235,20 +239,20 @@ function ExplodedPhase(_: { session: BombSession }) {
 
   return (
     <SessionShell
-      eyebrow="Round over"
+      eyebrow={t('bomb.roundOver')}
       stage="boom"
       stages={STAGES}
       accent={color.dangerUrgency}
       onEndGame={() => endGame(clearSession)}
       footer={
-        <ResultActions gameId="bomb" onPlayAgain={dispatch.continueAfterExplosion} onLeave={clearSession} replayHint="New category · random starter." />
+        <ResultActions gameId="bomb" onPlayAgain={dispatch.continueAfterExplosion} onLeave={clearSession} replayHint={t('bomb.replayHint')} />
       }
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.explodedScroll}>
         <View style={styles.explodedBody}>
           <View style={styles.explosionCopy}>
-            <Text style={[type.displayMd, styles.explosionTitle]}>Who was holding the phone?</Text>
-            <Text style={[type.body, styles.passHint]}>That player loses this round.</Text>
+            <Text style={[type.displayMd, styles.explosionTitle, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('bomb.whoHeld')}</Text>
+            <Text style={[type.body, styles.passHint, uiFont ? { fontFamily: uiFont } : null]}>{t('bomb.loses')}</Text>
           </View>
           <View style={styles.tooHotBlock}>
             {/* Plain Image + aspectRatio on the image itself — no animated wrappers, no % height nesting. */}
@@ -256,13 +260,13 @@ function ExplodedPhase(_: { session: BombSession }) {
               <Image
                 source={TOO_HOT_SOURCE}
                 resizeMode="cover"
-                accessibilityLabel="Friends recoiling from a glowing hot potato"
+                accessibilityLabel={t('bomb.artAlt')}
                 style={styles.tooHotImage}
               />
             </View>
             <View style={styles.tooHotCaption}>
-              <Text style={styles.tooHotText} accessibilityRole="header">
-                TOO HOT!
+              <Text style={[styles.tooHotText, uiFontBold ? { fontFamily: uiFontBold } : null]} accessibilityRole="header">
+                {t('bomb.tooHot')}
               </Text>
             </View>
           </View>

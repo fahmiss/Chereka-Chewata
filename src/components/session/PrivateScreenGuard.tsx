@@ -4,9 +4,11 @@ import { color, space } from '../../theme/tokens';
 import { type } from '../../theme/typography';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { Screen } from '../ui/Screen';
+import { useT } from '../../i18n';
 
 /** Preserves the in-memory draft, but covers private content until its owner resumes. */
 export function PrivateScreenGuard({ name, accent, children }: { name: string; accent: string; children: ReactNode }) {
+  const { t, uiFont } = useT();
   const [covered, setCovered] = useState(AppState.currentState !== 'active');
   useEffect(() => {
     const subscription = AppState.addEventListener('change', (state) => {
@@ -18,9 +20,9 @@ export function PrivateScreenGuard({ name, accent, children }: { name: string; a
     <View style={styles.root}>
       <View style={[styles.root, covered && styles.hidden]} accessibilityElementsHidden={covered} importantForAccessibility={covered ? 'no-hide-descendants' : 'auto'}>{children}</View>
       {covered ? <Screen accent={accent} style={styles.cover}>
-        <Text style={[type.displayMd, styles.title]}>Private screen hidden</Text>
-        <Text style={[type.body, styles.body]}>Hand the phone back to {name}. Everyone else, look away before continuing.</Text>
-        <PrimaryButton label={`I'm ${name} — resume`} icon="lock" onPress={() => setCovered(false)} />
+        <Text style={[type.displayMd, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{t('session.privateHidden')}</Text>
+        <Text style={[type.body, styles.body, uiFont ? { fontFamily: uiFont } : null]}>{t('session.privateHiddenBody', { name })}</Text>
+        <PrimaryButton label={t('session.resumeAs', { name })} icon="lock" onPress={() => setCovered(false)} />
       </Screen> : null}
     </View>
   );

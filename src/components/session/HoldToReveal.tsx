@@ -3,6 +3,7 @@ import { preload } from 'expo-audio';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Animated, AppState, Easing, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
+import { useT } from '../../i18n';
 import { hapticImpact, hapticSuccess } from '../../theme/haptics';
 import { duration, easeOut, useReducedMotion } from '../../theme/motion';
 import { alpha, color, glow, radius, space } from '../../theme/tokens';
@@ -64,11 +65,13 @@ export function HoldToReveal({
   unlocked,
   onUnlock,
   resetKey,
-  label = 'Hold to reveal',
+  label,
   sound = true,
   scrollable = false,
   children,
 }: Props) {
+  const { t } = useT();
+  const revealLabel = label ?? t('session.holdToReveal');
   const hold = useRef(new Animated.Value(0)).current;
   const holdAnim = useRef<Animated.CompositeAnimation | null>(null);
   const fade = useRef(new Animated.Value(0)).current;
@@ -153,7 +156,7 @@ export function HoldToReveal({
   return (
     <PressableScale
       accessibilityRole="button"
-      accessibilityLabel={unlocked ? 'Secret shown' : label}
+      accessibilityLabel={unlocked ? t('session.secretShown') : revealLabel}
       haptic="none"
       scaleTo={0.99}
       onPressIn={startHold}
@@ -209,7 +212,7 @@ export function HoldToReveal({
               <HoldCore accent={accent} progress={hold} />
             </View>
           </View>
-          <Text style={[type.eyebrow, styles.eyebrow]}>{label}</Text>
+          <Text style={[type.eyebrow, styles.eyebrow]}>{revealLabel}</Text>
         </View>
       ) : scrollable ? (
         <Animated.ScrollView

@@ -2366,134 +2366,134 @@
   },
   {
     "id": "imp_football_001",
-    "word_en": "Messi",
+    "word_en": "Lionel Messi",
     "category_id": "football",
     "hint_en": "Argentina legend",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Messi",
+    "word_am": "Lionel Messi",
     "hint_am": "የአርጀንቲና አፈ ታሪክ"
   },
   {
     "id": "imp_football_002",
-    "word_en": "Ronaldo",
+    "word_en": "Cristiano Ronaldo",
     "category_id": "football",
-    "hint_en": "Portuguese star",
+    "hint_en": "Portugal star",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Ronaldo",
+    "word_am": "Cristiano Ronaldo",
     "hint_am": "የፖርቱጋል ኮከብ"
   },
   {
     "id": "imp_football_003",
-    "word_en": "Mbappé",
+    "word_en": "Kylian Mbappé",
     "category_id": "football",
     "hint_en": "French forward",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Mbappé",
+    "word_am": "Kylian Mbappé",
     "hint_am": "የፈረንሳይ አጥቂ"
   },
   {
     "id": "imp_football_004",
-    "word_en": "Haaland",
+    "word_en": "Erling Haaland",
     "category_id": "football",
     "hint_en": "Norwegian striker",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Haaland",
+    "word_am": "Erling Haaland",
     "hint_am": "የኖርዌይ አጥቂ"
   },
   {
     "id": "imp_football_005",
-    "word_en": "Salah",
+    "word_en": "Mohamed Salah",
     "category_id": "football",
     "hint_en": "Egyptian winger",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Salah",
+    "word_am": "Mohamed Salah",
     "hint_am": "የግብጽ ክንፍ"
   },
   {
     "id": "imp_football_006",
-    "word_en": "Benzema",
+    "word_en": "Karim Benzema",
     "category_id": "football",
     "hint_en": "French striker",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Benzema",
+    "word_am": "Karim Benzema",
     "hint_am": "የፈረንሳይ አጥቂ"
   },
   {
     "id": "imp_football_007",
-    "word_en": "Modrić",
+    "word_en": "Luka Modrić",
     "category_id": "football",
     "hint_en": "Croatian midfielder",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Modrić",
+    "word_am": "Luka Modrić",
     "hint_am": "የክሮኤሺያ መሃል አጥቂ"
   },
   {
     "id": "imp_football_008",
-    "word_en": "De Bruyne",
+    "word_en": "Kevin De Bruyne",
     "category_id": "football",
     "hint_en": "Belgian playmaker",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "De Bruyne",
+    "word_am": "Kevin De Bruyne",
     "hint_am": "የቤልጂየም አጫዋች"
   },
   {
     "id": "imp_football_009",
-    "word_en": "Kane",
+    "word_en": "Harry Kane",
     "category_id": "football",
     "hint_en": "England striker",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Kane",
+    "word_am": "Harry Kane",
     "hint_am": "የእንግሊዝ አጥቂ"
   },
   {
     "id": "imp_football_010",
-    "word_en": "Bellingham",
+    "word_en": "Jude Bellingham",
     "category_id": "football",
     "hint_en": "England midfielder",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Bellingham",
+    "word_am": "Jude Bellingham",
     "hint_am": "የእንግሊዝ መሃል አጥቂ"
   },
   {
     "id": "imp_football_011",
-    "word_en": "Vinícius",
+    "word_en": "Vinícius Júnior",
     "category_id": "football",
     "hint_en": "Brazil winger",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Vinícius",
+    "word_am": "Vinícius Júnior",
     "hint_am": "የብራዚል ክንፍ"
   },
   {
     "id": "imp_football_012",
-    "word_en": "Lewandowski",
+    "word_en": "Robert Lewandowski",
     "category_id": "football",
     "hint_en": "Polish striker",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Lewandowski",
+    "word_am": "Robert Lewandowski",
     "hint_am": "የፖላንድ አጥቂ"
   },
   {
@@ -2509,13 +2509,13 @@
   },
   {
     "id": "imp_football_014",
-    "word_en": "Saka",
+    "word_en": "Bukayo Saka",
     "category_id": "football",
     "hint_en": "Arsenal winger",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Saka",
+    "word_am": "Bukayo Saka",
     "hint_am": "የአርሰናል ክንፍ"
   },
   {
@@ -2542,123 +2542,123 @@
   },
   {
     "id": "imp_football_017",
-    "word_en": "Yamal",
+    "word_en": "Lamine Yamal",
     "category_id": "football",
     "hint_en": "Young Spain winger",
     "difficulty": "medium",
     "content_level": "family",
     "active": true,
-    "word_am": "Yamal",
+    "word_am": "Lamine Yamal",
     "hint_am": "ወጣት የስፔን ክንፍ"
   },
   {
     "id": "imp_football_018",
-    "word_en": "Ødegaard",
+    "word_en": "Martin Ødegaard",
     "category_id": "football",
     "hint_en": "Arsenal captain",
     "difficulty": "medium",
     "content_level": "family",
     "active": true,
-    "word_am": "Ødegaard",
+    "word_am": "Martin Ødegaard",
     "hint_am": "የአርሰናል ካፒቴን"
   },
   {
     "id": "imp_football_019",
-    "word_en": "Van Dijk",
+    "word_en": "Virgil van Dijk",
     "category_id": "football",
     "hint_en": "Dutch defender",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Van Dijk",
+    "word_am": "Virgil van Dijk",
     "hint_am": "የሆላንድ ተከላካይ"
   },
   {
     "id": "imp_football_020",
-    "word_en": "Courtois",
+    "word_en": "Thibaut Courtois",
     "category_id": "football",
     "hint_en": "Belgian keeper",
     "difficulty": "medium",
     "content_level": "family",
     "active": true,
-    "word_am": "Courtois",
+    "word_am": "Thibaut Courtois",
     "hint_am": "የቤልጂየም ጠባቂ"
   },
   {
     "id": "imp_football_021",
-    "word_en": "Rashford",
+    "word_en": "Marcus Rashford",
     "category_id": "football",
     "hint_en": "Man United forward",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Rashford",
+    "word_am": "Marcus Rashford",
     "hint_am": "የማን ዩናይትድ አጥቂ"
   },
   {
     "id": "imp_football_022",
-    "word_en": "Foden",
+    "word_en": "Phil Foden",
     "category_id": "football",
     "hint_en": "City midfielder",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Foden",
+    "word_am": "Phil Foden",
     "hint_am": "የሲቲ መሃል አጥቂ"
   },
   {
     "id": "imp_football_023",
-    "word_en": "Palmer",
+    "word_en": "Cole Palmer",
     "category_id": "football",
     "hint_en": "Chelsea attacker",
     "difficulty": "medium",
     "content_level": "family",
     "active": true,
-    "word_am": "Palmer",
+    "word_am": "Cole Palmer",
     "hint_am": "የቸልሲ አጥቂ"
   },
   {
     "id": "imp_football_024",
-    "word_en": "Griezmann",
+    "word_en": "Antoine Griezmann",
     "category_id": "football",
     "hint_en": "French forward",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Griezmann",
+    "word_am": "Antoine Griezmann",
     "hint_am": "የፈረንሳይ አጥቂ"
   },
   {
     "id": "imp_football_025",
-    "word_en": "Kroos",
+    "word_en": "Toni Kroos",
     "category_id": "football",
     "hint_en": "German midfielder",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Kroos",
+    "word_am": "Toni Kroos",
     "hint_am": "የጀርመን መሃል አጥቂ"
   },
   {
     "id": "imp_football_026",
-    "word_en": "Iniesta",
+    "word_en": "Andrés Iniesta",
     "category_id": "football",
     "hint_en": "Spain legend",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Iniesta",
+    "word_am": "Andrés Iniesta",
     "hint_am": "የስፔን አፈ ታሪክ"
   },
   {
     "id": "imp_football_027",
-    "word_en": "Zidane",
+    "word_en": "Zinedine Zidane",
     "category_id": "football",
     "hint_en": "France legend",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Zidane",
+    "word_am": "Zinedine Zidane",
     "hint_am": "የፈረንሳይ አፈ ታሪክ"
   },
   {
@@ -2685,24 +2685,24 @@
   },
   {
     "id": "imp_football_030",
-    "word_en": "Piqué",
+    "word_en": "Gerard Piqué",
     "category_id": "football",
     "hint_en": "Barça defender",
     "difficulty": "medium",
     "content_level": "family",
     "active": true,
-    "word_am": "Piqué",
+    "word_am": "Gerard Piqué",
     "hint_am": "የባርሳ ተከላካይ"
   },
   {
     "id": "imp_football_031",
-    "word_en": "Ramos",
+    "word_en": "Sergio Ramos",
     "category_id": "football",
     "hint_en": "Spain defender",
     "difficulty": "easy",
     "content_level": "family",
     "active": true,
-    "word_am": "Ramos",
+    "word_am": "Sergio Ramos",
     "hint_am": "የስፔን ተከላካይ"
   },
   {
@@ -3377,7 +3377,7 @@
     "difficulty": "easy",
     "category_id": "football",
     "content_level": "family",
-    "active": true
+    "active": false
   },
   {
     "id": "imp_cur_017",
@@ -3449,7 +3449,7 @@
     "difficulty": "easy",
     "category_id": "football",
     "content_level": "family",
-    "active": true
+    "active": false
   },
   {
     "id": "imp_cur_024",
@@ -4276,5 +4276,419 @@
     "tags": [
       "Ethiopian"
     ]
+  },
+  {
+    "id": "imp_football_038",
+    "word_en": "Thierry Henry",
+    "hint_en": "Arsenal striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_039",
+    "word_en": "Wayne Rooney",
+    "hint_en": "United striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_040",
+    "word_en": "Didier Drogba",
+    "hint_en": "Chelsea striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_041",
+    "word_en": "Eden Hazard",
+    "hint_en": "Chelsea winger",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_042",
+    "word_en": "Steven Gerrard",
+    "hint_en": "Liverpool captain",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_043",
+    "word_en": "Frank Lampard",
+    "hint_en": "Chelsea midfielder",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_044",
+    "word_en": "Paul Scholes",
+    "hint_en": "United midfielder",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_045",
+    "word_en": "Sergio Agüero",
+    "hint_en": "City striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_046",
+    "word_en": "David Silva",
+    "hint_en": "City playmaker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_047",
+    "word_en": "Ronaldo Nazário",
+    "hint_en": "Brazilian striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_048",
+    "word_en": "Kaká",
+    "hint_en": "Brazilian playmaker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_049",
+    "word_en": "Pelé",
+    "hint_en": "Brazilian legend",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_050",
+    "word_en": "Diego Maradona",
+    "hint_en": "Argentine legend",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_051",
+    "word_en": "David Beckham",
+    "hint_en": "Free-kick specialist",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_052",
+    "word_en": "Roberto Carlos",
+    "hint_en": "Brazilian left-back",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_053",
+    "word_en": "Andrea Pirlo",
+    "hint_en": "Italian playmaker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_054",
+    "word_en": "Paolo Maldini",
+    "hint_en": "Milan defender",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_055",
+    "word_en": "Gianluigi Buffon",
+    "hint_en": "Italian goalkeeper",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_056",
+    "word_en": "Samuel Eto'o",
+    "hint_en": "Cameroon striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_057",
+    "word_en": "Yaya Touré",
+    "hint_en": "Ivorian midfielder",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_058",
+    "word_en": "Sadio Mané",
+    "hint_en": "Senegal winger",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_059",
+    "word_en": "Riyad Mahrez",
+    "hint_en": "Algerian winger",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_060",
+    "word_en": "John Obi Mikel",
+    "hint_en": "Nigeria midfielder",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_061",
+    "word_en": "Michael Essien",
+    "hint_en": "Ghana midfielder",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_062",
+    "word_en": "Victor Osimhen",
+    "hint_en": "Nigeria striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_063",
+    "word_en": "Bruno Fernandes",
+    "hint_en": "United captain",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_064",
+    "word_en": "Declan Rice",
+    "hint_en": "Arsenal midfielder",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_065",
+    "word_en": "Jamal Musiala",
+    "hint_en": "Bayern attacker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_066",
+    "word_en": "Florian Wirtz",
+    "hint_en": "German playmaker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_067",
+    "word_en": "Raphinha",
+    "hint_en": "Brazil winger",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_068",
+    "word_en": "Martin Ødegaard",
+    "hint_en": "Arsenal captain",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": false
+  },
+  {
+    "id": "imp_football_069",
+    "word_en": "Mesut Özil",
+    "hint_en": "Arsenal playmaker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_070",
+    "word_en": "Luis Suárez",
+    "hint_en": "Uruguay striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_071",
+    "word_en": "Alexis Sánchez",
+    "hint_en": "Chilean forward",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_072",
+    "word_en": "Gareth Bale",
+    "hint_en": "Welsh winger",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_073",
+    "word_en": "Mario Balotelli",
+    "hint_en": "Italian striker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_074",
+    "word_en": "N'Golo Kanté",
+    "hint_en": "French midfielder",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_075",
+    "word_en": "Marcelo",
+    "hint_en": "Brazilian left-back",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_076",
+    "word_en": "Pepe",
+    "hint_en": "Portugal defender",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_077",
+    "word_en": "Peter Crouch",
+    "hint_en": "Tall England striker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_078",
+    "word_en": "Jamie Vardy",
+    "hint_en": "Leicester striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_079",
+    "word_en": "Olivier Giroud",
+    "hint_en": "French striker",
+    "category_id": "football",
+    "difficulty": "easy",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_080",
+    "word_en": "Roberto Firmino",
+    "hint_en": "Liverpool forward",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_081",
+    "word_en": "Dimitri Payet",
+    "hint_en": "French playmaker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_082",
+    "word_en": "Ricardo Quaresma",
+    "hint_en": "Portuguese winger",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "imp_football_083",
+    "word_en": "Adel Taarabt",
+    "hint_en": "Moroccan playmaker",
+    "category_id": "football",
+    "difficulty": "medium",
+    "content_level": "family",
+    "active": true
   }
 ]

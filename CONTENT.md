@@ -7,19 +7,21 @@ Bundled decks live under [`content/`](content/). Loaders in [`src/content/`](src
 | Game | Path | Status |
 |---|---|---|
 | Impostor categories | `content/categories/impostor.json` | 9 categories with `name_am` |
-| Impostor words | `content/impostor/words.en.json` | 336 (latest 44 English-only) |
+| Impostor words | `content/impostor/words.en.json` | 422 |
 | Who’s the Liar categories | `content/categories/whos_the_liar.json` | 9 with `name_am` |
-| Who’s the Liar pairs | `content/whos_the_liar/pairs.en.json` | 226 (latest 25 English-only) |
+| Who’s the Liar pairs | `content/whos_the_liar/pairs.en.json` | 231 |
 | Taboo categories | `content/categories/taboo.json` | 10 with `name_am` |
-| Taboo cards | `content/taboo/cards.en.json` | 406 (latest 36 English-only) |
+| Taboo cards | `content/taboo/cards.en.json` | 489 |
 | Most Likely categories | `content/categories/most_likely.json` | 7 with `name_am` |
-| Most Likely prompts | `content/most_likely/prompts.en.json` | 262 (latest 37 English-only) |
+| Most Likely prompts | `content/most_likely/prompts.en.json` | 266 |
 | Would You Rather categories | `content/categories/would_you_rather.json` | 10 with `name_am` |
-| Would You Rather dilemmas | `content/would_you_rather/dilemmas.en.json` | 253 (latest 35 English-only) |
+| Would You Rather dilemmas | `content/would_you_rather/dilemmas.en.json` | 257 |
 | Bomb categories | `content/categories/bomb.json` | 9 with `name_am` |
-| Bomb category prompts | `content/bomb/cards.json` | 156 (latest 20 English-only) |
+| Bomb category prompts | `content/bomb/cards.json` | 205 |
 | Quiz categories | `content/categories/quiz.json` | 10 knowledge categories with `name_am` |
-| Quiz questions | `content/quiz/questions.json` | 233 (latest 23 English-only four-choice questions) |
+| Quiz questions | `content/quiz/questions.json` | 992 |
+| Gimbar own cards | `content/gimbar/cards.en.json` | 120 act-it-out cards; playable pool also inherits Taboo and Impostor, minus names listed in `GIMBAR_EXCLUDED_TEXTS` |
+| Man Negn identities | `content/man_negn/identities.en.json` | 224 |
 
 ## Category taxonomy
 
@@ -71,7 +73,11 @@ Quiz deliberately extends the shared social-card taxonomy with knowledge
 subjects that do not make sense as maturity levels: `general_knowledge`,
 `geography_places`, `history`, and `science_technology`. Its difficulty
 (`easy` / `medium` / `hard` / setup-only `mixed`) measures knowledge difficulty
-and must never be mapped to Family / Friends / Spicy. Football remains separate
+and must never be mapped to Family / Friends / Spicy. Difficulty is relative to
+the chosen category: Easy is common knowledge for a casual fan of that subject,
+Medium needs decent knowledge of it, and Hard challenges someone who actively
+follows it. Distractors should stay plausible so a Hard question cannot be
+solved by eliminating obviously unrelated options. Football remains separate
 from Sports. Ethiopian questions can carry an `Ethiopian` tag inside normal
 subjects as well as living in `ethiopia_and_culture`.
 

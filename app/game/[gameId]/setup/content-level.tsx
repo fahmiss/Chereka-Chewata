@@ -17,38 +17,32 @@ import { useSettings } from '../../../../src/domain/settings/SettingsContext';
 import type { ContentLevel } from '../../../../src/domain/impostor/types';
 import { useEnterAnimation } from '../../../../src/theme/motion';
 import { color, space } from '../../../../src/theme/tokens';
+import { useT } from '../../../../src/i18n';
 
 const LEVELS: {
   id: ContentLevel;
-  title: string;
-  body: string;
   icon: IconName;
   accent: string;
 }[] = [
   {
     id: 'family',
-    title: 'Family',
-    body: 'Safe for mixed-age groups.',
     icon: 'home',
     accent: color.success,
   },
   {
     id: 'friends',
-    title: 'Friends',
-    body: 'Playful, mildly personal, or embarrassing.',
     icon: 'users',
     accent: color.brandPrimary,
   },
   {
     id: 'spicy',
-    title: 'Spicy',
-    body: 'Dating, exes, confessions — off by default.',
     icon: 'flame',
     accent: color.dangerUrgency,
   },
 ];
 
 export default function ContentLevelScreen() {
+  const { t } = useT();
   const { gameId } = useLocalSearchParams<{ gameId: string }>();
   const {
     setup,
@@ -125,24 +119,24 @@ export default function ContentLevelScreen() {
 
   return (
     <SetupScreen
-      stepLabel="Content"
-      title="Content level"
+      stepLabel={t('setup.content')}
+      title={t('setup.contentTitle')}
       subtitle={
         featureFlags.spicyContent
-          ? 'Family and Friends start selected. Spicy needs a one-time OK.'
-          : 'Family and Friends start selected. Spicy is coming soon.'
+          ? t('setup.contentIntro')
+          : t('setup.contentIntroSoon')
       }
       accent={accent}
-      primaryLabel="Done"
+      primaryLabel={t('setup.done')}
       primaryDisabled={!validation.contentOk || !validation.spicyOk || selectedCount === 0}
       footerNote={
         !validation.contentOk
-          ? 'Pick at least one level.'
+          ? t('setup.pickLevel')
           : !validation.spicyOk
-            ? 'Confirm Spicy before continuing.'
+            ? t('setup.confirmSpicy')
             : selectedCount === 0
-              ? 'No cards match this combination.'
-              : `${selectedCount} cards available`
+              ? t('setup.noCombination')
+              : t('setup.cardsAvailable', { count: selectedCount })
       }
       onPrimary={() => router.back()}
     >
@@ -153,8 +147,8 @@ export default function ContentLevelScreen() {
             <LevelRow
               key={level.id}
               index={index}
-              title={comingSoon ? 'Spicy · Coming soon' : level.title}
-              body={comingSoon ? 'Dating, exes, and bolder questions.' : level.body}
+              title={comingSoon ? t('setup.spicySoon') : t(`setup.${level.id}` as 'setup.family' | 'setup.friends' | 'setup.spicy')}
+              body={comingSoon ? t('setup.spicySoonBody') : t(`setup.${level.id}Body` as 'setup.familyBody' | 'setup.friendsBody' | 'setup.spicyBody')}
               icon={level.icon}
               accent={level.accent}
               selected={setup.contentLevels.includes(level.id) && !comingSoon}
@@ -170,16 +164,16 @@ export default function ContentLevelScreen() {
         visible={spicyPromptVisible}
         icon="flame"
         accent={color.dangerUrgency}
-        title="Enable Spicy?"
-        message="Spicy cards can include mature social topics. Everyone at the table should be okay with that."
-        confirmLabel="Enable Spicy"
+        title={t('setup.enableSpicyTitle')}
+        message={t('setup.enableSpicyMessage')}
+        confirmLabel={t('setup.enableSpicy')}
         confirmTone="danger"
         onConfirm={() => {
           acknowledgeSpicy();
           toggleContentLevel('spicy');
           setSpicyPromptVisible(false);
         }}
-        cancelLabel="Cancel"
+        cancelLabel={t('common.cancel')}
         onCancel={() => setSpicyPromptVisible(false)}
       />
     </SetupScreen>
@@ -207,12 +201,13 @@ function LevelRow({
   comingSoon: boolean;
   onPress: () => void;
 }) {
+  const { t } = useT();
   const enter = useEnterAnimation(index);
   const meta = comingSoon
     ? undefined
     : count > 0
-      ? `${count} cards`
-      : 'Unavailable for these categories';
+      ? t('setup.cardCount', { count })
+      : t('setup.unavailableCategories');
 
   return (
     <Animated.View style={enter}>

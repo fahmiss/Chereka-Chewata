@@ -25,6 +25,7 @@ import { PressableScale } from '../ui/PressableScale';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { GlyphDisk } from '../ui/GlyphDisk';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameQuiz;
 const STAGES = ['ready', 'question', 'reveal', 'result'] as const;
@@ -49,27 +50,28 @@ function leaveQuiz(clear: () => void) {
 
 function Ready({ session }: { session: QuizSession }) {
   const { dispatch, clearSession } = useQuizSession();
+  const { t, uiFont, uiFontBold } = useT();
   const enter = useEnterAnimation(0, 18);
   const compete = session.setup.playMode === 'compete';
 
   return (
     <SessionShell
-      eyebrow={compete ? 'Compete' : 'Pass & Play'}
+      eyebrow={compete ? t('quiz.compete') : t('quiz.passPlay')}
       scrollable
       centerContent
       stage="ready"
       stages={STAGES}
       accent={ACCENT}
       onEndGame={() => leaveQuiz(clearSession)}
-      footer={<PrimaryButton label="Begin Quiz" icon="checkCircle" onPress={dispatch.begin} />}
+      footer={<PrimaryButton label={t('quiz.begin')} icon="checkCircle" onPress={dispatch.begin} />}
     >
       <Animated.View style={[styles.center, enter]}>
         <GlyphDisk icon="question" accent={ACCENT} size={108} />
-        <Text style={[type.displayLg, styles.centerTitle]}>Ready for Quiz?</Text>
-        <Text style={[type.body, styles.centerBody]}>
+        <Text style={[type.displayLg, styles.centerTitle, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('quiz.ready')}</Text>
+        <Text style={[type.body, styles.centerBody, uiFont ? { fontFamily: uiFont } : null]}>
           {compete
-            ? `${session.setup.players.length} players · ${session.setup.roundsPerPlayer} questions each · +1 for each correct answer. Everyone gets the same difficulty each round.`
-            : `${session.questions.length} questions · answer, reveal, then pass the phone`}
+            ? t('quiz.competeIntro', { n: session.setup.players.length, rounds: session.setup.roundsPerPlayer })
+            : t('quiz.casualIntro', { n: session.questions.length })}
         </Text>
       </Animated.View>
     </SessionShell>
@@ -78,6 +80,7 @@ function Ready({ session }: { session: QuizSession }) {
 
 function Question({ session }: { session: QuizSession }) {
   const { dispatch, clearSession } = useQuizSession();
+  const { t, uiFont } = useT();
   const question = currentQuizQuestion(session);
   const player = currentQuizPlayer(session);
   const selected = selectedQuizAnswer(session);
@@ -108,8 +111,8 @@ function Question({ session }: { session: QuizSession }) {
 
   return (
     <SessionShell
-      eyebrow={`Question ${session.questionIndex + 1} of ${session.questions.length}`}
-      instruction={revealed ? undefined : 'Tap one answer to reveal the result.'}
+      eyebrow={t('quiz.progress', { n: session.questionIndex + 1, total: session.questions.length })}
+      instruction={revealed ? undefined : t('quiz.tapAnswer')}
       stage={revealed ? 'reveal' : 'question'}
       stages={STAGES}
       accent={ACCENT}
@@ -117,7 +120,7 @@ function Question({ session }: { session: QuizSession }) {
       footer={revealed ? (
         <View style={styles.footer}>
           <PrimaryButton
-            label={last ? 'See results' : 'Next question'}
+            label={last ? t('quiz.seeResults') : t('quiz.nextQuestion')}
             icon={last ? 'trophy' : 'chevronRight'}
             onPress={dispatch.continueAfterReveal}
           />
@@ -132,12 +135,12 @@ function Question({ session }: { session: QuizSession }) {
       <Animated.ScrollView style={[styles.questionWrap, enter]} contentContainerStyle={styles.questionContent} showsVerticalScrollIndicator={false}>
         {player ? (
           <View style={styles.turnRow}>
-            <Text style={styles.turn}>{player.displayName}’s turn</Text>
-            <Text style={[type.numeric, styles.meta]}>{session.scores[player.id] ?? 0} pts</Text>
+            <Text style={[styles.turn, uiFont ? { fontFamily: uiFont } : null]}>{t('quiz.playerTurn', { name: player.displayName })}</Text>
+            <Text style={[type.numeric, styles.meta, uiFont ? { fontFamily: uiFont } : null]}>{t('quiz.points', { score: session.scores[player.id] ?? 0 })}</Text>
           </View>
         ) : null}
-        <Text style={[type.label, styles.meta]}>
-          {getCategoryName(question.category_id, session.contentLanguage)} · {question.difficulty}
+        <Text style={[type.label, styles.meta, uiFont ? { fontFamily: uiFont } : null]}>
+          {getCategoryName(question.category_id, session.contentLanguage)} · {t(`quiz.${question.difficulty}` as 'quiz.easy' | 'quiz.medium' | 'quiz.hard')}
         </Text>
         <Text
           style={[
@@ -183,9 +186,9 @@ function Question({ session }: { session: QuizSession }) {
                 >
                   {selected?.correct
                     ? session.setup.playMode === 'compete'
-                      ? 'Nice! +1'
-                      : 'Nice!'
-                    : 'Not this time'}
+                      ? t('quiz.nicePoint')
+                      : t('quiz.nice')
+                    : t('quiz.notThisTime')}
                 </Text>
               </View>
               {explanation ? (
@@ -285,6 +288,7 @@ function AnswerCard({
 
 function Result({ session }: { session: QuizSession }) {
   const { dispatch, clearSession } = useQuizSession();
+  const { t, uiFont } = useT();
   const compete = session.setup.playMode === 'compete';
   const played = session.correctCount + session.incorrectCount;
   const accuracy = played ? Math.round((session.correctCount / played) * 100) : 0;
@@ -296,7 +300,7 @@ function Result({ session }: { session: QuizSession }) {
 
   return (
     <SessionShell
-      eyebrow="Session complete"
+      eyebrow={t('quiz.complete')}
       stage="result"
       stages={STAGES}
       accent={ACCENT}
@@ -314,15 +318,16 @@ function Result({ session }: { session: QuizSession }) {
           title={
             compete
               ? winners.length > 1
-                ? 'It’s a tie!'
-                : `${winners[0]?.displayName ?? 'Winner'} wins!`
-              : 'That’s the round!'
+                ? t('quiz.tie')
+                : t('quiz.wins', { name: winners[0]?.displayName ?? t('quiz.winner') })
+              : t('quiz.roundDone')
           }
           detail={compete
             ? winners.length > 1
-              ? `${winners.map((player) => player.displayName).join(', ')} share the top score: ${topScore} point${topScore === 1 ? '' : 's'}.`
-              : `${winners[0]?.displayName ?? 'The winner'} finished ahead with ${topScore} correct answer${topScore === 1 ? '' : 's'}.`
-            : `${session.correctCount} of ${played} questions answered correctly together — ${accuracy}% group accuracy.`}
+              ? t('quiz.tieDetail', { names: winners.map((player) => player.displayName).join(', '), score: topScore })
+              : t('quiz.winDetail', { name: winners[0]?.displayName ?? t('quiz.winner'), score: topScore })
+            : t('quiz.groupDetail', { correct: session.correctCount, played, accuracy })}
+          uiFont={uiFont}
         />
 
         {compete ? (
@@ -353,8 +358,8 @@ function Result({ session }: { session: QuizSession }) {
           </View>
         ) : (
           <View style={styles.summaryRow}>
-            <SummaryStat value={String(played)} label="questions" />
-            <SummaryStat value={`${accuracy}%`} label="group accuracy" />
+            <SummaryStat value={String(played)} label={t('quiz.questions')} uiFont={uiFont} />
+            <SummaryStat value={`${accuracy}%`} label={t('quiz.groupAccuracy')} uiFont={uiFont} />
           </View>
         )}
       </Animated.ScrollView>
@@ -362,11 +367,11 @@ function Result({ session }: { session: QuizSession }) {
   );
 }
 
-function SummaryStat({ value, label }: { value: string; label: string }) {
+function SummaryStat({ value, label, uiFont }: { value: string; label: string; uiFont?: string }) {
   return (
     <View style={styles.summaryStat}>
       <Text style={[type.displayMd, { color: ACCENT }]}>{value}</Text>
-      <Text style={[type.bodySm, styles.summaryLabel]}>{label}</Text>
+      <Text style={[type.bodySm, styles.summaryLabel, uiFont ? { fontFamily: uiFont } : null]}>{label}</Text>
     </View>
   );
 }

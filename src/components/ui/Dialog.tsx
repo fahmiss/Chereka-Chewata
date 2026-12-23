@@ -7,6 +7,7 @@ import { Icon, type IconName } from './Icon';
 import { PrimaryButton, type ButtonTone } from './PrimaryButton';
 import { SecondaryButton } from './SecondaryButton';
 import { Surface } from './Surface';
+import { useT } from '../../i18n';
 
 /** Dialog moods, each drawn as a line icon on the badge. */
 const MOOD_ICON = {
@@ -50,6 +51,7 @@ export function Dialog({
   cancelLabel,
   onCancel,
 }: Props) {
+  const { t, uiFont } = useT();
   const progress = useRef(new Animated.Value(0)).current;
   const reduced = useReducedMotion();
 
@@ -83,7 +85,7 @@ export function Dialog({
         <Pressable
           style={StyleSheet.absoluteFill}
           onPress={onCancel}
-          accessibilityLabel="Dismiss"
+          accessibilityLabel={t('common.dismiss')}
           accessibilityRole="button"
         />
         <Animated.View
@@ -117,7 +119,7 @@ export function Dialog({
                 strokeWidth={1.9}
               />
             </View>
-            <Text style={[type.titleLg, styles.title]}>{title}</Text>
+            <Text style={[type.titleLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{title}</Text>
             {message ? <Text style={[type.body, styles.message]}>{message}</Text> : null}
             <View style={styles.actions}>
               <PrimaryButton label={confirmLabel} tone={confirmTone} onPress={onConfirm} />

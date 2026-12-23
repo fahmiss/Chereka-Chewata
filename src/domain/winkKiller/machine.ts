@@ -101,13 +101,15 @@ export function winkablePlayers(session: WinkKillerSession): Player[] {
   return alivePlayers(session).filter((player) => roleOf(session, player.id) !== 'detective');
 }
 
+function uncaughtKillers(session: WinkKillerSession): string[] {
+  return killerIds(session).filter((id) => session.outReasons[id] !== 'caught');
+}
+
 function settle(session: WinkKillerSession): WinkKillerSession {
-  // A killer cannot be winked, so marking one out is a mis-tap: it must not
-  // end the game (that would reveal them) and stays undoable.
-  const killersLeft = killerIds(session).filter(
-    (id) => !isOut(session, id) || session.outReasons[id] === 'winked',
-  ).length;
-  if (killersLeft === 0) return { ...session, winner: 'citizens' };
+  // A winked Killer stays uncaught. Ending the game here would both break
+  // play and hint at their role, so citizens can still accuse them.
+  const remaining = uncaughtKillers(session);
+  if (remaining.length === 0) return { ...session, winner: 'citizens' };
 
   if (session.setup.detective) {
     const citizensLeft = alivePlayers(session).filter(
@@ -122,7 +124,12 @@ function settle(session: WinkKillerSession): WinkKillerSession {
   const othersLeft = alivePlayers(session).filter(
     (player) => roleOf(session, player.id) !== 'killer',
   ).length;
-  if (othersLeft <= 1) return { ...session, winner: 'killers' };
+  if (othersLeft === 0) return { ...session, winner: 'killers' };
+
+  const livingKillers = remaining.filter((id) => !isOut(session, id)).length;
+  if (livingKillers > 0 && othersLeft <= livingKillers) {
+    return { ...session, winner: 'killers' };
+  }
   return session;
 }
 
@@ -131,7 +138,17 @@ function knockOut(
   playerId: string,
   reason: WinkOutReason,
 ): WinkKillerSession {
-  if (isOut(session, playerId)) return session;
+  if (isOut(session, playerId)) {
+    // A winked-out Killer can still be caught. The mark stays public; only
+    // the stored reason changes after a successful accusation.
+    if (reason === 'caught' && session.outReasons[playerId] === 'winked') {
+      return {
+        ...session,
+        outReasons: { ...session.outReasons, [playerId]: 'caught' },
+      };
+    }
+    return session;
+  }
   return {
     ...session,
     outIds: [...session.outIds, playerId],
@@ -211,8 +228,17 @@ export function chooseAccuser(session: WinkKillerSession, playerId: string): Win
   return { ...session, phase: 'accuse_target', accuserId: playerId };
 }
 
+/**
+ * Accusation stays role-neutral: anyone still in, plus anyone marked winked
+ * out, can be named. That keeps a mis-marked Killer catchable without
+ * treating Killers differently from Citizens on the board.
+ */
 export function accuseTargets(session: WinkKillerSession): Player[] {
-  return alivePlayers(session).filter((player) => player.id !== session.accuserId);
+  return session.setup.players.filter((player) => {
+    if (player.id === session.accuserId) return false;
+    if (!isOut(session, player.id)) return true;
+    return session.outReasons[player.id] === 'winked';
+  });
 }
 
 export function accuse(session: WinkKillerSession, accusedId: string): WinkKillerSession {

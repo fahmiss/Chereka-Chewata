@@ -149,15 +149,15 @@ export default function CategoriesScreen() {
       title={t('setup.categoriesTitle')}
       subtitle={t('setup.categoriesSubtitle')}
       accent={accent}
-      primaryLabel="Done"
+      primaryLabel={t('setup.done')}
       primaryDisabled={!validation.categoriesOk}
-      footerNote={!validation.categoriesOk ? 'Select at least one category.' : undefined}
+      footerNote={!validation.categoriesOk ? t('setup.selectCategory') : undefined}
       onPrimary={() => router.back()}
     >
       <View style={styles.topRow}>
         <View style={styles.tally}>
           <Text style={[type.displayMd, { color: accent }]}>{totalCards}</Text>
-          <Text style={[type.mono, styles.tallyLabel]}>cards in the deck</Text>
+          <Text style={[type.mono, styles.tallyLabel]}>{t('setup.cardsInDeck')}</Text>
         </View>
         <SecondaryButton
           label={allSelected ? t('setup.clearAll') : t('setup.selectAll')}
@@ -204,6 +204,7 @@ function CategoryCard({
   selected: boolean;
   onPress: () => void;
 }) {
+  const { t } = useT();
   const enter = useEnterAnimation(index);
 
   return (
@@ -211,7 +212,7 @@ function CategoryCard({
       <PressableScale
         accessibilityRole="checkbox"
         accessibilityState={{ checked: selected }}
-        accessibilityLabel={`${name}, ${count} cards`}
+        accessibilityLabel={t('setup.categoryCard', { name, count })}
         onPress={onPress}
         haptic="selection"
         scaleTo={0.97}
@@ -247,7 +248,7 @@ function CategoryCard({
         <Text style={[type.titleMd, styles.cardName]} numberOfLines={2}>
           {name}
         </Text>
-        <Text style={[type.mono, styles.cardMeta]}>{count} cards</Text>
+        <Text style={[type.mono, styles.cardMeta]}>{t('setup.cardCount', { count })}</Text>
       </PressableScale>
     </Animated.View>
   );

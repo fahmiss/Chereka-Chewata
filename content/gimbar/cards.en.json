@@ -571,13 +571,6 @@
     "active": true
   },
   {
-    "id": "gimbar_eth_new_004",
-    "text_en": "Teddy Afro",
-    "category_id": "entertainment_pop_culture",
-    "content_level": "family",
-    "active": true
-  },
-  {
     "id": "gimbar_eth_new_005",
     "text_en": "Meskel",
     "category_id": "ethiopia_and_culture",
@@ -595,6 +588,596 @@
     "id": "gimbar_new_003",
     "text_en": "WhatsApp",
     "category_id": "everyday_life",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_056",
+    "text_en": "Drinking buna",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_057",
+    "text_en": "Eating injera",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_058",
+    "text_en": "Sitting in traffic",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_059",
+    "text_en": "Greeting elders",
+    "category_id": "people_and_relationships",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_060",
+    "text_en": "Pouring tej from a berele",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_061",
+    "text_en": "Hiding from relatives",
+    "category_id": "people_and_relationships",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_062",
+    "text_en": "Fanning a charcoal stove",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_063",
+    "text_en": "Carrying a sack of teff",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_064",
+    "text_en": "Watching football at a cafe",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_065",
+    "text_en": "Caught cheating on an exam",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_066",
+    "text_en": "Seeing a cockroach",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_067",
+    "text_en": "Pretending to sleep",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_068",
+    "text_en": "Shocked by a bill",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_069",
+    "text_en": "Stubbing your toe",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_070",
+    "text_en": "Trying to stay awake in class",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_071",
+    "text_en": "Walking into a glass door",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_072",
+    "text_en": "Opening a stubborn jar",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_073",
+    "text_en": "Hiccups",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_074",
+    "text_en": "Waving at the wrong person",
+    "category_id": "people_and_relationships",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_075",
+    "text_en": "Dropping ice cream",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_076",
+    "text_en": "Parallel parking",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_077",
+    "text_en": "Swatting a mosquito",
+    "category_id": "random",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_078",
+    "text_en": "Brain freeze",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_079",
+    "text_en": "Untangling earphones",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_080",
+    "text_en": "Locking keys in the car",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_081",
+    "text_en": "Baker",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_082",
+    "text_en": "Flight attendant",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_083",
+    "text_en": "Boxer",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_085",
+    "text_en": "Basketball free throw",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_086",
+    "text_en": "False start",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_087",
+    "text_en": "Balance beam",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_088",
+    "text_en": "Kangaroo",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_089",
+    "text_en": "Penguin",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_090",
+    "text_en": "Crab",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_091",
+    "text_en": "Hulk",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_092",
+    "text_en": "Mr. Bean",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_093",
+    "text_en": "Batman",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_094",
+    "text_en": "Shrek",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_095",
+    "text_en": "Dracula",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_096",
+    "text_en": "Ninja",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_097",
+    "text_en": "Mummy",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_098",
+    "text_en": "Superman",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_099",
+    "text_en": "Pirate",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_100",
+    "text_en": "Robot",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_101",
+    "text_en": "Usain Bolt",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_102",
+    "text_en": "Michael Jackson",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_103",
+    "text_en": "Charlie Chaplin",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_104",
+    "text_en": "Siuuu celebration",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_105",
+    "text_en": "Crouch robot dance",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_106",
+    "text_en": "Palmer cold celebration",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_107",
+    "text_en": "Bale golf celebration",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_108",
+    "text_en": "Beckham free-kick stance",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_109",
+    "text_en": "Giroud bicycle kick",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_110",
+    "text_en": "Quaresma trivela",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_111",
+    "text_en": "Kaká's sky celebration",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_112",
+    "text_en": "Maradona dribbling",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_113",
+    "text_en": "Ronaldinho skills",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_114",
+    "text_en": "Buffon diving save",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_act_115",
+    "text_en": "Henry knee slide",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
     "content_level": "family",
     "active": true
   }

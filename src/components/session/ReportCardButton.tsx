@@ -4,6 +4,7 @@ import { reportCard } from '../../storage/contentHistory';
 import { color } from '../../theme/tokens';
 import { Dialog } from '../ui/Dialog';
 import { SecondaryButton } from '../ui/SecondaryButton';
+import { useT } from '../../i18n';
 
 export function ReportCardButton({
   game,
@@ -14,24 +15,25 @@ export function ReportCardButton({
   cardId: string;
   onReported?: () => void;
 }) {
+  const { t } = useT();
   const [open, setOpen] = useState(false);
   return (
     <>
-      <SecondaryButton quiet label="Report card" icon="alert" onPress={() => setOpen(true)} />
+      <SecondaryButton quiet label={t('session.reportCard')} icon="alert" onPress={() => setOpen(true)} />
       <Dialog
         visible={open}
         icon="alert"
         accent={color.dangerUrgency}
-        title="Hide this card?"
-        message="It won’t appear again on this device. You can reset hidden cards in Settings."
-        confirmLabel="Report and hide"
+        title={t('session.hideCardTitle')}
+        message={t('session.hideCardMessage')}
+        confirmLabel={t('session.reportHide')}
         confirmTone="danger"
         onConfirm={() => {
           reportCard(game, cardId);
           setOpen(false);
           onReported?.();
         }}
-        cancelLabel="Cancel"
+        cancelLabel={t('common.cancel')}
         onCancel={() => setOpen(false)}
       />
     </>

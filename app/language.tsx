@@ -1,7 +1,7 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { Redirect, router } from 'expo-router';
 import { useState } from 'react';
-import { Image, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { featureFlags } from '../src/config/features';
 import { OptionRow } from '../src/components/ui/Selectable';
@@ -11,6 +11,7 @@ import { useSettings } from '../src/domain/settings/SettingsContext';
 import type { ContentLanguage, InterfaceLanguage } from '../src/domain/settings/types';
 import { translate } from '../src/i18n';
 import { markLanguageGateComplete } from '../src/storage/onboarding';
+import { useAppLayout } from '../src/theme/layout';
 import { alpha, color, space } from '../src/theme/tokens';
 import { family, type } from '../src/theme/typography';
 import { HERO_HOME, WORDMARK } from '../src/components/brand/gameArt';
@@ -34,7 +35,7 @@ export default function LanguageGateScreen() {
   // Preview copy in the language being chosen before persist.
   const t = (key: Parameters<typeof translate>[1]) => translate(interfaceLanguage, key);
   const uiFont = interfaceLanguage === 'am' ? family.ethiopic.medium : undefined;
-  const { width } = useWindowDimensions();
+  const { contentWidth: width } = useAppLayout();
   const insets = useSafeAreaInsets();
 
   const onContinue = async () => {

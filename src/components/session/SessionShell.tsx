@@ -107,14 +107,14 @@ export function SessionShell({
           {onEndGame ? (
             <PressableScale
               accessibilityRole="button"
-              accessibilityLabel="Open game menu"
+              accessibilityLabel={t('session.openMenu')}
               onPress={() => setMenuVisible(true)}
               haptic="selection"
               scaleTo={0.94}
               style={styles.menuButton}
             >
               <Icon name="sliders" size={16} color={color.textSecondary} strokeWidth={2.2} />
-              <Text style={[type.label, styles.menuLabel]}>Menu</Text>
+              <Text style={[type.label, styles.menuLabel, font]}>{t('session.menu')}</Text>
             </PressableScale>
           ) : null}
         </View>
@@ -199,9 +199,9 @@ export function SessionShell({
             visible={rulesVisible}
             icon="book"
             accent={accent}
-            title="How to play"
+            title={t('session.howToPlay')}
             message={sessionControls?.rules.map((rule, index) => `${index + 1}. ${rule}`).join('\n\n')}
-            confirmLabel="Back to game"
+            confirmLabel={t('session.backToGame')}
             confirmTone="honey"
             onConfirm={() => setRulesVisible(false)}
           />
@@ -209,15 +209,15 @@ export function SessionShell({
             visible={restartVisible}
             icon="refresh"
             accent={color.dangerUrgency}
-            title="Restart entire game?"
-            message="All scores and round progress will reset. Players and setup choices stay the same. New cards, roles, or teams may be drawn."
-            confirmLabel="Restart entire game"
+            title={t('session.restartTitle')}
+            message={t('session.restartMessage')}
+            confirmLabel={t('session.restart')}
             confirmTone="danger"
             onConfirm={() => {
               setRestartVisible(false);
               sessionControls?.onRestartRound();
             }}
-            cancelLabel="Keep playing"
+            cancelLabel={t('session.keepPlaying')}
             onCancel={() => setRestartVisible(false)}
           />
           <Dialog

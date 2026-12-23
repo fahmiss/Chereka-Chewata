@@ -3,6 +3,7 @@ import { useEnterAnimation } from '../../theme/motion';
 import { seatColor } from '../../theme/seats';
 import { alpha, color, glow, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
+import { useT } from '../../i18n';
 
 type Props = {
   name: string;
@@ -26,8 +27,9 @@ export function PassPhoneCard({
   index,
   total,
   accent,
-  note = 'Face the screen away from the table. Nobody else should see.',
+  note,
 }: Props) {
+  const { t, uiFont } = useT();
   const enter = useEnterAnimation(1, 20);
   const seat = seatColor(index - 1);
   const initial = name.trim().charAt(0).toUpperCase() || String(index);
@@ -44,7 +46,7 @@ export function PassPhoneCard({
         <Text style={[styles.initial, { color: seat }]}>{initial}</Text>
       </View>
 
-      <Text style={[type.eyebrow, styles.label]}>Hand the phone to</Text>
+      <Text style={[type.eyebrow, styles.label, uiFont ? { fontFamily: uiFont } : null]}>{t('session.handPhone')}</Text>
       <Text style={styles.name} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.6}>
         {name}
       </Text>
@@ -53,7 +55,7 @@ export function PassPhoneCard({
         <View
           style={styles.pips}
           accessible
-          accessibilityLabel={`Player ${index} of ${total}`}
+          accessibilityLabel={t('session.playerProgress', { n: index, total })}
         >
           {Array.from({ length: total }, (_, i) => (
             <View
@@ -73,7 +75,7 @@ export function PassPhoneCard({
         </Text>
       )}
 
-      <Text style={[type.bodySm, styles.note]}>{note}</Text>
+      <Text style={[type.bodySm, styles.note, uiFont ? { fontFamily: uiFont } : null]}>{note ?? t('session.privateNote')}</Text>
     </Animated.View>
   );
 }

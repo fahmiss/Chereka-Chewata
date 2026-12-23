@@ -10,6 +10,8 @@ import { Icon } from './Icon';
 import { PrimaryButton } from './PrimaryButton';
 import { ProgressRail } from './ProgressRail';
 import { IconButton } from './Screen';
+import { ScreenFrame } from './ScreenFrame';
+import { useT } from '../../i18n';
 
 type Props = {
   /** 1-based position in the setup flow; omit on the review step. */
@@ -46,59 +48,62 @@ export function SetupScreen({
   accent = color.gameImpostor,
   brushTitle,
 }: Props) {
+  const { t, uiFont } = useT();
   return (
     <View style={styles.root}>
       <Backdrop accent={accent} intensity={0.7} />
-      <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
-        <View style={styles.top}>
-          <View style={styles.navRow}>
-            <IconButton name="arrowLeft" label="Back" onPress={() => router.back()} />
-            <View style={styles.stepMeta}>
-              <Text style={[type.eyebrow, { color: accent }]}>{stepLabel}</Text>
-              {step ? (
-                <Text style={[type.numeric, styles.stepCount]}>
-                  {String(step).padStart(2, '0')}/{String(totalSteps).padStart(2, '0')}
-                </Text>
-              ) : null}
+      <ScreenFrame>
+        <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
+          <View style={styles.top}>
+            <View style={styles.navRow}>
+              <IconButton name="arrowLeft" label={t('setup.back')} onPress={() => router.back()} />
+              <View style={styles.stepMeta}>
+                <Text style={[type.eyebrow, { color: accent }]}>{stepLabel}</Text>
+                {step ? (
+                  <Text style={[type.numeric, styles.stepCount]}>
+                    {String(step).padStart(2, '0')}/{String(totalSteps).padStart(2, '0')}
+                  </Text>
+                ) : null}
+              </View>
+            </View>
+
+            {step ? (
+              <ProgressRail activeIndex={step - 1} count={totalSteps} accent={accent} />
+            ) : null}
+
+            <View style={styles.heading}>
+              <Text style={brushTitle ? [styles.brushTitle, uiFont ? { fontFamily: uiFont } : null] : [type.displayLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>
+                {title}
+              </Text>
+              {subtitle ? <Text style={[type.body, styles.subtitle, uiFont ? { fontFamily: uiFont } : null]}>{subtitle}</Text> : null}
             </View>
           </View>
 
-          {step ? (
-            <ProgressRail activeIndex={step - 1} count={totalSteps} accent={accent} />
-          ) : null}
+          <ScrollView
+            style={styles.scroll}
+            contentContainerStyle={styles.scrollContent}
+            keyboardShouldPersistTaps="handled"
+            showsVerticalScrollIndicator={false}
+          >
+            {children}
+          </ScrollView>
 
-          <View style={styles.heading}>
-            <Text style={brushTitle ? styles.brushTitle : [type.displayLg, styles.title]}>
-              {title}
-            </Text>
-            {subtitle ? <Text style={[type.body, styles.subtitle]}>{subtitle}</Text> : null}
+          <View style={styles.footer}>
+            <LinearGradient
+              colors={['transparent', color.void]}
+              style={styles.footerScrim}
+              pointerEvents="none"
+            />
+            {footerNote ? (
+              <View style={styles.note}>
+                <Icon name="alert" size={15} color={color.dangerUrgency} strokeWidth={2.2} />
+                <Text style={[type.bodySm, styles.noteText]}>{footerNote}</Text>
+              </View>
+            ) : null}
+            <PrimaryButton label={primaryLabel} onPress={onPrimary} disabled={primaryDisabled} />
           </View>
-        </View>
-
-        <ScrollView
-          style={styles.scroll}
-          contentContainerStyle={styles.scrollContent}
-          keyboardShouldPersistTaps="handled"
-          showsVerticalScrollIndicator={false}
-        >
-          {children}
-        </ScrollView>
-
-        <View style={styles.footer}>
-          <LinearGradient
-            colors={['transparent', color.void]}
-            style={styles.footerScrim}
-            pointerEvents="none"
-          />
-          {footerNote ? (
-            <View style={styles.note}>
-              <Icon name="alert" size={15} color={color.dangerUrgency} strokeWidth={2.2} />
-              <Text style={[type.bodySm, styles.noteText]}>{footerNote}</Text>
-            </View>
-          ) : null}
-          <PrimaryButton label={primaryLabel} onPress={onPrimary} disabled={primaryDisabled} />
-        </View>
-      </SafeAreaView>
+        </SafeAreaView>
+      </ScreenFrame>
     </View>
   );
 }

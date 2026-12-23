@@ -15,6 +15,16 @@ import type { GameId } from './games';
 const LIAR_HOW_TO_KEYS = ['liar.howTo.1', 'liar.howTo.2', 'liar.howTo.3'] as const satisfies readonly MessageKey[];
 const TABOO_HOW_TO_KEYS = ['taboo.howTo.1', 'taboo.howTo.2', 'taboo.howTo.3'] as const satisfies readonly MessageKey[];
 const MOST_LIKELY_HOW_TO_KEYS = ['mostLikely.howTo.1', 'mostLikely.howTo.2', 'mostLikely.howTo.3'] as const satisfies readonly MessageKey[];
+const BOMB_HOW_TO_KEYS = ['bomb.howTo.1', 'bomb.howTo.2', 'bomb.howTo.3'] as const satisfies readonly MessageKey[];
+const WOULD_RATHER_HOW_TO_KEYS = ['wouldRather.howTo.1', 'wouldRather.howTo.2', 'wouldRather.howTo.3'] as const satisfies readonly MessageKey[];
+const QUIZ_HOW_TO_KEYS = ['quiz.howTo.1', 'quiz.howTo.2', 'quiz.howTo.3'] as const satisfies readonly MessageKey[];
+const GIMBAR_HOW_TO_KEYS = ['gimbar.howTo.1', 'gimbar.howTo.2', 'gimbar.howTo.3'] as const satisfies readonly MessageKey[];
+const MESOB_HOW_TO_KEYS = ['mesob.howTo.1', 'mesob.howTo.2', 'mesob.howTo.3'] as const satisfies readonly MessageKey[];
+const MIZAN_HOW_TO_KEYS = ['mizan.howTo.1', 'mizan.howTo.2', 'mizan.howTo.3'] as const satisfies readonly MessageKey[];
+const WINK_HOW_TO_KEYS = ['wink.howTo.1', 'wink.howTo.2', 'wink.howTo.3'] as const satisfies readonly MessageKey[];
+const INSIDER_HOW_TO_KEYS = ['insider.howTo.1', 'insider.howTo.2', 'insider.howTo.3'] as const satisfies readonly MessageKey[];
+const EWNET_HOW_TO_KEYS = ['ewnet.howTo.1', 'ewnet.howTo.2', 'ewnet.howTo.3'] as const satisfies readonly MessageKey[];
+const MAN_NEGN_HOW_TO_KEYS = ['manNegn.howTo.1', 'manNegn.howTo.2', 'manNegn.howTo.3'] as const satisfies readonly MessageKey[];
 
 const IMPOSTOR_HOW_TO_KEYS = [
   'impostor.howTo.1',
@@ -105,5 +115,15 @@ export function getHowToPlay(
   if (gameId === 'whos_the_liar') return LIAR_HOW_TO_KEYS.map((key) => translate(language, key));
   if (gameId === 'taboo') return TABOO_HOW_TO_KEYS.map((key) => translate(language, key));
   if (gameId === 'most_likely') return MOST_LIKELY_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'bomb') return BOMB_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'would_you_rather') return WOULD_RATHER_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'quiz') return QUIZ_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'gimbar') return GIMBAR_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'mesob') return MESOB_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'mizan') return MIZAN_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'wink_killer') return WINK_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'insider') return INSIDER_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'ewnet_weys_saks') return EWNET_HOW_TO_KEYS.map((key) => translate(language, key));
+  if (gameId === 'man_negn') return MAN_NEGN_HOW_TO_KEYS.map((key) => translate(language, key));
   return GAME_HOW_TO_PLAY[gameId as GameId] ?? null;
 }

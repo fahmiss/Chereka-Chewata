@@ -9,6 +9,7 @@ import { PressableScale } from '../ui/PressableScale';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Toggle } from '../ui/Selectable';
 import { Surface } from '../ui/Surface';
+import { useT } from '../../i18n';
 
 type Props = {
   visible: boolean;
@@ -31,6 +32,7 @@ export function SessionMenu({
 }: Props) {
   const { settings, setSoundEnabled, setVibrationEnabled } = useSettings();
   const reducedMotion = useReducedMotion();
+  const { t, uiFont } = useT();
 
   return (
     <Modal
@@ -46,7 +48,7 @@ export function SessionMenu({
           style={StyleSheet.absoluteFill}
           onPress={onClose}
           accessibilityRole="button"
-          accessibilityLabel="Dismiss game menu"
+          accessibilityLabel={t('session.dismissMenu')}
         />
         <Surface accent={accent} active style={styles.wrap} contentStyle={styles.card}>
           <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.content}>
@@ -55,26 +57,26 @@ export function SessionMenu({
                 <Icon name="sliders" size={22} color={accent} />
               </View>
               <View style={styles.headingCopy}>
-                <Text style={[type.titleLg, styles.title]}>Game menu</Text>
-                <Text style={[type.bodySm, styles.subtitle]}>Rules and feedback controls stay one tap away.</Text>
+                <Text style={[type.titleLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{t('session.gameMenu')}</Text>
+                <Text style={[type.bodySm, styles.subtitle, uiFont ? { fontFamily: uiFont } : null]}>{t('session.menuHint')}</Text>
               </View>
             </View>
 
-            <PrimaryButton label="Back to game" icon="chevronRight" onPress={onClose} />
-            <SecondaryButton label="How to play" icon="book" onPress={onShowRules} />
+            <PrimaryButton label={t('session.backToGame')} icon="chevronRight" onPress={onClose} />
+            <SecondaryButton label={t('session.howToPlay')} icon="book" onPress={onShowRules} />
 
             <View style={styles.divider} />
             <Toggle
-              label="Sound"
-              hint="Gameplay cues and effects"
+              label={t('session.sound')}
+              hint={t('session.soundHint')}
               value={settings.soundEnabled}
               onPress={() => setSoundEnabled(!settings.soundEnabled)}
               accent={accent}
             />
             <View style={styles.divider} />
             <Toggle
-              label="Vibration"
-              hint="Feedback on taps, reveals, and votes"
+              label={t('session.vibration')}
+              hint={t('session.vibrationHint')}
               value={settings.vibrationEnabled}
               onPress={() => setVibrationEnabled(!settings.vibrationEnabled)}
               accent={accent}
@@ -83,20 +85,20 @@ export function SessionMenu({
             {canRestart ? (
               <>
                 <View style={styles.divider} />
-                <SecondaryButton label="Restart entire game" icon="refresh" onPress={onRestart} />
+                <SecondaryButton label={t('session.restart')} icon="refresh" onPress={onRestart} />
               </>
             ) : null}
 
             <PressableScale
               accessibilityRole="button"
-              accessibilityLabel="End game"
+              accessibilityLabel={t('session.endConfirm')}
               onPress={onEnd}
               haptic="selection"
               scaleTo={0.98}
               style={styles.endButton}
             >
               <Icon name="close" size={17} color={color.dangerUrgency} strokeWidth={2.4} />
-              <Text style={[type.button, styles.endLabel]}>End game</Text>
+              <Text style={[type.button, styles.endLabel, uiFont ? { fontFamily: uiFont } : null]}>{t('session.endConfirm')}</Text>
             </PressableScale>
           </ScrollView>
         </Surface>

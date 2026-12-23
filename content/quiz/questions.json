@@ -113,7 +113,7 @@
     "explanation_en": "Mandarin Chinese has the world's largest native-speaker population.",
     "explanation_am": "ማንዳሪን ቻይንኛ በዓለም ላይ ብዙ የአፍ መፍቻ ተናጋሪዎች አሉት።",
     "category_id": "general_knowledge",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -491,7 +491,7 @@
     "explanation_en": "The femur, or thigh bone, is the longest and strongest bone in the body.",
     "explanation_am": "የጭን አጥንት (ፌመር) በአካል ውስጥ ረጅሙ እና ጠንካራው አጥንት ነው።",
     "category_id": "general_knowledge",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "body"
     ],
@@ -681,7 +681,7 @@
     "explanation_en": "Aksum is renowned for its carved stone stelae and ancient royal history.",
     "explanation_am": "አክሱም በተቀረጹ የድንጋይ ሐውልቶችና በጥንታዊ ንጉሣዊ ታሪኳ ትታወቃለች።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "history"
@@ -707,7 +707,7 @@
     "explanation_en": "Pagume has five days, or six in an Ethiopian leap year.",
     "explanation_am": "ጳጉሜን አምስት ቀናት፣ በዘመነ ሉቃስ ደግሞ ስድስት ቀናት አሏት።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "calendar"
@@ -912,7 +912,7 @@
     "explanation_en": "Lalibela's eleven rock-hewn churches are a UNESCO World Heritage Site.",
     "explanation_am": "የላሊበላ አሥራ አንድ ውቅር አብያተ ክርስቲያናት የዩኔስኮ የዓለም ቅርስ ናቸው።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian",
       "places"
@@ -1032,7 +1032,7 @@
     "explanation_en": "Ras Dashen, in the Simien Mountains, rises about 4,550 metres.",
     "explanation_am": "በስሜን ተራሮች የሚገኘው ራስ ዳሸን ወደ 4,550 ሜትር ከፍታ አለው።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "geography"
@@ -1062,7 +1062,7 @@
     "explanation_en": "Lucy was found at Hadar in the Afar Region; Ardi and Selam are also Ethiopian finds.",
     "explanation_am": "ድንቅነሽ በአፋር ክልል ሐዳር ተገኘች፤ አርዲ እና ሰላምም በኢትዮጵያ የተገኙ ናቸው።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "history"
@@ -1092,7 +1092,7 @@
     "explanation_en": "Addis Ababa was founded in 1886; Empress Taytu chose the site.",
     "explanation_am": "አዲስ አበባ በ1886 ተመሠረተች፤ ቦታውን የመረጡት እቴጌ ጣይቱ ነበሩ።",
     "category_id": "ethiopia_and_culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "history"
@@ -1226,7 +1226,7 @@
     "explanation_en": "The Beatles formed in Liverpool, England, in 1960.",
     "explanation_am": "The Beatles በ1960 በእንግሊዝ ሊቨርፑል ተመሠረቱ።",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true
   },
   {
@@ -1274,7 +1274,7 @@
     "explanation_en": "Hayao Miyazaki directed Spirited Away for Studio Ghibli.",
     "explanation_am": "ሃያኦ ሚያዛኪ Spirited Awayን ለስቱዲዮ ጊብሊ መርቶታል።",
     "category_id": "movies_entertainment",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -1296,7 +1296,7 @@
     "explanation_en": "CGI means computer-generated imagery used to create or alter visuals.",
     "explanation_am": "CGI ምስሎችን ለመፍጠር ወይም ለመቀየር በኮምፒውተር የሚሠራ ቴክኖሎጂ ነው።",
     "category_id": "movies_entertainment",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -1493,7 +1493,7 @@
     "explanation_en": "Thriller (1982) is widely cited as the best-selling album of all time.",
     "explanation_am": "ትሪለር (1982) በታሪክ በብዛት የተሸጠ አልበም ተብሎ በሰፊው ይጠቀሳል።",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "music"
     ],
@@ -1522,7 +1522,7 @@
     "explanation_en": "Abel Makkonen Tesfaye was born in Toronto to Ethiopian parents.",
     "explanation_am": "አቤል መኮንን ተስፋዬ በቶሮንቶ ከኢትዮጵያውያን ወላጆች ተወለደ።",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian",
       "music"
@@ -1581,7 +1581,7 @@
     "explanation_en": "Teddy Afro's full name is Tewodros Kassahun.",
     "explanation_am": "የቴዲ አፍሮ ሙሉ ስም ቴዎድሮስ ካሣሁን ነው።",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian",
       "music"
@@ -1611,7 +1611,7 @@
     "explanation_en": "Spielberg directed Jaws (1975) and Jurassic Park (1993).",
     "explanation_am": "ስፒልበርግ ጃውስን (1975) እና ጁራሲክ ፓርክን (1993) አዘጋጀ።",
     "category_id": "movies_entertainment",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "film"
     ],
@@ -1670,7 +1670,7 @@
     "explanation_en": "Star Wars, later subtitled A New Hope, premiered in May 1977.",
     "explanation_am": "ስታር ዋርስ (በኋላ «ኤ ኒው ሆፕ» ተብሏል) በሜይ 1977 ታየ።",
     "category_id": "movies_entertainment",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "film"
     ],
@@ -1699,7 +1699,7 @@
     "explanation_en": "Mozart's The Magic Flute premiered in Vienna in 1791.",
     "explanation_am": "የሞዛርት «ዘ ማጂክ ፍሉት» በ1791 በቪየና ታየ።",
     "category_id": "music",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "music"
     ],
@@ -1859,18 +1859,18 @@
     "correct_answer_am": "የጁልስ ሪሜ ዋንጫ",
     "incorrect_answers_en": [
       "Henri Delaunay Trophy",
-      "Webb Ellis Cup",
-      "Stanley Cup"
+      "Copa América trophy",
+      "Africa Cup of Nations trophy"
     ],
     "incorrect_answers_am": [
       "የሄንሪ ዴሎኔ ዋንጫ",
-      "ዌብ ኤሊስ ዋንጫ",
-      "ስታንሊ ዋንጫ"
+      "የኮፓ አሜሪካ ዋንጫ",
+      "የአፍሪካ ዋንጫ"
     ],
     "explanation_en": "The trophy was renamed for FIFA president Jules Rimet in 1946.",
     "explanation_am": "ዋንጫው በ1946 በፊፋ ፕሬዚዳንት ጁልስ ሪሜ ስም ተሰየመ።",
     "category_id": "football",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -2084,7 +2084,7 @@
     "explanation_en": "Liverpool have played at Anfield since 1892.",
     "explanation_am": "ሊቨርፑል ከ1892 ጀምሮ በአንፊልድ ይጫወታል።",
     "category_id": "football",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "clubs"
     ],
@@ -2142,7 +2142,7 @@
     "explanation_en": "'Les Bleus' means 'the Blues' in French.",
     "explanation_am": "«ሌ ብሉ» በፈረንሳይኛ «ሰማያዊዎቹ» ማለት ነው።",
     "category_id": "football",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -2168,7 +2168,7 @@
     "explanation_en": "Egypt beat Ethiopia 4–0 in the 1957 final in Khartoum.",
     "explanation_am": "ግብፅ በ1957 በካርቱም በተደረገው ፍጻሜ ኢትዮጵያን 4 ለ 0 አሸነፈች።",
     "category_id": "football",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "africa",
       "Ethiopian"
@@ -2198,7 +2198,7 @@
     "explanation_en": "Saint George (Kidus Giorgis), founded in 1935, is Ethiopia's most decorated club.",
     "explanation_am": "በ1935 የተመሠረተው ቅዱስ ጊዮርጊስ በኢትዮጵያ ብዙ ዋንጫ ያለው ክለብ ነው።",
     "category_id": "football",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "clubs"
@@ -2228,7 +2228,7 @@
     "explanation_en": "The USA beat Norway 2–1 in the final in Guangzhou, China.",
     "explanation_am": "አሜሪካ በቻይና ጓንግዡ በተደረገው ፍጻሜ ኖርዌይን 2 ለ 1 አሸነፈች።",
     "category_id": "football",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "world-cup"
     ],
@@ -2283,7 +2283,7 @@
     "explanation_en": "Real Madrid won the first five European Cups and have far more titles than any other club.",
     "explanation_am": "ሪያል ማድሪድ የመጀመሪያዎቹን አምስት የአውሮፓ ዋንጫዎች ያሸነፈ ሲሆን ከማንኛውም ክለብ የበለጠ ዋንጫ አለው።",
     "category_id": "football",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "tags": [
       "clubs"
     ],
@@ -2356,7 +2356,7 @@
     "explanation_en": "Tennis uses the word 'love' for a score of zero.",
     "explanation_am": "በቴኒስ ዜሮ ነጥብ “ላቭ” ተብሎ ይጠራል።",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true
   },
   {
@@ -2400,7 +2400,7 @@
     "explanation_en": "Abebe Bikila won the 1960 Rome Olympic marathon while running barefoot.",
     "explanation_am": "አበበ ቢቂላ በ1960 የሮም ኦሎምፒክ ማራቶንን በባዶ እግሩ አሸነፈ።",
     "category_id": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "athletics"
@@ -2581,7 +2581,7 @@
     "explanation_en": "Haile won in Atlanta 1996 and Sydney 2000.",
     "explanation_am": "ኃይሌ በአትላንታ 1996 እና በሲድኒ 2000 አሸንፏል።",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian",
       "athletics"
@@ -2728,7 +2728,7 @@
     "explanation_en": "Abebe won barefoot in Rome in 1960, then won again in Tokyo in 1964 wearing shoes.",
     "explanation_am": "አበበ በ1960 በሮም በባዶ እግሩ አሸነፈ፤ በ1964 በቶኪዮ ጫማ አድርጎ በድጋሚ አሸነፈ።",
     "category_id": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "athletics"
@@ -2758,7 +2758,7 @@
     "explanation_en": "Tirunesh Dibaba won three Olympic golds in the 5,000 m and 10,000 m.",
     "explanation_am": "ጥሩነሽ ዲባባ በ5,000 እና በ10,000 ሜትር ሦስት የኦሎምፒክ ወርቆችን አሸንፋለች።",
     "category_id": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian",
       "athletics"
@@ -2921,7 +2921,7 @@
     "explanation_en": "Canberra was selected as a compromise between Sydney and Melbourne.",
     "explanation_am": "ካንቤራ በሲድኒና በሜልቦርን መካከል እንደ መግባቢያ ዋና ከተማ ተመረጠች።",
     "category_id": "geography_places",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": false
   },
   {
@@ -2968,7 +2968,7 @@
     "explanation_en": "Lesotho is an enclave entirely enclosed by South Africa.",
     "explanation_am": "ሌሶቶ በደቡብ አፍሪካ ሙሉ በሙሉ የተከበበች ሀገር ናት።",
     "category_id": "geography_places",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "africa"
     ],
@@ -3180,7 +3180,7 @@
     "explanation_en": "Nigeria has Africa's largest population; Ethiopia is second.",
     "explanation_am": "ናይጄሪያ የአፍሪካ ትልቁ ሕዝብ አላት፤ ኢትዮጵያ ሁለተኛ ናት።",
     "category_id": "geography_places",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "africa",
       "Ethiopian"
@@ -3210,7 +3210,7 @@
     "explanation_en": "Ottawa, in Ontario, was chosen as capital in 1857.",
     "explanation_am": "በኦንታሪዮ የምትገኘው ኦታዋ በ1857 ዋና ከተማ ሆና ተመረጠች።",
     "category_id": "geography_places",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3265,7 +3265,7 @@
     "explanation_en": "Ankara became the capital in 1923; Istanbul is the largest city.",
     "explanation_am": "አንካራ በ1923 ዋና ከተማ ሆነች፤ ኢስታንቡል ትልቋ ከተማ ናት።",
     "category_id": "geography_places",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3320,7 +3320,7 @@
     "explanation_en": "Lake Victoria is shared by Uganda, Kenya and Tanzania.",
     "explanation_am": "ቪክቶሪያ ሐይቅ በዩጋንዳ፣ በኬንያ እና በታንዛኒያ የጋራ ነው።",
     "category_id": "geography_places",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "africa"
     ],
@@ -3407,7 +3407,7 @@
     "explanation_en": "Vatican City covers less than half a square kilometre inside Rome.",
     "explanation_am": "ቫቲካን ሲቲ በሮም ውስጥ ከግማሽ ካሬ ኪሎ ሜትር ያነሰ ቦታ ትሸፍናለች።",
     "category_id": "geography_places",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3480,7 +3480,7 @@
     "explanation_en": "Hummus blends cooked chickpeas with tahini, lemon, and garlic.",
     "explanation_am": "ሁሙስ የበሰለ ሽምብራን ከታሂኒ፣ ሎሚና ነጭ ሽንኩርት ጋር በመቀላቀል ይሠራል።",
     "category_id": "food_and_drink",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true
   },
   {
@@ -3502,7 +3502,7 @@
     "explanation_en": "Arabica coffee is native to Ethiopia, where coffee has deep cultural roots.",
     "explanation_am": "የአረቢካ ቡና መገኛ ኢትዮጵያ ሲሆን ቡና በሀገሪቱ ጥልቅ የባህል ሥር አለው።",
     "category_id": "food_and_drink",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian"
     ],
@@ -3527,7 +3527,7 @@
     "explanation_en": "Umami is the savory fifth basic taste associated with glutamates.",
     "explanation_am": "ኡማሚ ከግሉታሜት ጋር የሚያያዝ አምስተኛው መሠረታዊ የጣዕም ዓይነት ነው።",
     "category_id": "food_and_drink",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -3736,7 +3736,7 @@
     "explanation_en": "Sushi combines vinegared rice with fish, seafood or vegetables.",
     "explanation_am": "ሱሺ በሆምጣጤ የተቀመመ ሩዝን ከዓሣ ወይም ከአትክልት ጋር ያጣምራል።",
     "category_id": "food_and_drink",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3817,7 +3817,7 @@
     "explanation_en": "Paella comes from Valencia on Spain's east coast.",
     "explanation_am": "ፓኤያ በስፔን ምሥራቅ ጠረፍ ከምትገኘው ቫሌንሲያ የመጣ ነው።",
     "category_id": "food_and_drink",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3843,7 +3843,7 @@
     "explanation_en": "Ayib is a mild, crumbly cheese that cools spicy dishes.",
     "explanation_am": "አይብ ቅመም የበዛባቸውን ምግቦች የሚያበርድ ለስላሳ አይብ ነው።",
     "category_id": "food_and_drink",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "Ethiopian"
     ],
@@ -3901,7 +3901,7 @@
     "explanation_en": "Each saffron thread is a hand-picked flower stigma.",
     "explanation_am": "እያንዳንዱ የሳፍሮን ዘር በእጅ የሚለቀም የአበባ ክፍል ነው።",
     "category_id": "food_and_drink",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -3927,7 +3927,7 @@
     "explanation_en": "Pho is a Vietnamese broth with rice noodles and herbs.",
     "explanation_am": "ፎ የሩዝ ኑድል እና ቅጠላ ቅጠል ያለበት የቬትናም ሾርባ ነው።",
     "category_id": "food_and_drink",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -4023,7 +4023,7 @@
     "explanation_en": "The Berlin Wall opened on November 9, 1989.",
     "explanation_am": "የበርሊን ግንብ ኅዳር 9 ቀን 1989 ተከፈተ።",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true
   },
   {
@@ -4070,7 +4070,7 @@
     "explanation_en": "Vesuvius erupted and buried Pompeii under ash and pumice.",
     "explanation_am": "ቬሱቪየስ ፈንድቶ ፖምፔይን በአመድና በእሳተ ገሞራ ድንጋይ ሸፈናት።",
     "category_id": "history",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -4282,7 +4282,7 @@
     "explanation_en": "Addis Ababa has hosted the OAU and then the African Union since 1963.",
     "explanation_am": "አዲስ አበባ ከ1963 ጀምሮ የአፍሪካ አንድነት ድርጅትን ከዚያም የአፍሪካ ኅብረትን አስተናግዳለች።",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "Ethiopian",
       "africa"
@@ -4452,7 +4452,7 @@
     "explanation_en": "Hannibal marched on Rome in 218 BCE during the Second Punic War.",
     "explanation_am": "ሃኒባል በ218 ዓ.ዓ. በሁለተኛው የፑኒክ ጦርነት ወደ ሮም ዘመተ።",
     "category_id": "history",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "africa"
     ],
@@ -4646,7 +4646,7 @@
     "explanation_en": "Chlorophyll absorbs light energy and gives most leaves their green color.",
     "explanation_am": "ክሎሮፊል የብርሃን ኃይልን ይወስዳል፣ ለአብዛኛዎቹ ቅጠሎችም አረንጓዴ ቀለም ይሰጣል።",
     "category_id": "animals_and_nature",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true
   },
   {
@@ -4827,7 +4827,7 @@
     "explanation_en": "A joey grows in its mother's pouch.",
     "explanation_am": "ጆይ በእናቱ ኪስ ውስጥ ያድጋል።",
     "category_id": "animals_and_nature",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -4882,7 +4882,7 @@
     "explanation_en": "All adult insects have six legs and three body parts.",
     "explanation_am": "ሁሉም አዋቂ ነፍሳት ስድስት እግሮች እና ሦስት የአካል ክፍሎች አሏቸው።",
     "category_id": "animals_and_nature",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -4995,7 +4995,7 @@
     "explanation_en": "The others glide; bats flap their wings to fly.",
     "explanation_am": "ሌሎቹ ይንሸራተታሉ፤ የሌሊት ወፎች ግን ክንፋቸውን እያርገበገቡ ይበርራሉ።",
     "category_id": "animals_and_nature",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source_name": null,
     "source_url": null,
     "source_license": null,
@@ -5183,7 +5183,7 @@
     "explanation_en": "Au comes from the Latin word for gold, aurum.",
     "explanation_am": "Au የመጣው ወርቅ ማለት ከሆነው የላቲን ቃል “aurum” ነው።",
     "category_id": "science_technology",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "active": true
   },
   {
@@ -5431,7 +5431,7 @@
     "explanation_en": "Pluto was reclassified as a dwarf planet in 2006, leaving eight.",
     "explanation_am": "ፕሉቶ በ2006 ድንክ ፕላኔት ተብሎ ስለተመደበ ስምንት ቀሩ።",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "space"
     ],
@@ -5605,7 +5605,7 @@
     "explanation_en": "Light covers the 150 million km from the Sun in about 8 minutes 20 seconds.",
     "explanation_am": "ብርሃን ከፀሐይ ያለውን 150 ሚሊዮን ኪ.ሜ በ8 ደቂቃ ከ20 ሰከንድ ገደማ ያቋርጣል።",
     "category_id": "science_technology",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "tags": [
       "space"
     ],
@@ -6263,7 +6263,7 @@
     ],
     "explanation_en": "Daniel Day-Lewis has three Best Actor Oscars — for My Left Foot, There Will Be Blood, and Lincoln.",
     "category_id": "movies_entertainment",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "film"
     ]
@@ -6347,7 +6347,7 @@
     ],
     "explanation_en": "Beyoncé overtook previous record holders and currently holds the most Grammy wins of any artist.",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "music",
       "Celebrity"
@@ -6832,7 +6832,7 @@
     "source_url": null,
     "source_license": null,
     "verified_at": null,
-    "active": true,
+    "active": false,
     "id": "quiz_pub_037",
     "question_en": "How long does it take for light from the Sun to reach Earth?",
     "correct_answer_en": "About 8 minutes",
@@ -7068,7 +7068,7 @@
     ],
     "explanation_en": "Many traditional references list the Nile as longest; some modern measurements put the Amazon first.",
     "category_id": "geography_places",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "source_name": null,
@@ -7104,7 +7104,7 @@
     ],
     "explanation_en": "Abraham Lincoln served as the 16th U.S. president during the Civil War.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "RegionSkew"
     ]
@@ -7161,7 +7161,7 @@
     ],
     "explanation_en": "The U.S. Declaration of Independence is dated July 4, 1776.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "RegionSkew"
     ]
@@ -8343,7 +8343,7 @@
     ],
     "explanation_en": "The correct year is 1789.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -8382,7 +8382,7 @@
     ],
     "explanation_en": "The Berlin Wall opened in November 1989, ending decades of division within the city.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -8400,7 +8400,7 @@
     ],
     "explanation_en": "Mahatma Gandhi made nonviolent civil resistance central to India's independence movement.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -8454,7 +8454,7 @@
     ],
     "explanation_en": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -8550,7 +8550,7 @@
     ],
     "explanation_en": "Adolf Hitler ruled Nazi Germany as its dictator from 1933 until 1945.",
     "category_id": "history",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9003,7 +9003,7 @@
     ],
     "explanation_en": "Gravity pulls objects toward Earth's center and keeps us on the ground.",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9057,7 +9057,7 @@
     ],
     "explanation_en": "H2O is the chemical formula for water, with two hydrogen atoms and one oxygen atom.",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9129,7 +9129,7 @@
     ],
     "explanation_en": "At standard sea-level pressure, pure water boils at 100 degrees Celsius.",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9291,7 +9291,7 @@
     ],
     "explanation_en": "A slam dunk is a basketball shot driven directly down through the hoop.",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9309,7 +9309,7 @@
     ],
     "explanation_en": "The Summer Olympic Games normally take place once every four years.",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9348,7 +9348,7 @@
     ],
     "explanation_en": "Soccer is widely nicknamed \"the beautiful game\" for its skill and worldwide appeal.",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9406,7 +9406,7 @@
     ],
     "explanation_en": "Brazil has won a record five men's FIFA World Cup titles.",
     "category_id": "football",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9598,7 +9598,7 @@
     ],
     "explanation_en": "A successful basketball free throw adds one point to the score.",
     "category_id": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9739,7 +9739,7 @@
     ],
     "explanation_en": "Michael Jackson earned the nickname \"King of Pop\" through his enormous influence on popular music.",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -9802,7 +9802,7 @@
     ],
     "explanation_en": "Beethoven composed the famous piano piece commonly known as \"Für Elise.\"",
     "category_id": "music",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -10075,7 +10075,7 @@
     ],
     "explanation_en": "Antonio Vivaldi composed the four violin concertos known as \"The Four Seasons.\"",
     "category_id": "music",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -10117,7 +10117,7 @@
     ],
     "explanation_en": "Adele released \"Rolling in the Deep\" as a single from her album \"21.\"",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -10332,7 +10332,7 @@
     "explanation_en": "\"May the Force be with you\" is an iconic phrase from the \"Star Wars\" films.",
     "category_id": "movies_entertainment",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -10486,7 +10486,7 @@
     "explanation_en": "Leonardo DiCaprio plays Jack Dawson in \"Titanic.\"",
     "category_id": "movies_entertainment",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -10596,7 +10596,7 @@
     "explanation_en": "Central Perk is the coffee shop where the main characters of \"Friends\" often gather.",
     "category_id": "movies_entertainment",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -11155,7 +11155,7 @@
     ],
     "explanation_en": "Camels are called ships of the desert because they carry people and goods across dry regions.",
     "category_id": "animals_and_nature",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -11407,7 +11407,7 @@
     ],
     "explanation_en": "Frogs are commonly described as croaking or saying ribbit.",
     "category_id": "animals_and_nature",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -11461,7 +11461,7 @@
     ],
     "explanation_en": "Zebras are recognized by the unique black-and-white stripe patterns on their coats.",
     "category_id": "animals_and_nature",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -12364,13 +12364,13 @@
     "question_en": "In which novel would you find the character Sherlock Holmes?",
     "correct_answer_en": "A Study in Scarlet",
     "incorrect_answers_en": [
-      "Pride and Prejudice",
-      "Dracula",
-      "Frankenstein"
+      "Murder on the Orient Express",
+      "The Maltese Falcon",
+      "The Big Sleep"
     ],
     "explanation_en": "Sherlock Holmes first appears in Arthur Conan Doyle’s novel A Study in Scarlet.",
     "category_id": "general_knowledge",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -12601,7 +12601,7 @@
     ],
     "explanation_en": "Alice follows the White Rabbit down a rabbit hole in Lewis Carroll’s Alice’s Adventures in Wonderland.",
     "category_id": "general_knowledge",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -13504,7 +13504,7 @@
     ],
     "explanation_en": "WWW is the abbreviation for World Wide Web.",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -13720,7 +13720,7 @@
     ],
     "explanation_en": "Apple designs and markets the iPhone.",
     "category_id": "science_technology",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -14008,7 +14008,7 @@
     ],
     "explanation_en": "Mario is Nintendo's mustached plumber mascot and the star of the Super Mario games.",
     "category_id": "movies_entertainment",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -14134,7 +14134,7 @@
     ],
     "explanation_en": "Luigi is Mario's green-clad brother in the Super Mario series.",
     "category_id": "movies_entertainment",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -14302,7 +14302,7 @@
     ],
     "explanation_en": "Pikachu is the Electric-type Mouse Pokémon best known as a first partner in the series.",
     "category_id": "movies_entertainment",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -14429,7 +14429,7 @@
     "explanation_en": "Minecraft lets players gather block-based materials, build structures, and explore generated worlds.",
     "category_id": "movies_entertainment",
     "difficulty": "medium",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -14974,7 +14974,7 @@
     ],
     "explanation_en": "SpongeBob SquarePants is the talking sea sponge whose home is a pineapple in Bikini Bottom.",
     "category_id": "movies_entertainment",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -14995,7 +14995,7 @@
     ],
     "explanation_en": "Taylor Swift released 1989 in 2014 and Midnights in 2022.",
     "category_id": "music",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15226,7 +15226,7 @@
     ],
     "explanation_en": "Christmas is widely celebrated on December 25.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15289,7 +15289,7 @@
     ],
     "explanation_en": "Valentine's Day, celebrated on February 14, is associated with romantic love.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15395,7 +15395,7 @@
     ],
     "explanation_en": "New Year's Day is observed on January 1, the first day of the calendar year.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15458,7 +15458,7 @@
     ],
     "explanation_en": "People traditionally greet someone on their birthday by saying \"Happy Birthday.\"",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15542,7 +15542,7 @@
     ],
     "explanation_en": "Rudolph is the fictional reindeer famous for his glowing red nose.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15626,7 +15626,7 @@
     ],
     "explanation_en": "Santa Claus is traditionally depicted delivering Christmas gifts in a red suit.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15647,7 +15647,7 @@
     ],
     "explanation_en": "Easter celebrations commonly include decorated eggs and egg hunts.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15689,7 +15689,7 @@
     ],
     "explanation_en": "Decorating an evergreen Christmas tree is a widely practiced Christmas tradition.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -15753,7 +15753,7 @@
     ],
     "explanation_en": "Exchanging and opening gifts is a common Christmas morning tradition.",
     "category_id": "general_knowledge",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
@@ -16031,7 +16031,7 @@
       "Alisson Becker"
     ],
     "explanation_en": "Won four Golden Gloves with Manchester City.",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "tags": [
       "premier_league",
       "manchester_city"
@@ -16224,7 +16224,7 @@
       "1982"
     ],
     "explanation_en": "Ethiopia beat Egypt 4–2 in Addis Ababa to win AFCON.",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "africa",
       "ethiopia"
@@ -16267,7 +16267,7 @@
       "Luís Figo"
     ],
     "explanation_en": "His stunning left-footed volley won the 2002 final.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "tags": [
       "champions_league"
     ],
@@ -16501,7 +16501,7 @@
       "Fernando Torres"
     ],
     "explanation_en": "Iniesta's extra-time goal delivered Spain's first World Cup.",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "world_cup"
     ],
@@ -16543,7 +16543,7 @@
       "Ronaldo Nazário"
     ],
     "explanation_en": "Maradona scored it against England at the 1986 World Cup.",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "tags": [
       "world_cup"
     ],
@@ -16909,7 +16909,7 @@
       "2021"
     ],
     "explanation_en": "The Walias returned to AFCON in South Africa.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "ethiopia",
       "africa"
@@ -18991,7 +18991,7 @@
       "Henok Ayele"
     ],
     "explanation_en": "Zeresenay Berhane Mehari directed Difret, a 2014 Sundance audience-award winner.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "tags": [
       "entertainment",
       "ethiopian",
@@ -21689,5 +21689,93 @@
     "source_url": null,
     "source_license": null,
     "verified_at": "2026-11-02"
+  },
+  {
+    "id": "quiz_football_072",
+    "question_en": "Which club did Thierry Henry play for immediately before joining Arsenal?",
+    "correct_answer_en": "Juventus",
+    "incorrect_answers_en": [
+      "Monaco",
+      "Barcelona",
+      "Real Madrid"
+    ],
+    "explanation_en": "Henry moved from Juventus to Arsenal in 1999 after starting at Monaco.",
+    "difficulty": "medium",
+    "tags": [
+      "premier_league",
+      "players"
+    ],
+    "category_id": "football",
+    "active": true,
+    "source_name": "FIFA / UEFA / Premier League / CAF records",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-23"
+  },
+  {
+    "id": "quiz_football_073",
+    "question_en": "Who assisted Andrés Iniesta's winning goal in the 2010 World Cup final?",
+    "correct_answer_en": "Cesc Fàbregas",
+    "incorrect_answers_en": [
+      "Xavi",
+      "David Villa",
+      "Sergio Ramos"
+    ],
+    "explanation_en": "Fàbregas slipped the pass through for Iniesta in extra time against the Netherlands.",
+    "difficulty": "hard",
+    "tags": [
+      "world_cup",
+      "players"
+    ],
+    "category_id": "football",
+    "active": true,
+    "source_name": "FIFA / UEFA / Premier League / CAF records",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-23"
+  },
+  {
+    "id": "quiz_football_074",
+    "question_en": "Which Brazilian won the 2007 Ballon d'Or after starring for AC Milan?",
+    "correct_answer_en": "Kaká",
+    "incorrect_answers_en": [
+      "Ronaldinho",
+      "Clarence Seedorf",
+      "Ronaldo Nazário"
+    ],
+    "explanation_en": "Kaká won the 2007 Ballon d'Or after helping Milan win the Champions League.",
+    "difficulty": "medium",
+    "tags": [
+      "players",
+      "awards"
+    ],
+    "category_id": "football",
+    "active": true,
+    "source_name": "FIFA / UEFA / Premier League / CAF records",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-23"
+  },
+  {
+    "id": "quiz_football_075",
+    "question_en": "Which club did Didier Drogba score for in the 2012 Champions League final?",
+    "correct_answer_en": "Chelsea",
+    "incorrect_answers_en": [
+      "Arsenal",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "explanation_en": "Drogba equalised late and scored the winning penalty as Chelsea beat Bayern Munich.",
+    "difficulty": "easy",
+    "tags": [
+      "champions_league",
+      "players"
+    ],
+    "category_id": "football",
+    "active": true,
+    "source_name": "FIFA / UEFA / Premier League / CAF records",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-23"
   }
 ]

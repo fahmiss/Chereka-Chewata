@@ -200,6 +200,7 @@ type RowProps = {
 };
 
 function PlayerRow({ index, name, label, removeLabel, onChange, onRemove }: RowProps) {
+  const { t, uiFont } = useT();
   const [focused, setFocused] = useState(false);
   const enter = useEnterAnimation(index);
   const seat = seatColor(index);
@@ -231,12 +232,12 @@ function PlayerRow({ index, name, label, removeLabel, onChange, onRemove }: RowP
         onChangeText={onChange}
         onFocus={() => setFocused(true)}
         onBlur={() => setFocused(false)}
-        placeholder={`Player ${index + 1}`}
+        placeholder={t('setup.playerPlaceholder', { n: index + 1 })}
         placeholderTextColor={color.textMuted}
         autoCapitalize="words"
         autoCorrect={false}
         maxLength={24}
-        style={styles.input}
+        style={[styles.input, uiFont ? { fontFamily: uiFont } : null]}
         accessibilityLabel={label}
       />
       <PressableScale

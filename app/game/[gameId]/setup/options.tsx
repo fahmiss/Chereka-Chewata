@@ -9,6 +9,7 @@ import { useSetup } from '../../../../src/domain/impostor/SetupContext';
 import { useTabooSetup } from '../../../../src/domain/taboo/SetupContext';
 import { color, overlay, space } from '../../../../src/theme/tokens';
 import { type } from '../../../../src/theme/typography';
+import { useT } from '../../../../src/i18n';
 
 function Group({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -43,40 +44,41 @@ export default function OptionsScreen() {
 }
 
 function ImpostorOptions({ accent }: { accent: string }) {
+  const { t } = useT();
   const { setup, patchOptions } = useSetup();
 
   return (
     <SetupScreen
-      stepLabel="More options"
-      title="Advanced"
-      subtitle="Impostor count and the round basics live on the overview."
+      stepLabel={t('setup.moreOptions')}
+      title={t('setup.advanced')}
+      subtitle={t('setup.impostorAdvanced')}
       accent={accent}
-      primaryLabel="Done"
+      primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
     >
-      <Group label="Voting">
+      <Group label={t('setup.voting')}>
         <Segmented<'group' | 'private'>
           accent={accent}
           value={setup.votingMode}
           onChange={(votingMode) => patchOptions({ votingMode })}
           options={[
-            { value: 'group', label: 'Group decides' },
-            { value: 'private', label: 'Private in-app' },
+            { value: 'group', label: t('setup.groupDecides') },
+            { value: 'private', label: t('setup.privateInApp') },
           ]}
         />
         <Note
           text={
             setup.votingMode === 'group'
-              ? 'Default. Argue in the room, then tap who you’re accusing.'
-              : 'Anonymous pass-the-phone votes. Slower, but private.'
+              ? t('setup.groupDefault')
+              : t('setup.privateVoteDetail')
           }
         />
       </Group>
 
-      <Group label="Round">
+      <Group label={t('setup.round')}>
         <Toggle
           accent={accent}
-          label="Random starting player"
+          label={t('setup.randomStarter')}
           value={setup.randomStartPlayer}
           onPress={() => patchOptions({ randomStartPlayer: !setup.randomStartPlayer })}
         />
@@ -86,27 +88,28 @@ function ImpostorOptions({ accent }: { accent: string }) {
 }
 
 function TabooOptions({ accent }: { accent: string }) {
+  const { t } = useT();
   const { setup, patchOptions } = useTabooSetup();
 
   return (
     <SetupScreen
-      stepLabel="More options"
-      title="Advanced"
-      subtitle="Turn length and target score live on the overview."
+      stepLabel={t('setup.moreOptions')}
+      title={t('setup.advanced')}
+      subtitle={t('setup.tabooAdvanced')}
       accent={accent}
-      primaryLabel="Done"
+      primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
     >
-      <Group label="Rules">
+      <Group label={t('setup.rules')}>
         <Toggle
           accent={accent}
-          label="Skip costs a point"
-          hint="Off by default — skips are free."
+          label={t('setup.skipCosts')}
+          hint={t('setup.skipOffHint')}
           value={setup.skipPenalty}
           onPress={() => patchOptions({ skipPenalty: !setup.skipPenalty })}
         />
         <View style={styles.divider} />
-        <Note text="Max 3 skips per turn. Violation always costs 1. Teams are randomly balanced." />
+        <Note text={t('setup.tabooRulesNote')} />
       </Group>
     </SetupScreen>
   );

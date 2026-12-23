@@ -33,6 +33,32 @@ export function isImpostor(session: ImpostorSession, playerId: string): boolean 
   return getRole(session, playerId)?.role === 'impostor';
 }
 
+/**
+ * What a player may see on their private card. Hints stay in content files
+ * for later use; they are not shown during reveal.
+ */
+export function privateReveal(
+  session: ImpostorSession,
+  playerId: string,
+): {
+  role: 'crew' | 'impostor';
+  showWord: boolean;
+  showCategory: boolean;
+  showHint: boolean;
+} | null {
+  const assignment = getRole(session, playerId);
+  if (!assignment) return null;
+  if (assignment.role === 'crew') {
+    return { role: 'crew', showWord: true, showCategory: true, showHint: false };
+  }
+  return {
+    role: 'impostor',
+    showWord: false,
+    showCategory: session.setup.showCategoryToImpostor,
+    showHint: false,
+  };
+}
+
 function activePlayers(session: ImpostorSession): Player[] {
   return session.setup.players.filter(
     (player) => !session.eliminatedImpostorIds.includes(player.id),

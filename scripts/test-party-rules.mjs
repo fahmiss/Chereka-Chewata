@@ -140,3 +140,311 @@ const hiddenIdentity = man.assignments[first].id;
 history.reportCard('man_negn', hiddenIdentity);
 assert.ok(!manContent.getManNegnIdentities({ ...base, contentLanguage: 'en' }).some((q) => q.id === hiddenIdentity));
 console.log('PASS Content: reported facts and identities stay hidden');
+
+const impostorCats = JSON.parse(readFileSync(resolve(root, 'content/categories/impostor.json'), 'utf8')).map((c) => c.id);
+const tabooCats = JSON.parse(readFileSync(resolve(root, 'content/categories/taboo.json'), 'utf8')).map((c) => c.id);
+const gimbarCats = JSON.parse(readFileSync(resolve(root, 'content/categories/gimbar.json'), 'utf8')).map((c) => c.id);
+const manCats = JSON.parse(readFileSync(resolve(root, 'content/categories/man_negn.json'), 'utf8')).map((c) => c.id);
+
+function revealAllImpostor(session, machine) {
+  let next = session;
+  while (next.phase === 'handoff' || next.phase === 'reveal') {
+    if (next.phase === 'handoff') next = machine.readyToReveal(next);
+    else next = machine.hideRevealAndContinue(next);
+  }
+  return next;
+}
+
+const impostor = domain('impostor');
+const { defaultImpostorSetup } = load(resolve(root, 'src/domain/impostor/types.ts'));
+
+function startImpostor(count, extras = {}) {
+  const setup = {
+    ...defaultImpostorSetup(players(count)),
+    categoryIds: impostorCats,
+    ...extras,
+  };
+  const session = impostor.createImpostorSession(setup, [], 'en');
+  assert.ok(!('error' in session), session.error);
+  return session;
+}
+
+for (const [count, impostorCount] of [[3, 1], [8, 1], [8, 2], [15, 2]]) {
+  const session = startImpostor(count, { impostorCount, showCategoryToImpostor: true });
+  const crew = session.roles.find((role) => role.role === 'crew');
+  const spies = session.roles.filter((role) => role.role === 'impostor');
+  assert.equal(spies.length, impostorCount);
+  const crewReveal = impostor.privateReveal(session, crew.playerId);
+  assert.deepEqual(crewReveal, { role: 'crew', showWord: true, showCategory: true, showHint: false });
+  for (const spy of spies) {
+    assert.deepEqual(impostor.privateReveal(session, spy.playerId), {
+      role: 'impostor',
+      showWord: false,
+      showCategory: true,
+      showHint: false,
+    });
+  }
+  const hidden = startImpostor(count, { impostorCount, showCategoryToImpostor: false });
+  const hiddenSpy = hidden.roles.find((role) => role.role === 'impostor');
+  assert.deepEqual(impostor.privateReveal(hidden, hiddenSpy.playerId), {
+    role: 'impostor',
+    showWord: false,
+    showCategory: false,
+    showHint: false,
+  });
+  assert.equal(impostor.privateReveal(hidden, hidden.roles.find((role) => role.role === 'crew').playerId).showCategory, true);
+}
+console.log('PASS Impostor: crew sees category and word; Impostor category setting hides word and hint');
+
+let oneSpy = revealAllImpostor(startImpostor(5, { votingMode: 'group' }), impostor);
+assert.equal(oneSpy.phase, 'clues');
+oneSpy = impostor.nextClueOrDiscuss(oneSpy);
+oneSpy = impostor.startVoting(oneSpy);
+const innocent = oneSpy.setup.players.find((player) => !impostor.isImpostor(oneSpy, player.id));
+oneSpy = impostor.accusePlayer(oneSpy, innocent.id);
+assert.equal(oneSpy.winner, 'impostor');
+oneSpy = impostor.continueAfterAccusation(oneSpy);
+assert.equal(oneSpy.phase, 'result');
+
+let caught = revealAllImpostor(startImpostor(5, { votingMode: 'group' }), impostor);
+caught = impostor.nextClueOrDiscuss(caught);
+caught = impostor.startVoting(caught);
+const spyId = caught.roles.find((role) => role.role === 'impostor').playerId;
+caught = impostor.accusePlayer(caught, spyId);
+caught = impostor.continueAfterAccusation(caught);
+assert.equal(caught.phase, 'final_guess');
+const stolen = impostor.resolveFinalGuess(caught, true);
+assert.equal(stolen.winner, 'impostor');
+const crewWin = impostor.resolveFinalGuess(caught, false);
+assert.equal(crewWin.winner, 'crew');
+const rematch = impostor.rematchSession(crewWin);
+assert.ok(!('error' in rematch));
+assert.equal(rematch.sessionId, crewWin.sessionId);
+assert.equal(rematch.phase, 'handoff');
+assert.notEqual(rematch.word.id, crewWin.word.id);
+assert.equal(rematch.setup.players.length, 5);
+console.log('PASS Impostor: one-Impostor accusation, final guess and rematch');
+
+let two = revealAllImpostor(startImpostor(8, { impostorCount: 2, votingMode: 'group' }), impostor);
+assert.equal(two.setup.impostorCount, 2);
+two = impostor.nextClueOrDiscuss(two);
+two = impostor.startVoting(two);
+const firstSpy = two.roles.find((role) => role.role === 'impostor').playerId;
+two = impostor.accusePlayer(two, firstSpy);
+two = impostor.continueAfterAccusation(two);
+two = impostor.resolveFinalGuess(two, false);
+assert.equal(two.phase, 'clues');
+assert.deepEqual(two.eliminatedImpostorIds, [firstSpy]);
+assert.ok(!two.clueOrder.includes(firstSpy));
+two = impostor.nextClueOrDiscuss(two);
+two = impostor.startVoting(two);
+assert.equal(impostor.accusePlayer(two, firstSpy).accusedPlayerId, null);
+const secondSpy = two.roles.find((role) => role.role === 'impostor' && role.playerId !== firstSpy).playerId;
+two = impostor.accusePlayer(two, secondSpy);
+two = impostor.continueAfterAccusation(two);
+two = impostor.resolveFinalGuess(two, false);
+assert.equal(two.winner, 'crew');
+assert.equal(two.eliminatedImpostorIds.length, 2);
+console.log('PASS Impostor: two-Impostor second cycle excludes the caught player');
+
+let voteRound = revealAllImpostor(startImpostor(4, { votingMode: 'private' }), impostor);
+voteRound = impostor.nextClueOrDiscuss(voteRound);
+voteRound = impostor.startVoting(voteRound);
+const [targetA, targetB, extra] = voteRound.setup.players.map((player) => player.id);
+const votesFor = { [targetA]: targetB, [targetB]: targetA, [extra]: targetA, [voteRound.setup.players[3].id]: targetB };
+for (let i = 0; i < 4; i += 1) {
+  voteRound = impostor.readyToReveal(voteRound);
+  const voterId = voteRound.voteOrder[voteRound.voteIndex];
+  voteRound = impostor.castVote(voteRound, votesFor[voterId]);
+}
+assert.equal(voteRound.runoffRound, 1);
+assert.equal(voteRound.phase, 'voting_handoff');
+assert.deepEqual([...voteRound.eligibleSuspectIds].sort(), [targetA, targetB].sort());
+console.log('PASS Impostor: private vote tie opens a runoff');
+
+const wink = domain('winkKiller');
+function startWink(count, extras = {}) {
+  const session = wink.createWinkKillerSession({
+    players: players(count),
+    killerCount: extras.killerCount ?? 1,
+    detective: extras.detective ?? false,
+  });
+  assert.ok(!('error' in session), session.error);
+  let next = session;
+  while (next.phase === 'handoff' || next.phase === 'reveal') {
+    next = next.phase === 'handoff' ? wink.readyToReveal(next) : wink.hideRevealAndContinue(next);
+  }
+  if (next.phase === 'detective_announce') next = wink.startPlay(next);
+  assert.equal(next.phase, 'play');
+  return next;
+}
+
+function idsByRole(session, role) {
+  return session.setup.players.map((player) => player.id).filter((id) => wink.roleOf(session, id) === role);
+}
+
+let oneKiller = startWink(4);
+const killer = idsByRole(oneKiller, 'killer')[0];
+const citizens = idsByRole(oneKiller, 'citizen');
+assert.ok(wink.winkablePlayers(oneKiller).some((player) => player.id === killer), 'Killers stay winkable');
+oneKiller = wink.markWinked(wink.openMarkOut(oneKiller), killer);
+assert.equal(oneKiller.phase, 'play');
+assert.equal(oneKiller.winner, null);
+assert.equal(oneKiller.outReasons[killer], 'winked');
+oneKiller = wink.openAccusation(oneKiller);
+oneKiller = wink.chooseAccuser(oneKiller, citizens[0]);
+assert.ok(wink.accuseTargets(oneKiller).some((player) => player.id === killer), 'Winked Killer stays accusable');
+oneKiller = wink.accuse(oneKiller, killer);
+assert.equal(oneKiller.lastAccusation.correct, true);
+assert.equal(oneKiller.winner, 'citizens');
+assert.equal(oneKiller.outReasons[killer], 'caught');
+
+let restoreGame = startWink(5);
+const restoreKiller = idsByRole(restoreGame, 'killer')[0];
+restoreGame = wink.markWinked(wink.openMarkOut(restoreGame), restoreKiller);
+restoreGame = wink.restoreWinked(restoreGame, restoreKiller);
+assert.ok(!restoreGame.outIds.includes(restoreKiller));
+assert.equal(restoreGame.phase, 'play');
+
+let wrong = startWink(5);
+const wrongKiller = idsByRole(wrong, 'killer')[0];
+const wrongCitizens = idsByRole(wrong, 'citizen');
+wrong = wink.openAccusation(wrong);
+wrong = wink.chooseAccuser(wrong, wrongCitizens[0]);
+wrong = wink.accuse(wrong, wrongCitizens[1]);
+assert.equal(wrong.lastAccusation.correct, false);
+assert.equal(wrong.outReasons[wrongCitizens[0]], 'wrong_accusation');
+assert.equal(wrong.winner, null);
+wrong = wink.startPlay(wrong);
+assert.equal(wrong.phase, 'play');
+assert.notEqual(wrongKiller, wrongCitizens[0]);
+console.log('PASS Wink Killer: one Killer wink-out, restore, accusation and wrong guess');
+
+let twoKillers = startWink(8, { killerCount: 2 });
+assert.equal(idsByRole(twoKillers, 'killer').length, 2);
+const [k1, k2] = idsByRole(twoKillers, 'killer');
+const twoCitizens = idsByRole(twoKillers, 'citizen');
+twoKillers = wink.markWinked(wink.openMarkOut(twoKillers), k1);
+assert.equal(twoKillers.winner, null);
+twoKillers = wink.openAccusation(twoKillers);
+twoKillers = wink.chooseAccuser(twoKillers, twoCitizens[0]);
+twoKillers = wink.accuse(twoKillers, k1);
+assert.equal(twoKillers.winner, null);
+twoKillers = wink.startPlay(twoKillers);
+twoKillers = wink.openAccusation(twoKillers);
+twoKillers = wink.chooseAccuser(twoKillers, twoCitizens[1]);
+twoKillers = wink.accuse(twoKillers, k2);
+assert.equal(twoKillers.winner, 'citizens');
+console.log('PASS Wink Killer: two Killers remain catchable after a mistaken wink-out');
+
+let detectiveGame = startWink(6, { detective: true });
+assert.equal(idsByRole(detectiveGame, 'detective').length, 1);
+const detective = idsByRole(detectiveGame, 'detective')[0];
+const dKiller = idsByRole(detectiveGame, 'killer')[0];
+const dCitizen = idsByRole(detectiveGame, 'citizen')[0];
+assert.ok(!wink.winkablePlayers(detectiveGame).some((player) => player.id === detective));
+detectiveGame = wink.markWinked(wink.openMarkOut(detectiveGame), dKiller);
+detectiveGame = wink.openAccusation(detectiveGame);
+assert.equal(detectiveGame.accuserId, detective);
+assert.ok(wink.accuseTargets(detectiveGame).some((player) => player.id === dKiller));
+detectiveGame = wink.accuse(detectiveGame, dCitizen);
+assert.equal(detectiveGame.detectiveGuessesLeft, 2);
+detectiveGame = wink.startPlay(detectiveGame);
+detectiveGame = wink.openAccusation(detectiveGame);
+detectiveGame = wink.accuse(detectiveGame, dKiller);
+assert.equal(detectiveGame.winner, 'citizens');
+console.log('PASS Wink Killer: Detective cannot be winked; mistaken Killer wink-out stays catchable');
+
+const taboo = domain('taboo');
+const { defaultTabooSetup } = load(resolve(root, 'src/domain/taboo/types.ts'));
+let tabooSession = taboo.createTabooSession({
+  ...defaultTabooSetup(players(4)),
+  categoryIds: tabooCats,
+});
+assert.ok(!('error' in tabooSession), tabooSession.error);
+assert.equal(taboo.beginPlaying({ ...tabooSession, phase: 'paused' }).phase, 'paused');
+tabooSession = taboo.beginPlaying(tabooSession);
+assert.equal(tabooSession.phase, 'playing');
+const firstCard = tabooSession.currentCard.id;
+tabooSession = taboo.markCorrect(tabooSession);
+assert.equal(tabooSession.turnCorrect, 1);
+assert.equal(tabooSession.turnScore, 1);
+const midCard = tabooSession.currentCard.id;
+const midExcluded = [...tabooSession.excludedCardIds];
+tabooSession = taboo.pauseTurn(tabooSession);
+assert.equal(tabooSession.phase, 'paused');
+assert.equal(taboo.beginPlaying(tabooSession).currentCard.id, midCard);
+assert.equal(taboo.beginPlaying(tabooSession).turnCorrect, 1);
+tabooSession = taboo.resumeTurn(tabooSession);
+assert.equal(tabooSession.phase, 'playing');
+assert.equal(tabooSession.currentCard.id, midCard);
+assert.equal(tabooSession.turnCorrect, 1);
+assert.deepEqual(tabooSession.excludedCardIds, midExcluded);
+assert.notEqual(firstCard, midCard);
+tabooSession = taboo.expireTurn(tabooSession);
+assert.equal(tabooSession.phase, 'turn_summary');
+assert.equal(tabooSession.turnScore, 1);
+console.log('PASS Taboo: beginPlaying starts only from round_ready; pause/resume keeps card and score');
+
+const gimbar = domain('gimbar');
+let gimSession = gimbar.createGimbarSession({
+  players: players(2),
+  categoryIds: gimbarCats,
+  contentLevels: ['family'],
+  spicyAcknowledged: false,
+  turnSeconds: 60,
+  roundsPerPlayer: 1,
+  control: 'tap',
+});
+assert.ok(!('error' in gimSession), gimSession.error);
+gimSession = gimbar.beginTurn(gimSession);
+gimSession = gimbar.markCard(gimSession, 'correct');
+gimSession = gimbar.markCard(gimSession, 'pass');
+gimSession = gimbar.expireTurn(gimSession);
+assert.equal(gimbar.turnCorrectCount(gimSession), 1);
+gimSession = gimbar.togglePlay(gimSession, 0);
+assert.equal(gimbar.turnCorrectCount(gimSession), 0);
+gimSession = gimbar.togglePlay(gimSession, 1);
+assert.equal(gimbar.turnCorrectCount(gimSession), 1);
+gimSession = gimbar.confirmSummary(gimSession);
+assert.equal(Object.values(gimSession.scores).reduce((sum, score) => sum + score, 0), 1);
+console.log('PASS Gimbar: summary corrections update the scored total');
+
+const identities = JSON.parse(readFileSync(resolve(root, 'content/man_negn/identities.en.json'), 'utf8'));
+assert.ok(identities.filter((item) => item.category_id === 'ethiopian_icons').length >= 30);
+assert.ok(identities.filter((item) => item.category_id === 'world_famous').length >= 30);
+assert.ok(identities.filter((item) => item.category_id === 'characters').length >= 30);
+assert.equal(new Set(identities.map((item) => item.name_en.toLowerCase())).size, identities.length);
+assert.ok(identities.every((item) => item.facts_en.length >= 3 && item.facts_en.length <= 4));
+const manSession = mn.createManNegnSession({ ...base, categoryIds: manCats, contentLevels: ['family'] });
+assert.ok(!('error' in manSession));
+assert.equal(new Set(Object.values(manSession.assignments).map((item) => item.id)).size, 2);
+
+const gimbarOwn = JSON.parse(readFileSync(resolve(root, 'content/gimbar/cards.en.json'), 'utf8'));
+const tabooCards = JSON.parse(readFileSync(resolve(root, 'content/taboo/cards.en.json'), 'utf8'));
+const impostorWords = JSON.parse(readFileSync(resolve(root, 'content/impostor/words.en.json'), 'utf8'));
+const gimbarContent = load(resolve(root, 'src/content/gimbar.ts'));
+const playable = new Set();
+for (const text of [...gimbarOwn.map((c) => c.text_en), ...tabooCards.map((c) => c.target_en), ...impostorWords.map((c) => c.word_en)]) {
+  const key = text.trim().toLowerCase();
+  if (!gimbarContent.GIMBAR_EXCLUDED_TEXTS.has(key)) playable.add(key);
+}
+assert.ok(gimbarOwn.some((card) => card.text_en === 'Drinking buna'));
+assert.ok(!gimbarOwn.some((card) => card.text_en === 'Doctor'));
+assert.ok(playable.has('doctor'));
+const excludedCelebs = ['Liya Kebede', 'Ruth Negga', 'Haile Selassie', 'Kalu Putic', 'Anna Bella', 'Nahom Fonti', 'Teddy Afro'];
+const gimbarPlayable = gimbarContent.getGimbarCards({
+  categoryIds: gimbarCats,
+  contentLevels: ['family', 'friends', 'spicy'],
+  contentLanguage: 'en',
+});
+assert.ok(excludedCelebs.every((name) => !gimbarOwn.some((card) => card.text_en === name)));
+assert.ok(excludedCelebs.every((name) => !playable.has(name.toLowerCase())));
+assert.ok(excludedCelebs.every((name) => !gimbarPlayable.some((card) => card.text_en === name)));
+assert.ok(excludedCelebs.every((name) => impostorWords.some((word) => word.word_en === name)));
+assert.ok(['Haile Selassie', 'Teddy Afro', 'Liya Kebede', 'Ruth Negga'].every((name) => tabooCards.some((card) => card.target_en === name)));
+assert.ok(impostorWords.some((word) => word.word_en === 'Thierry Henry' && word.active));
+assert.ok(tabooCards.some((card) => card.target_en === 'Thierry Henry' && card.forbidden_en.length === 5));
+assert.ok(!gimbarPlayable.some((card) => card.text_en === 'Thierry Henry'));
+assert.ok(gimbarOwn.some((card) => card.text_en === 'Siuuu celebration'));
+console.log('PASS Content: expanded Man Negn categories and Gimbar playable-pool uniqueness');

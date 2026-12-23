@@ -87,20 +87,20 @@ build remains English-only.
 
 | Game | Cards |
 |---|---:|
-| Impostor | 336 words |
-| Who’s the Liar? | 226 question pairs |
-| Taboo | 406 cards |
-| Who’s Most Likely To | 262 prompts |
-| Would You Rather | 253 dilemmas |
-| Tikus Dinich | 156 categories |
-| Quiz | 233 questions |
-| Gimbar | 55 act-it-out cards + every Taboo and Impostor word (647 unique) |
+| Impostor | 422 words |
+| Who’s the Liar? | 231 question pairs |
+| Taboo | 489 cards |
+| Who’s Most Likely To | 266 prompts |
+| Would You Rather | 257 dilemmas |
+| Tikus Dinich | 205 categories |
+| Quiz | 992 questions |
+| Gimbar | 120 act-it-out cards + Taboo and Impostor words, minus excluded names (730 unique) |
 | Mesob | Player-written slips; optional top-up from the Gimbar deck |
 | Mizan | 77 spectrum cards |
 | Wink Killer | No cards — roles only |
 | Insider | Impostor word deck |
 | Ewnet weys Saks | 80 sourced fact questions; unique within a match |
-| Man Negn? | 80 identities across Ethiopian icons, people, characters, animals, things, and places |
+| Man Negn? | 224 identities across Ethiopian icons, people, characters, animals, things, and places |
 
 Decks live under `content/` and are validated before release. See
 [`CONTENT.md`](CONTENT.md) before adding or editing cards.

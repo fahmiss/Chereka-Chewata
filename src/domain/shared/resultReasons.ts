@@ -31,29 +31,29 @@ export function liarResultReason(session: LiarSession, language: 'en' | 'am' = '
   return translate(language, 'liar.reason.innocent', { name: playerName(session.setup.players, session.accusedPlayerId) });
 }
 
-export function insiderResult(session: InsiderSession): { title: string; detail: string } {
+export function insiderResult(session: InsiderSession, language: 'en' | 'am' = 'en'): { title: string; detail: string } {
   if (session.winner === 'nobody') return {
-    title: 'Word not found',
-    detail: 'The round ended before the word was found, so everyone loses.',
+    title: translate(language, 'insider.result.noWordTitle'),
+    detail: translate(language, 'insider.result.noWordDetail'),
   };
   if (session.winner === 'commons') return {
-    title: 'Insider caught!',
-    detail: 'The group found the word and identified the Insider. The Master and the Commons win.',
+    title: translate(language, 'insider.result.caughtTitle'),
+    detail: translate(language, 'insider.result.caughtDetail'),
   };
   return {
-    title: 'Insider wins',
+    title: translate(language, 'insider.result.winsTitle'),
     detail: session.accusedPlayerId
-      ? `${playerName(session.setup.players, session.accusedPlayerId)} was innocent. The Insider stayed hidden.`
-      : 'The word was found, but the group could not agree on the Insider.',
+      ? translate(language, 'insider.result.innocent', { name: playerName(session.setup.players, session.accusedPlayerId) })
+      : translate(language, 'insider.result.deadlock'),
   };
 }
 
-export function winkResultReason(session: WinkKillerSession): string {
-  if (session.winner === 'citizens') return 'Every Killer was correctly accused.';
+export function winkResultReason(session: WinkKillerSession, language: 'en' | 'am' = 'en'): string {
+  if (session.winner === 'citizens') return translate(language, 'wink.reason.citizens');
   if (session.setup.detective) return session.detectiveGuessesLeft <= 0
-    ? 'The Detective used every guess while a Killer remained.'
-    : 'No Citizens remained for the Detective to protect.';
-  return 'A Killer remained with no more than one Citizen left.';
+    ? translate(language, 'wink.reason.detectiveGuesses')
+    : translate(language, 'wink.reason.noCitizens');
+  return translate(language, 'wink.reason.killerRemained');
 }
 
 export function tabooResultReason(

@@ -34,6 +34,7 @@ function PlayerRow({
   onChange,
   onRemove,
 }: RowProps) {
+  const { t, uiFont } = useT();
   const [focused, setFocused] = useState(false);
   const enter = useEnterAnimation(index);
   // Same colour this seat wears on the Players tab and the pass-the-phone screen.
@@ -68,19 +69,19 @@ function PlayerRow({
         onChangeText={onChange}
         onFocus={() => setFocused(true)}
         onBlur={() => setFocused(false)}
-        placeholder={`Player ${index + 1}`}
+        placeholder={t('setup.playerPlaceholder', { n: index + 1 })}
         placeholderTextColor={color.textMuted}
         selectTextOnFocus
-        style={styles.input}
+        style={[styles.input, uiFont ? { fontFamily: uiFont } : null]}
         autoCapitalize="words"
         maxLength={24}
-        accessibilityLabel={`Player ${index + 1} name`}
+        accessibilityLabel={t('setup.playerName', { n: index + 1 })}
       />
 
       <View style={styles.rowActions}>
         <MiniButton
           icon="close"
-          label={`Remove player ${index + 1}`}
+          label={t('setup.removePlayer', { n: index + 1 })}
           tint={color.dangerUrgency}
           disabled={!canRemove}
           onPress={onRemove}
@@ -172,36 +173,36 @@ export default function PlayerSetupScreen() {
       title={t('setup.playersTitle')}
       subtitle={
         isQuiz
-          ? 'Compete supports 2–12 named players in round-robin order.'
+          ? t('setup.quizPlayers')
           : isMostLikely
-          ? 'Optional. Physical pointing works with no names.'
+          ? t('setup.optionalPlayers')
           : t('setup.playersSubtitle', { min: MIN, max: MAX })
       }
       accent={accent}
-      primaryLabel="Done"
+      primaryLabel={t('setup.done')}
       primaryDisabled={!validation.playersOk}
       footerNote={
         !validation.playersOk
           ? isMostLikely
-            ? 'Clear blank names or remove empty seats.'
-            : `Add at least ${MIN} players with names.`
+            ? t('setup.clearBlank')
+            : t('setup.addMinimum', { min: MIN })
           : hasDuplicates
-            ? 'Duplicate names work, but voting gets confusing.'
+            ? t('setup.duplicateNames')
             : isMostLikely && setup.players.length === 0
-              ? 'You can continue without names.'
+              ? t('setup.continueNoNames')
               : undefined
       }
       onPrimary={() => router.back()}
     >
       <View style={styles.quickRow}>
         <SecondaryButton
-          label="Player 1, 2…"
+          label={t('setup.defaultNames')}
           icon="refresh"
           onPress={fillDefaultNames}
           style={styles.half}
         />
         <SecondaryButton
-          label="Saved players"
+          label={t('setup.savedPlayers')}
           icon="users"
           onPress={() => {
             void useLastGroup();
@@ -211,7 +212,7 @@ export default function PlayerSetupScreen() {
       </View>
 
       <View style={styles.countRow}>
-        <Text style={[type.eyebrow, styles.countLabel]}>At the table</Text>
+        <Text style={[type.eyebrow, styles.countLabel]}>{t('setup.atTableLabel')}</Text>
         <Text style={[type.numeric, { color: accent }]}>
           {setup.players.length}/{MAX}
         </Text>
@@ -230,7 +231,7 @@ export default function PlayerSetupScreen() {
       ))}
 
       <SecondaryButton
-        label={atLimit ? 'Player limit reached' : 'Add player'}
+        label={atLimit ? t('setup.playerLimit') : t('players.add')}
         icon={atLimit ? 'lock' : 'plus'}
         onPress={addPlayer}
         disabled={atLimit}

@@ -28,7 +28,7 @@ export function TeamScoreStrip({
   compact?: boolean;
   labels?: Record<TeamId, string>;
 }) {
-  const { uiFont } = useT();
+  const { t, uiFont } = useT();
   return (
     <View style={styles.strip}>
       <TeamPill
@@ -39,10 +39,10 @@ export function TeamScoreStrip({
         members={members?.a}
         highlightName={highlightName}
         compact={compact}
-        label={labels?.a}
+        label={labels?.a ?? t('common.teamA')}
         labelFontFamily={uiFont}
       />
-      <Text style={[type.mono, styles.vs]}>vs</Text>
+      <Text style={[type.mono, styles.vs, uiFont ? { fontFamily: uiFont } : null]}>{t('common.vs')}</Text>
       <TeamPill
         team="b"
         score={scores.b}
@@ -51,7 +51,7 @@ export function TeamScoreStrip({
         members={members?.b}
         highlightName={highlightName}
         compact={compact}
-        label={labels?.b}
+        label={labels?.b ?? t('common.teamB')}
         labelFontFamily={uiFont}
       />
     </View>

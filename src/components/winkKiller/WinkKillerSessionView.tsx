@@ -42,6 +42,7 @@ import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { GlyphDisk } from '../ui/GlyphDisk';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameWinkKiller;
 const STAGES = ['roles', 'play', 'result'] as const;
@@ -59,15 +60,16 @@ function endGame(clearSession: () => void) {
 }
 
 function HandoffPhase({ session }: { session: WinkKillerSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const playerId = currentRevealPlayerId(session);
   return (
     <PassPhoneHandoff
-      name={playerId ? getWinkPlayerName(session, playerId) : 'Player'}
+      name={playerId ? getWinkPlayerName(session, playerId) : t('wink.player')}
       index={session.revealIndex + 1}
       total={session.revealOrder.length}
       accent={ACCENT}
-      eyebrow="Secret role"
+      eyebrow={t('wink.secretRole')}
       stage="roles"
       stages={STAGES}
       onReady={() => apply(readyToReveal)}
@@ -77,6 +79,7 @@ function HandoffPhase({ session }: { session: WinkKillerSession }) {
 }
 
 function RevealPhase({ session }: { session: WinkKillerSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const { unlocked, unlock } = useHoldReveal(session.revealIndex);
   const playerId = currentRevealPlayerId(session) ?? '';
@@ -89,26 +92,26 @@ function RevealPhase({ session }: { session: WinkKillerSession }) {
     role === 'killer'
       ? {
           icon: 'eyeOff' as const,
-          label: partners.length ? 'You are a Killer' : 'You are the Killer',
+          label: t(partners.length ? 'wink.youKillers' : 'wink.youKiller'),
           body: partners.length
-            ? `Your partner is ${partners.join(', ')}. Wink at victims when nobody else is looking. Never wink at your partner.`
-            : 'Wink at a victim when nobody else is looking. Do not get caught.',
+            ? t('wink.killerPartners', { names: partners.join(', ') })
+            : t('wink.killerSolo'),
         }
       : role === 'detective'
         ? {
             icon: 'search' as const,
-            label: 'You are the Detective',
-            body: 'Everyone will know. Watch the eyes and catch the killer within 3 guesses.',
+            label: t('wink.youDetective'),
+            body: t('wink.detectiveRole'),
           }
         : {
             icon: 'users' as const,
-            label: 'You are a Citizen',
-            body: 'If someone winks at you, count to five silently, then fall dramatically. Spot the killer before it is too late.',
+            label: t('wink.youCitizen'),
+            body: t('wink.citizenRole'),
           };
 
   return (
     <SessionShell
-      eyebrow={`Private reveal · ${session.revealIndex + 1}/${session.revealOrder.length}`}
+      eyebrow={t('wink.privateReveal', { n: session.revealIndex + 1, total: session.revealOrder.length })}
       stage="roles"
       stages={STAGES}
       title={getWinkPlayerName(session, playerId)}
@@ -118,12 +121,12 @@ function RevealPhase({ session }: { session: WinkKillerSession }) {
       footer={
         unlocked ? (
           <PrimaryButton
-            label="Hide and continue"
+            label={t('wink.hideContinue')}
             icon="checkCircle"
             onPress={() => apply(hideRevealAndContinue)}
           />
         ) : (
-          <HoldHint text="Hold until the ring fills, then read your role." />
+          <HoldHint text={t('wink.holdRole')} />
         )
       }
     >
@@ -148,54 +151,56 @@ function RevealPhase({ session }: { session: WinkKillerSession }) {
 }
 
 function DetectiveAnnouncePhase({ session }: { session: WinkKillerSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const id = detectiveId(session);
   const enter = useEnterAnimation(1, 16);
   return (
     <SessionShell
-      eyebrow="In the open"
+      eyebrow={t('wink.open')}
       stage="play"
       stages={STAGES}
       scrollable
       centerContent
-      instruction="Only the Detective may accuse, with 3 guesses. The Detective cannot be winked."
+      instruction={t('wink.detectiveInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Start playing" icon="eye" onPress={() => apply(startPlay)} />}
+      footer={<PrimaryButton label={t('wink.start')} icon="eye" onPress={() => apply(startPlay)} />}
     >
       <Animated.View style={[styles.center, enter]}>
         <GlyphDisk icon="search" accent={ACCENT} size={72} />
-        <Text style={[type.brushHero, styles.focusHeadline]}>{id ? getWinkPlayerName(session, id) : 'Player'}</Text>
-        <Text style={[type.titleMd, styles.primary]}>is the Detective</Text>
+        <Text style={[type.brushHero, styles.focusHeadline]}>{id ? getWinkPlayerName(session, id) : t('wink.player')}</Text>
+        <Text style={[type.titleMd, styles.primary]}>{t('wink.isDetective')}</Text>
       </Animated.View>
     </SessionShell>
   );
 }
 
 function PlayPhase({ session }: { session: WinkKillerSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const alive = alivePlayers(session);
   const detective = session.setup.detective;
 
   return (
     <SessionShell
-      eyebrow="Wink Killer"
+      eyebrow={t('wink.name')}
       stage="play"
       stages={STAGES}
-      title={`${alive.length} still in${detective ? ` · ${session.detectiveGuessesLeft} detective ${session.detectiveGuessesLeft === 1 ? 'guess' : 'guesses'} left` : ''}`}
+      title={`${t('wink.stillIn', { count: alive.length })}${detective ? t('wink.detectiveLeft', { count: session.detectiveGuessesLeft }) : ''}`}
       headingStyle="context"
       instruction={
         detective
-          ? 'Winked? Count to five, then fall. Only the Detective may accuse.'
-          : 'Winked? Count to five, then fall. Sure who did it? Accuse. Wrong accusers are out.'
+          ? t('wink.playDetective')
+          : t('wink.playAll')
       }
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <>
-          <PrimaryButton label="Someone was winked out" icon="eyeOff" onPress={() => apply(openMarkOut)} />
+          <PrimaryButton label={t('wink.someoneOut')} icon="eyeOff" onPress={() => apply(openMarkOut)} />
           <SecondaryButton
-            label={detective ? 'Detective accuses' : 'Make an accusation'}
+            label={t(detective ? 'wink.detectiveAccuses' : 'wink.makeAccusation')}
             icon="target"
             onPress={() => apply(openAccusation)}
           />
@@ -203,42 +208,43 @@ function PlayPhase({ session }: { session: WinkKillerSession }) {
       }
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.stack}>
-        <Text style={[type.brushHero, styles.focusHeadline]}>{'KEEP YOUR\nEYES OPEN'}</Text>
-        <Text style={[type.bodySm, styles.secondaryCenter]}>Phone face down. Pick it up to mark someone out or accuse.</Text>
+        <Text style={[type.brushHero, styles.focusHeadline, uiFont ? { fontFamily: uiFont } : null]}>{t('wink.keepEyes')}</Text>
+        <Text style={[type.bodySm, styles.secondaryCenter]}>{t('wink.phoneDown')}</Text>
         <Surface accent={ACCENT} active contentStyle={styles.card}>
-          <Text style={[type.eyebrow, { color: ACCENT }]}>Still in</Text>
+          <Text style={[type.eyebrow, { color: ACCENT }]}>{t('wink.stillInLabel')}</Text>
           <Text style={[type.body, styles.primary]}>
             {alive.map((player) => player.displayName).join(' · ')}
           </Text>
         </Surface>
         {session.outIds.length ? (
           <Surface contentStyle={styles.card}>
-            <Text style={[type.eyebrow, styles.muted]}>Out</Text>
+            <Text style={[type.eyebrow, styles.muted]}>{t('wink.out')}</Text>
             {session.outIds.map((id) =>
               session.outReasons[id] === 'winked' ? (
                 <View key={id} style={styles.outRow}>
                   <Text style={[type.bodySm, styles.secondary, styles.outName]}>
-                    {getWinkPlayerName(session, id)} · winked
+                    {getWinkPlayerName(session, id)} · {t('wink.winked')}
                   </Text>
                   <PressableScale
                     accessibilityRole="button"
-                    accessibilityLabel={`Mistake: bring ${getWinkPlayerName(session, id)} back in`}
+                    accessibilityLabel={t('wink.restore', { name: getWinkPlayerName(session, id) })}
                     onPress={() => apply((current) => restoreWinked(current, id))}
                     haptic="selection"
                     scaleTo={0.95}
                     style={styles.backIn}
                   >
                     <Icon name="refresh" size={14} color={color.textSecondary} />
-                    <Text style={[type.label, styles.secondary]}>Back in</Text>
+                    <Text style={[type.label, styles.secondary]}>{t('wink.backIn')}</Text>
                   </PressableScale>
                 </View>
               ) : (
                 <Text key={id} style={[type.bodySm, styles.secondary]}>
-                  {getWinkPlayerName(session, id)} · wrong accusation
+                  {getWinkPlayerName(session, id)} ·{' '}
+                  {t(session.outReasons[id] === 'caught' ? 'wink.caught' : 'wink.wrongAccusation')}
                 </Text>
               ),
             )}
-            <Text style={[type.bodySm, styles.muted]}>Marked someone by mistake? Tap Back in.</Text>
+            <Text style={[type.bodySm, styles.muted]}>{t('wink.backHint')}</Text>
           </Surface>
         ) : null}
       </ScrollView>
@@ -263,6 +269,7 @@ function PickPhase({
   confirmLabel: string;
   onConfirm: (playerId: string) => void;
 }) {
+  const { t } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const [selected, setSelected] = useState<string | null>(null);
 
@@ -286,7 +293,7 @@ function PickPhase({
               if (selected) onConfirm(selected);
             }}
           />
-          <SecondaryButton label="Cancel" quiet onPress={() => apply(cancelAction)} />
+          <SecondaryButton label={t('wink.cancel')} quiet onPress={() => apply(cancelAction)} />
         </>
       }
     >
@@ -301,6 +308,7 @@ function PickPhase({
 }
 
 function AccuseResultPhase({ session }: { session: WinkKillerSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useWinkKillerSession();
   const playVerdict = useSoundEffect(VERDICT_SOUND, SOUND_VOLUME.result);
   const enter = useEnterAnimation(1, 16);
@@ -313,23 +321,23 @@ function AccuseResultPhase({ session }: { session: WinkKillerSession }) {
   const accuser = accusation.accuserId ? getWinkPlayerName(session, accusation.accuserId) : null;
   const detective = session.setup.detective;
 
-  const title = accusation.correct ? `${accused} is a Killer!` : `${accused} is innocent`;
+  const title = t(accusation.correct ? 'wink.killerCaught' : 'wink.innocent', { name: accused });
   const body = accusation.correct
-    ? 'Caught. They are out of the game.'
+    ? t('wink.caughtBody')
     : detective
-      ? `Wrong guess. The Detective has ${session.detectiveGuessesLeft} left.`
-      : `Wrong accusation, so ${accuser ?? 'the accuser'} is out.`;
+      ? t('wink.wrongDetective', { count: session.detectiveGuessesLeft })
+      : t('wink.wrongAccuser', { name: accuser ?? '' });
 
   return (
     <SessionShell
-      eyebrow="Accusation"
+      eyebrow={t('wink.accusation')}
       stage="play"
       stages={STAGES}
       accent={accusation.correct ? color.success : color.dangerUrgency}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label={session.winner ? 'See result' : 'Keep playing'}
+          label={t(session.winner ? 'wink.seeResult' : 'wink.keepPlaying')}
           icon="chevronRight"
           onPress={() => apply(startPlay)}
         />
@@ -348,6 +356,7 @@ function AccuseResultPhase({ session }: { session: WinkKillerSession }) {
 }
 
 function ResultPhase({ session }: { session: WinkKillerSession }) {
+  const { t, language } = useT();
   const { rematch, clearSession } = useWinkKillerSession();
   const citizensWon = session.winner === 'citizens';
   const playWin = useSoundEffect(WIN_SOUND, SOUND_VOLUME.result);
@@ -358,7 +367,7 @@ function ResultPhase({ session }: { session: WinkKillerSession }) {
 
   return (
     <SessionShell
-      eyebrow="Result"
+      eyebrow={t('wink.result')}
       stage="result"
       stages={STAGES}
       accent={citizensWon ? color.success : ACCENT}
@@ -371,25 +380,25 @@ function ResultPhase({ session }: { session: WinkKillerSession }) {
           <ResultHero
             scene={citizensWon ? 'caught' : 'celebrate'}
             accent={ACCENT}
-            title={citizensWon ? 'Citizens win' : killers.length > 1 ? 'Killers win' : 'Killer wins'}
-            detail={winkResultReason(session)}
+            title={t(citizensWon ? 'wink.citizensWin' : killers.length > 1 ? 'wink.killersWin' : 'wink.killerWins')}
+            detail={winkResultReason(session, language)}
           />
           <Text style={[type.body, styles.secondaryCenter]}>
-            {killers.length > 1 ? 'Killers' : 'Killer'}:{' '}
+            {t(killers.length > 1 ? 'wink.killersLabel' : 'wink.killerLabel')}:{' '}
             <Text style={{ color: color.dangerUrgency }}>{killers.join(' & ')}</Text>
           </Text>
         </View>
         {session.outIds.length ? (
           <Surface contentStyle={styles.card}>
-            <Text style={[type.eyebrow, styles.muted]}>Out, in order</Text>
+            <Text style={[type.eyebrow, styles.muted]}>{t('wink.outOrder')}</Text>
             {session.outIds.map((id) => (
               <Text key={id} style={[type.bodySm, styles.secondary]}>
                 {getWinkPlayerName(session, id)} ·{' '}
                 {session.outReasons[id] === 'caught'
-                  ? 'caught'
+                  ? t('wink.caught')
                   : session.outReasons[id] === 'wrong_accusation'
-                    ? 'wrong accusation'
-                    : 'winked'}
+                    ? t('wink.wrongAccusation')
+                    : t('wink.winked')}
               </Text>
             ))}
           </Surface>
@@ -401,6 +410,7 @@ function ResultPhase({ session }: { session: WinkKillerSession }) {
 
 export function WinkKillerSessionView({ session }: { session: WinkKillerSession }) {
   const { apply } = useWinkKillerSession();
+  const { t } = useT();
 
   switch (session.phase) {
     case 'handoff':
@@ -416,11 +426,11 @@ export function WinkKillerSessionView({ session }: { session: WinkKillerSession 
         <PickPhase
           key="mark_out"
           session={session}
-          eyebrow="Winked out"
-          title="Who fell?"
-          subtitle="Pick the player who was winked out."
+          eyebrow={t('wink.markEyebrow')}
+          title={t('wink.whoFell')}
+          subtitle={t('wink.pickFell')}
           options={winkablePlayers(session)}
-          confirmLabel="Mark out"
+          confirmLabel={t('wink.markOut')}
           onConfirm={(playerId) => apply((current) => markWinked(current, playerId))}
         />
       );
@@ -429,11 +439,11 @@ export function WinkKillerSessionView({ session }: { session: WinkKillerSession 
         <PickPhase
           key="accuse_accuser"
           session={session}
-          eyebrow="Accusation"
-          title="Who is accusing?"
-          subtitle="If they are wrong, they are out."
+          eyebrow={t('wink.accusation')}
+          title={t('wink.whoAccusing')}
+          subtitle={t('wink.wrongOut')}
           options={alivePlayers(session)}
-          confirmLabel="Next"
+          confirmLabel={t('wink.next')}
           onConfirm={(playerId) => apply((current) => chooseAccuser(current, playerId))}
         />
       );
@@ -442,15 +452,15 @@ export function WinkKillerSessionView({ session }: { session: WinkKillerSession 
         <PickPhase
           key="accuse_target"
           session={session}
-          eyebrow="Accusation"
+          eyebrow={t('wink.accusation')}
           title={
             session.accuserId
-              ? `${getWinkPlayerName(session, session.accuserId)} accuses…`
-              : 'Who is accused?'
+              ? t('wink.nameAccuses', { name: getWinkPlayerName(session, session.accuserId) })
+              : t('wink.whoAccused')
           }
-          subtitle="Pick the player they think is the killer."
+          subtitle={t('wink.pickKillerWinked')}
           options={accuseTargets(session)}
-          confirmLabel="Accuse"
+          confirmLabel={t('wink.accuse')}
           onConfirm={(playerId) => apply((current) => accuse(current, playerId))}
         />
       );

@@ -158,7 +158,8 @@ function withNextCardOrRecycle(session: TabooSession): TabooSession {
 }
 
 export function beginPlaying(session: TabooSession): TabooSession {
-  if (session.phase !== 'round_ready' && session.phase !== 'paused') return session;
+  // A new turn starts only from round_ready. Paused turns resume in place.
+  if (session.phase !== 'round_ready') return session;
   const base = resetTurnCounters({ ...session, phase: 'playing' });
   let next = withNextCard(base);
 

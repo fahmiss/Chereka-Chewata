@@ -20,7 +20,7 @@ import {
   togetherMaxScore,
 } from '../../domain/mizan/machine';
 import { MIZAN_MAX_POINTS, type MizanSession } from '../../domain/mizan/types';
-import { otherTeam, teamLabel } from '../../domain/shared/utils';
+import { otherTeam } from '../../domain/shared/utils';
 import { hapticImpact, hapticSuccess } from '../../theme/haptics';
 import { useEnterAnimation } from '../../theme/motion';
 import { alpha, color, radius, space } from '../../theme/tokens';
@@ -37,6 +37,7 @@ import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { MizanDial } from './MizanDial';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameMizan;
 const STAGES = ['peek', 'guess', 'reveal', 'result'] as const;
@@ -72,6 +73,7 @@ function listNames(names: string[]): string {
 }
 
 function ScoreLine({ session, compact = false }: { session: MizanSession; compact?: boolean }) {
+  const { t } = useT();
   if (session.setup.mode === 'teams') {
     const names = (team: 'a' | 'b') =>
       teamIds(session, team).map((id) => getMizanPlayerName(session, id));
@@ -89,12 +91,14 @@ function ScoreLine({ session, compact = false }: { session: MizanSession; compac
   }
   return (
     <Text style={[type.mono, styles.secondary]}>
-      Round {session.turnNumber + 1}/{session.setup.rounds} · {session.scores.a} points
+      {t('mizan.roundPoints', { round: session.turnNumber + 1, total: session.setup.rounds, points: session.scores.a })}
     </Text>
   );
 }
 
 function HandoffPhase({ session }: { session: MizanSession }) {
+  const { t, language } = useT();
+  const teamName = (team: 'a' | 'b') => t(team === 'a' ? 'common.teamA' : 'common.teamB');
   const { apply, clearSession } = useMizanSession();
   const psychic = getMizanPlayerName(session, currentPsychicId(session));
   const teams = session.setup.mode === 'teams';
@@ -104,8 +108,8 @@ function HandoffPhase({ session }: { session: MizanSession }) {
   // Teams: say who's on the guessing side, so nobody has to remember the split.
   const note =
     teams && teammates.length
-      ? `Only ${psychic} sees the target. ${teamLabel(session.activeTeam)} guesses with ${listNames(teammates)}.`
-      : 'Only the psychic sees the target. Everyone else, look away from the screen.';
+      ? t('mizan.teamNote', { psychic, team: teamName(session.activeTeam), names: language === 'am' ? teammates.join('፣ ') : listNames(teammates) })
+      : t('mizan.everyoneNote');
   return (
     <PassPhoneHandoff
       name={psychic}
@@ -113,11 +117,11 @@ function HandoffPhase({ session }: { session: MizanSession }) {
       index={teams ? (session.psychicIndex[session.activeTeam] % team.length) + 1 : session.turnNumber + 1}
       total={teams ? team.length : session.setup.rounds}
       accent={ACCENT}
-      eyebrow={teams ? `${teamLabel(session.activeTeam)} · Psychic` : 'Psychic'}
+      eyebrow={teams ? t('mizan.teamPsychic', { team: teamName(session.activeTeam) }) : t('mizan.psychic')}
       stage="peek"
       stages={STAGES}
       note={note}
-      readyLabel="I'm the psychic"
+      readyLabel={t('mizan.imPsychic')}
       onReady={() => apply(beginPeek)}
       onEndGame={() => endGame(clearSession)}
     />
@@ -125,13 +129,14 @@ function HandoffPhase({ session }: { session: MizanSession }) {
 }
 
 function PeekPhase({ session }: { session: MizanSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMizanSession();
   const { unlocked, unlock } = useHoldReveal(`${session.turnNumber}-${session.spectrum.id}`);
   const psychic = getMizanPlayerName(session, currentPsychicId(session));
 
   return (
     <SessionShell
-      eyebrow="Private peek"
+      eyebrow={t('mizan.privatePeek')}
       stage="peek"
       stages={STAGES}
       title={psychic}
@@ -141,11 +146,11 @@ function PeekPhase({ session }: { session: MizanSession }) {
       footer={
         unlocked ? (
           <>
-            <PrimaryButton label="Hide and give my clue" icon="eye" onPress={() => apply(finishPeek)} />
-            <SecondaryButton label="New card" quiet onPress={() => apply(skipSpectrum)} />
+            <PrimaryButton label={t('mizan.hideClue')} icon="eye" onPress={() => apply(finishPeek)} />
+            <SecondaryButton label={t('mizan.newCard')} quiet onPress={() => apply(skipSpectrum)} />
           </>
         ) : (
-          <HoldHint text="Hold until the ring fills, then memorise where the target sits." />
+          <HoldHint text={t('mizan.holdTarget')} />
         )
       }
     >
@@ -159,7 +164,7 @@ function PeekPhase({ session }: { session: MizanSession }) {
           <MizanDial accent={ACCENT} target={session.target} />
           <SpectrumLabels session={session} />
           <Text style={[type.bodySm, styles.secondaryCenter]}>
-            Give one clue that sits where the bright wedge is. Then hide the screen.
+            {t('mizan.clueHint')}
           </Text>
         </ScrollView>
       </HoldToReveal>
@@ -168,23 +173,25 @@ function PeekPhase({ session }: { session: MizanSession }) {
 }
 
 function GuessPhase({ session }: { session: MizanSession }) {
+  const { t } = useT();
+  const teamName = (team: 'a' | 'b') => t(team === 'a' ? 'common.teamA' : 'common.teamB');
   const { apply, clearSession } = useMizanSession();
   const psychic = getMizanPlayerName(session, currentPsychicId(session));
   const teams = session.setup.mode === 'teams';
 
   return (
     <SessionShell
-      eyebrow={teams ? `${teamLabel(session.activeTeam)} guessing` : 'Everyone guessing'}
+      eyebrow={teams ? t('mizan.teamGuessing', { team: teamName(session.activeTeam) }) : t('mizan.everyoneGuessing')}
       stage="guess"
       stages={STAGES}
-      title={`${psychic}, give your clue`}
+      title={t('mizan.giveClue', { name: psychic })}
       headingStyle="context"
       scrollable
       centerContent
       instruction={
         teams
-          ? 'Hear one clue, then the guessing team moves the needle. The psychic stays quiet.'
-          : 'Hear one clue, then everyone else moves the needle together.'
+          ? t('mizan.teamGuessInstruction')
+          : t('mizan.togetherInstruction')
       }
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
@@ -204,7 +211,7 @@ function GuessPhase({ session }: { session: MizanSession }) {
               />
             </View>
           </View>
-          <PrimaryButton label="Lock it in" icon="lock" onPress={() => apply(lockGuess)} />
+          <PrimaryButton label={t('mizan.lock')} icon="lock" onPress={() => apply(lockGuess)} />
         </>
       }
     >
@@ -222,17 +229,19 @@ function GuessPhase({ session }: { session: MizanSession }) {
 }
 
 function CallPhase({ session }: { session: MizanSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useMizanSession();
-  const opponents = teamLabel(otherTeam(session.activeTeam));
+  const opponentId = otherTeam(session.activeTeam);
+  const opponents = t(opponentId === 'a' ? 'common.teamA' : 'common.teamB');
 
   return (
     <SessionShell
-      eyebrow={`${opponents}'s call`}
+      eyebrow={t('mizan.teamCall', { team: opponents })}
       stage="guess"
       stages={STAGES}
-      title="Left or right?"
+      title={t('mizan.leftRight')}
       headingStyle="context"
-      instruction={`${opponents}: is the hidden target left or right of the needle? A correct call earns 1 point.`}
+      instruction={t('mizan.callInstruction', { team: opponents })}
       scrollable
       centerContent
       accent={ACCENT}
@@ -241,13 +250,13 @@ function CallPhase({ session }: { session: MizanSession }) {
         <View style={styles.row}>
           <View style={styles.half}>
             <SecondaryButton
-              label="← Left"
+              label={t('mizan.left')}
               onPress={() => apply((current) => makeCall(current, 'left'))}
             />
           </View>
           <View style={styles.half}>
             <SecondaryButton
-              label="Right →"
+              label={t('mizan.right')}
               onPress={() => apply((current) => makeCall(current, 'right'))}
             />
           </View>
@@ -264,6 +273,8 @@ function CallPhase({ session }: { session: MizanSession }) {
 }
 
 function RevealPhase({ session }: { session: MizanSession }) {
+  const { t } = useT();
+  const teamName = (team: 'a' | 'b') => t(team === 'a' ? 'common.teamA' : 'common.teamB');
   const { apply, clearSession } = useMizanSession();
   const playReveal = useSoundEffect(REVEAL_SOUND, SOUND_VOLUME.result);
   const enter = useEnterAnimation(1, 12);
@@ -278,33 +289,33 @@ function RevealPhase({ session }: { session: MizanSession }) {
 
   const headline =
     points === MIZAN_MAX_POINTS
-      ? 'Bullseye! 4 points'
+      ? t('mizan.bullseye')
       : points > 0
-        ? `${points} points`
-        : 'Missed';
+        ? t('mizan.points', { points })
+        : t('mizan.missed');
   const detail = teams
-    ? `${teamLabel(session.activeTeam)} +${points}${
+    ? `${t('mizan.teamScore', { team: teamName(session.activeTeam), points })}${
         session.result?.opponentPoint
-          ? ` · ${teamLabel(otherTeam(session.activeTeam))} +1 for the call`
+          ? t('mizan.callPoint', { team: teamName(otherTeam(session.activeTeam)) })
           : ''
       }`
-    : `${session.scores.a} points so far`;
+    : t('mizan.pointsSoFar', { points: session.scores.a });
   const status = answerTurnPending(session)
-    ? `Target reached. ${teamLabel('b')} gets one last turn to answer.`
+    ? t('mizan.answerTurn', { team: teamName('b') })
     : tiedAtTarget(session)
-      ? 'Tied at the target. Another pair of turns decides it.'
+      ? t('mizan.tiedTarget')
       : null;
 
   return (
     <SessionShell
-      eyebrow="Reveal"
+      eyebrow={t('mizan.reveal')}
       scrollable
       centerContent
       stage="reveal"
       stages={STAGES}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Next turn" icon="chevronRight" onPress={() => apply(nextTurn)} />}
+      footer={<PrimaryButton label={t('mizan.nextTurn')} icon="chevronRight" onPress={() => apply(nextTurn)} />}
     >
       <View style={styles.stack}>
         <Animated.View style={[styles.revealHead, enter]}>
@@ -321,6 +332,8 @@ function RevealPhase({ session }: { session: MizanSession }) {
 }
 
 function FinalPhase({ session }: { session: MizanSession }) {
+  const { t } = useT();
+  const teamName = (team: 'a' | 'b') => t(team === 'a' ? 'common.teamA' : 'common.teamB');
   const { rematch, clearSession } = useMizanSession();
   const [deckError, setDeckError] = useState(false);
   const playWin = useSoundEffect(WIN_SOUND, SOUND_VOLUME.result);
@@ -331,20 +344,20 @@ function FinalPhase({ session }: { session: MizanSession }) {
 
   const headline = teams
     ? session.winner === 'a' || session.winner === 'b'
-      ? `${teamLabel(session.winner)} wins`
-      : 'Game over'
+      ? t('mizan.teamWins', { team: teamName(session.winner) })
+      : t('mizan.gameOver')
     : `${session.scores.a} / ${max}`;
   const verdict = teams
-    ? 'In sync at last.'
+    ? t('mizan.inSync')
     : session.scores.a >= max * 0.75
-      ? 'One mind. Remarkable.'
+      ? t('mizan.remarkable')
       : session.scores.a >= max * 0.5
-        ? 'Mostly in sync.'
-        : 'Plenty to argue about.';
+        ? t('mizan.mostlySync')
+        : t('mizan.argue');
 
   return (
     <SessionShell
-      eyebrow="Final"
+      eyebrow={t('mizan.final')}
       stage="result"
       stages={STAGES}
       accent={ACCENT}
@@ -354,15 +367,15 @@ function FinalPhase({ session }: { session: MizanSession }) {
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.stack}>
         <ResultHero scene="celebrate" accent={ACCENT} title={headline} detail={teams
-          ? `Final score: ${session.scores.a}–${session.scores.b} (Team A–Team B), after equal turns. The leading team reached the target of ${session.setup.pointsToWin}.`
-          : `${session.scores.a} of ${max} possible points across ${session.setup.rounds} rounds. ${verdict}`} />
+          ? t('mizan.teamFinal', { a: session.scores.a, b: session.scores.b, target: session.setup.pointsToWin })
+          : t('mizan.togetherFinal', { score: session.scores.a, max, rounds: session.setup.rounds, verdict })} />
         {teams ? (
           <>
             <TeamScoreStrip scores={session.scores} activeTeam={null} accent={ACCENT} />
             <Surface contentStyle={styles.card}>
               {(['a', 'b'] as const).map((team) => (
                 <Text key={team} style={[type.bodySm, styles.secondary]}>
-                  {teamLabel(team)}:{' '}
+                  {teamName(team)}:{' '}
                   {teamIds(session, team)
                     .map((id) => getMizanPlayerName(session, id))
                     .join(', ')}
@@ -374,7 +387,7 @@ function FinalPhase({ session }: { session: MizanSession }) {
       </ScrollView>
 
       {deckError ? (
-        <Text style={[type.bodySm, styles.error]}>No spectrum cards match these levels.</Text>
+        <Text style={[type.bodySm, styles.error]}>{t('mizan.noCards')}</Text>
       ) : null}
     </SessionShell>
   );

@@ -15,6 +15,7 @@ import { Icon } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
 import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameWouldRather;
 const OPTION_B = color.brandPrimary;
@@ -34,6 +35,7 @@ function endGame(clear: () => void) {
  */
 function DilemmaCard({ session }: { session: WouldRatherSession }) {
   const { dispatch, clearSession } = useWouldRatherSession();
+  const { t, uiFontBold } = useT();
   const dilemma = currentDilemma(session);
   const chosen = session.chosen;
   const last = session.index + 1 >= session.deck.length;
@@ -41,24 +43,24 @@ function DilemmaCard({ session }: { session: WouldRatherSession }) {
 
   return (
     <SessionShell
-      eyebrow={`Dilemma ${session.index + 1}/${session.deck.length}`}
+      eyebrow={t('wouldRather.progress', { n: session.index + 1, total: session.deck.length })}
       stage={chosen ? 'discuss' : 'choose'}
       stages={STAGES}
       accent={ACCENT}
       scrollable
       centerContent
-      instruction={chosen ? 'Tap the other choice if the room changes its mind.' : 'Debate it, then tap the choice your group agrees on.'}
+      instruction={chosen ? t('wouldRather.changeInstruction') : t('wouldRather.chooseInstruction')}
       onEndGame={() => endGame(clearSession)}
       // Same slots in both states so the card above never shifts once tapped.
       footer={
         <View style={styles.footer}>
           <PrimaryButton
-            label={chosen ? (last ? 'Finish session' : 'Next dilemma') : 'Tap a choice above'}
+            label={chosen ? (last ? t('wouldRather.finish') : t('wouldRather.next')) : t('wouldRather.tapChoice')}
             icon={chosen ? 'chevronRight' : undefined}
             disabled={!chosen}
             onPress={dispatch.nextDilemma}
           />
-          <SecondaryButton label="Skip dilemma" onPress={dispatch.skipDilemma} />
+          <SecondaryButton label={t('wouldRather.skip')} onPress={dispatch.skipDilemma} />
           {dilemma ? (
             <ReportCardButton
               game="would_you_rather"
@@ -72,7 +74,7 @@ function DilemmaCard({ session }: { session: WouldRatherSession }) {
       <Animated.View style={[styles.body, enter]}>
         <Option
           side="a"
-          label="OPTION A"
+          label={t('wouldRather.optionA')}
           text={
             dilemma
               ? localizeText(session.contentLanguage, {
@@ -87,11 +89,11 @@ function DilemmaCard({ session }: { session: WouldRatherSession }) {
           onPress={() => dispatch.chooseSide('a')}
         />
         <View style={styles.orBadge} accessibilityElementsHidden>
-          <Text style={styles.orText}>OR</Text>
+          <Text style={[styles.orText, uiFontBold ? { fontFamily: uiFontBold } : null]}>{t('wouldRather.or')}</Text>
         </View>
         <Option
           side="b"
-          label="OPTION B"
+          label={t('wouldRather.optionB')}
           text={
             dilemma
               ? localizeText(session.contentLanguage, {
@@ -127,6 +129,7 @@ function Option({
   chosen: WouldRatherSide | null;
   onPress: () => void;
 }) {
+  const { uiFont } = useT();
   const isChosen = chosen === side;
   const isRejected = chosen !== null && !isChosen;
 
@@ -147,7 +150,7 @@ function Option({
       ]}
     >
       <View style={styles.optionHead}>
-        <Text style={[type.eyebrow, { color: tint }]}>{label}</Text>
+        <Text style={[type.eyebrow, { color: tint }, uiFont ? { fontFamily: uiFont } : null]}>{label}</Text>
         {isChosen ? (
           <View style={[styles.tick, { backgroundColor: tint }]}>
             <Icon name="check" size={14} color={color.void} strokeWidth={3.2} />
@@ -169,10 +172,16 @@ function Option({
 
 function Result({ session }: { session: WouldRatherSession }) {
   const { dispatch, clearSession } = useWouldRatherSession();
+  const { t, uiFont } = useT();
+  const detail = session.playedCount === 0
+    ? t('wouldRather.summaryEmpty')
+    : session.playedCount === 1
+      ? t('wouldRather.summaryOne')
+      : t('wouldRather.summaryMany', { n: session.playedCount });
 
   return (
     <SessionShell
-      eyebrow="Session complete"
+      eyebrow={t('wouldRather.complete')}
       scrollable
       centerContent
       stage="result"
@@ -183,7 +192,7 @@ function Result({ session }: { session: WouldRatherSession }) {
       }
     >
       <View style={styles.ended}>
-        <ResultHero scene="celebrate" accent={ACCENT} title="That’s a wrap" detail={session.playedCount ? `${session.playedCount} dilemma${session.playedCount === 1 ? '' : 's'} settled by the group. Every choice gave you something to debate.` : 'No dilemmas settled this session. Try a fresh set together.'} />
+        <ResultHero scene="celebrate" accent={ACCENT} title={t('wouldRather.wrap')} detail={detail} uiFont={uiFont} />
       </View>
     </SessionShell>
   );

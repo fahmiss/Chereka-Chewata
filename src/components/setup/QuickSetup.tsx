@@ -11,6 +11,7 @@ import { Icon, type IconName } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
 import { SetupScreen } from '../ui/SetupScreen';
 import { Surface } from '../ui/Surface';
+import { useT } from '../../i18n';
 
 export type QuickLink = {
   icon: IconName;
@@ -49,7 +50,7 @@ type Props = {
 export function QuickSetup({
   accent,
   title,
-  subtitle = 'Ready to play. Change only what your group needs.',
+  subtitle,
   links,
   controls,
   more,
@@ -60,6 +61,7 @@ export function QuickSetup({
   onClearError,
   example,
 }: Props) {
+  const { t } = useT();
   const [seenExample, setSeenExample] = useState(false);
   const [exampleOpen, setExampleOpen] = useState(false);
   const [startAfterExample, setStartAfterExample] = useState(false);
@@ -74,12 +76,12 @@ export function QuickSetup({
   };
   return (
     <SetupScreen
-      stepLabel="Quick setup"
+      stepLabel={t('setup.quick')}
       title={title}
       brushTitle
-      subtitle={subtitle}
+      subtitle={subtitle ?? t('setup.readyDefault')}
       accent={accent}
-      primaryLabel="Start game"
+      primaryLabel={t('setup.startGame')}
       primaryDisabled={!canStart}
       footerNote={footerNote}
       onPrimary={start}
@@ -94,7 +96,7 @@ export function QuickSetup({
       </Surface>
 
       {controls}
-      {example ? <SecondaryButton label="See a practice example" icon="book" onPress={() => { setStartAfterExample(false); setExampleOpen(true); }} /> : null}
+      {example ? <SecondaryButton label={t('setup.practice')} icon="book" onPress={() => { setStartAfterExample(false); setExampleOpen(true); }} /> : null}
       {example && exampleOpen ? <GameExample game={example} accent={accent} startAfter={startAfterExample} onDismiss={() => setExampleOpen(false)} onComplete={() => {
         setExampleOpen(false);
         setSeenExample(true);
@@ -112,9 +114,9 @@ export function QuickSetup({
         visible={!!startError}
         icon="alert"
         accent={color.dangerUrgency}
-        title="Could not start"
+        title={t('setup.couldNotStart')}
         message={startError ?? undefined}
-        confirmLabel="Got it"
+        confirmLabel={t('common.gotIt')}
         confirmTone="danger"
         onConfirm={onClearError}
       />

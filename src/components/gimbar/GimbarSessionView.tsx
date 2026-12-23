@@ -8,7 +8,6 @@ import {
   ScrollView,
   StyleSheet,
   Text,
-  useWindowDimensions,
   View,
 } from 'react-native';
 import { GIMBAR_TILT_SUPPORTED, useGimbarSession } from '../../domain/gimbar/context';
@@ -29,6 +28,7 @@ import {
 } from '../../domain/gimbar/machine';
 import type { GimbarResult, GimbarSession } from '../../domain/gimbar/types';
 import { hapticImpact, hapticSuccess } from '../../theme/haptics';
+import { useAppLayout } from '../../theme/layout';
 import { useEnterAnimation } from '../../theme/motion';
 import { alpha, color, mix, overlay, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
@@ -47,6 +47,8 @@ import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { useMotionAvailable, useTilt } from './useTilt';
 import { GlyphDisk } from '../ui/GlyphDisk';
+import { useT } from '../../i18n';
+import { ScreenFrame } from '../ui/ScreenFrame';
 
 const ACCENT = color.gameGimbar;
 const STAGES = ['ready', 'play', 'summary', 'result'] as const;
@@ -76,40 +78,49 @@ function useTiltActive(session: GimbarSession): boolean {
 }
 
 /**
- * Lays its children out landscape. On a portrait phone the block is turned a
+ * Lays its children out landscape. On a portrait stage the block is turned a
  * quarter clockwise, so the room reads it with the phone held sideways.
+ * Wide screens keep that stage inside the same content column as the rest of
+ * the app, so a laptop does not stretch the forehead card across the window.
  */
 function LandscapeStage({ background, children }: { background: string; children: ReactNode }) {
-  const { width, height } = useWindowDimensions();
+  const { contentWidth, windowHeight, windowWidth, wide } = useAppLayout();
+  const width = wide ? contentWidth : windowWidth;
+  const height = windowHeight;
   const rotate = height > width;
   return (
-    <View style={[styles.stage, { backgroundColor: background }]}>
-      <View
-        style={
-          rotate
-            ? { width: height, height: width, transform: [{ rotate: '90deg' }] }
-            : { width, height }
-        }
-      >
-        {children}
-      </View>
+    <View style={[styles.stageRoot, { backgroundColor: background }]}>
+      <ScreenFrame>
+        <View style={styles.stage}>
+          <View
+            style={
+              rotate
+                ? { width: height, height: width, transform: [{ rotate: '90deg' }] }
+                : { width, height }
+            }
+          >
+            {children}
+          </View>
+        </View>
+      </ScreenFrame>
     </View>
   );
 }
 
 function ControlsHint({ tilt }: { tilt: boolean }) {
+  const { t, uiFont } = useT();
   return (
     <View style={styles.hintRow}>
       <View style={styles.hintItem}>
         <Icon name={tilt ? 'chevronDown' : 'chevronRight'} size={18} color={color.success} />
-        <Text style={[type.bodySm, styles.hintText]}>
-          {tilt ? 'Tilt screen down: got it' : 'Tap the right half: got it'}
+        <Text style={[type.bodySm, styles.hintText, uiFont ? { fontFamily: uiFont } : null]}>
+          {t(tilt ? 'gimbar.tiltGotIt' : 'gimbar.tapGotIt')}
         </Text>
       </View>
       <View style={styles.hintItem}>
         <Icon name={tilt ? 'chevronUp' : 'arrowLeft'} size={18} color={color.brandPrimary} />
-        <Text style={[type.bodySm, styles.hintText]}>
-          {tilt ? 'Tilt screen up: pass' : 'Tap the left half: pass'}
+        <Text style={[type.bodySm, styles.hintText, uiFont ? { fontFamily: uiFont } : null]}>
+          {t(tilt ? 'gimbar.tiltPass' : 'gimbar.tapPass')}
         </Text>
       </View>
     </View>
@@ -117,6 +128,7 @@ function ControlsHint({ tilt }: { tilt: boolean }) {
 }
 
 function ReadyPhase({ session }: { session: GimbarSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useGimbarSession();
   const [placing, setPlacing] = useState(false);
   const tilt = useTiltActive(session);
@@ -134,38 +146,38 @@ function ReadyPhase({ session }: { session: GimbarSession }) {
     <SessionShell
       eyebrow={
         rounds > 1
-          ? `Round ${currentRound(session)}/${rounds} · Turn ${session.turnIndex + 1}/${session.totalTurns}`
-          : `Turn ${session.turnIndex + 1}/${session.totalTurns}`
+          ? t('gimbar.roundTurn', { round: currentRound(session), rounds, turn: session.turnIndex + 1, total: session.totalTurns })
+          : t('gimbar.turn', { turn: session.turnIndex + 1, total: session.totalTurns })
       }
       stage="ready"
       stages={STAGES}
-      title={`${name} guesses`}
+      title={t('gimbar.nameGuesses', { name })}
       headingStyle="context"
-      instruction="Screen facing the room. Everyone else acts, hums and describes."
+      instruction={t('gimbar.roomInstruction')}
       scrollable
       centerContent
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label={`Start ${session.setup.turnSeconds}s`}
+          label={t('gimbar.startSeconds', { seconds: session.setup.turnSeconds })}
           icon="clock"
           onPress={() => setPlacing(true)}
         />
       }
     >
       <Animated.View style={[styles.readyBody, enter]}>
-        <Text style={[type.brushHero, styles.readyHeadline]}>PHONE TO{ '\n' }FOREHEAD</Text>
+        <Text style={[type.brushHero, styles.readyHeadline, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.phoneToForehead')}</Text>
         <Surface accent={ACCENT} active contentStyle={styles.readyCard}>
-          <Text style={[type.eyebrow, { color: ACCENT }]}>Controls</Text>
+          <Text style={[type.eyebrow, { color: ACCENT }, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.controls')}</Text>
           <ControlsHint tilt={tilt} />
           {wantedTilt && !tilt ? (
             <Text style={[type.bodySm, styles.muted]}>
-              Motion sensor unavailable, so this turn uses taps.
+              {t('gimbar.motionFallback')}
             </Text>
           ) : null}
           <Text style={[type.bodySm, styles.muted]}>
-            Turn the phone so the words read upright for the room.
+            {t('gimbar.turnPhone')}
           </Text>
         </Surface>
         {session.turnIndex > 0 ? (
@@ -178,6 +190,7 @@ function ReadyPhase({ session }: { session: GimbarSession }) {
 
 /** "Put it on your forehead" 3-2-1, shown sideways before the first card. */
 function PlacingCountdown({ name, onDone }: { name: string; onDone: () => void }) {
+  const { t, uiFont } = useT();
   const [count, setCount] = useState(3);
   const onDoneRef = useRef(onDone);
   onDoneRef.current = onDone;
@@ -200,15 +213,16 @@ function PlacingCountdown({ name, onDone }: { name: string; onDone: () => void }
   return (
     <LandscapeStage background={color.background}>
       <View style={styles.centerFill}>
-        <Text style={[type.eyebrow, { color: ACCENT }]}>On your forehead, {name}</Text>
+        <Text style={[type.eyebrow, { color: ACCENT }, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.onForehead', { name })}</Text>
         <Text style={styles.countdown}>{Math.max(count, 1)}</Text>
-        <Text style={[type.body, styles.muted]}>Screen facing the room</Text>
+        <Text style={[type.body, styles.muted, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.screenRoom')}</Text>
       </View>
     </LandscapeStage>
   );
 }
 
 function PlayingPhase({ session }: { session: GimbarSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useGimbarSession();
   const paused = session.phase === 'paused';
   const tilt = useTiltActive(session);
@@ -266,23 +280,23 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
   if (paused) {
     return (
       <SessionShell
-        eyebrow="Paused"
+        eyebrow={t('gimbar.paused')}
         stage="play"
         stages={STAGES}
-        title={`${name}'s turn is paused`}
-        subtitle={`${leftSeconds}s left · ${turnCorrectCount(session)} guessed so far`}
+        title={t('gimbar.turnPaused', { name })}
+        subtitle={t('gimbar.pauseStatus', { seconds: leftSeconds, count: turnCorrectCount(session) })}
         accent={ACCENT}
         onEndGame={() => endGame(clearSession)}
         footer={
           <>
-            <PrimaryButton label="Resume" icon="clock" onPress={() => apply(resumeTurn)} />
-            <SecondaryButton label="End this turn" onPress={() => apply(expireTurn)} />
+            <PrimaryButton label={t('gimbar.resume')} icon="clock" onPress={() => apply(resumeTurn)} />
+            <SecondaryButton label={t('gimbar.endTurn')} onPress={() => apply(expireTurn)} />
           </>
         }
       >
         <View style={styles.centerFill}>
           <GlyphDisk icon="pause" accent={ACCENT} size={96} />
-          <Text style={[type.body, styles.muted]}>The card stays hidden until you resume.</Text>
+          <Text style={[type.body, styles.muted, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.hiddenPaused')}</Text>
         </View>
       </SessionShell>
     );
@@ -304,23 +318,23 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
           <View style={styles.tapLayer} pointerEvents={flash ? 'none' : 'auto'}>
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel="Pass"
+              accessibilityLabel={t('gimbar.pass')}
               onPress={() => mark('pass')}
               style={styles.tapZone}
             >
               <View style={[styles.tapLabel, styles.tapPass]}>
                 <Icon name="arrowLeft" size={20} color={color.brandPrimary} />
-                <Text style={[type.button, { color: color.brandPrimary }]}>Pass</Text>
+                <Text style={[type.button, { color: color.brandPrimary }, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.pass')}</Text>
               </View>
             </Pressable>
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel="Got it"
+              accessibilityLabel={t('gimbar.gotIt')}
               onPress={() => mark('correct')}
               style={styles.tapZone}
             >
               <View style={[styles.tapLabel, styles.tapCorrect]}>
-                <Text style={[type.button, { color: color.success }]}>Got it</Text>
+                <Text style={[type.button, { color: color.success }, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.gotIt')}</Text>
                 <Icon name="check" size={20} color={color.success} />
               </View>
             </Pressable>
@@ -331,10 +345,10 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
           <Text style={[styles.timer, urgent && !flash && { color: color.dangerUrgency }]}>
             {String(leftSeconds).padStart(2, '0')}
           </Text>
-          <Text style={[type.eyebrow, styles.score]}>{turnCorrectCount(session)} got</Text>
+          <Text style={[type.eyebrow, styles.score, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.gotCount', { count: turnCorrectCount(session) })}</Text>
           <PressableScale
             accessibilityRole="button"
-            accessibilityLabel="Pause turn"
+            accessibilityLabel={t('gimbar.pauseTurn')}
             onPress={() => apply(pauseTurn)}
             haptic="selection"
             scaleTo={0.92}
@@ -346,7 +360,7 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
 
         <View style={styles.cardArea} pointerEvents="none">
           {flash ? (
-            <Text style={styles.flashText}>{flash === 'correct' ? 'Got it!' : 'Pass'}</Text>
+            <Text style={[styles.flashText, uiFont ? { fontFamily: uiFont } : null]}>{t(flash === 'correct' ? 'gimbar.gotIt' : 'gimbar.pass')}</Text>
           ) : (
             <Text
               style={[
@@ -363,7 +377,7 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
         </View>
 
         {tilt ? (
-          <Text style={[type.eyebrow, styles.tiltNote]}>Tilt down: got it · Tilt up: pass</Text>
+          <Text style={[type.eyebrow, styles.tiltNote, uiFont ? { fontFamily: uiFont } : null]}>{t('gimbar.tiltNote')}</Text>
         ) : null}
       </View>
     </LandscapeStage>
@@ -371,6 +385,7 @@ function PlayingPhase({ session }: { session: GimbarSession }) {
 }
 
 function SummaryPhase({ session }: { session: GimbarSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useGimbarSession();
   const playTimeUp = useSoundEffect(TIME_UP_SOUND, SOUND_VOLUME.result);
   const name = getGimbarPlayerName(session, currentGuesserId(session));
@@ -381,18 +396,18 @@ function SummaryPhase({ session }: { session: GimbarSession }) {
 
   return (
     <SessionShell
-      eyebrow="Time"
+      eyebrow={t('gimbar.time')}
       stage="summary"
       stages={STAGES}
-      title={`${name} got ${correct}`}
+      title={t('gimbar.nameGot', { name, count: correct })}
       subtitle={
-        session.plays.length ? 'Tap a card to fix a mistake.' : 'No cards this turn.'
+        session.plays.length ? t('gimbar.fixMistake') : t('gimbar.noCardsTurn')
       }
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label={last ? 'See results' : 'Next player'}
+          label={t(last ? 'gimbar.seeResults' : 'gimbar.nextPlayer')}
           icon="chevronRight"
           onPress={() => apply(confirmSummary)}
         />
@@ -405,7 +420,7 @@ function SummaryPhase({ session }: { session: GimbarSession }) {
             <PressableScale
               key={`${play.cardId}-${index}`}
               accessibilityRole="button"
-              accessibilityLabel={`${play.text}, ${ok ? 'got it' : 'passed'}. Tap to change.`}
+              accessibilityLabel={t('gimbar.cardA11y', { card: play.text, result: t(ok ? 'gimbar.gotIt' : 'gimbar.passed') })}
               onPress={() => apply((current) => togglePlay(current, index))}
               haptic="selection"
               scaleTo={0.98}
@@ -434,20 +449,21 @@ function SummaryPhase({ session }: { session: GimbarSession }) {
 }
 
 function FinalPhase({ session }: { session: GimbarSession }) {
+  const { t } = useT();
   const { rematch, clearSession } = useGimbarSession();
   const [deckError, setDeckError] = useState(false);
   const rows = gimbarStandings(session);
   const top = leaders(rows);
   const headline =
     top.length === 0
-      ? 'No points this time'
+      ? t('gimbar.noPoints')
       : top.length === 1
-        ? `${top[0]!.name} wins`
-        : 'It’s a tie';
+        ? t('gimbar.wins', { name: top[0]!.name })
+        : t('gimbar.tie');
 
   return (
     <SessionShell
-      eyebrow="Final"
+      eyebrow={t('gimbar.final')}
       stage="result"
       stages={STAGES}
       accent={ACCENT}
@@ -457,8 +473,8 @@ function FinalPhase({ session }: { session: GimbarSession }) {
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.finalScroll}>
         <ResultHero scene="celebrate" accent={ACCENT} title={headline} detail={top.length
-          ? `${top.length > 1 ? `${top.map((row) => row.name).join(', ')} share the highest total` : 'Highest total'}: ${top[0]!.score} correctly guessed card${top[0]!.score === 1 ? '' : 's'}.`
-          : 'Nobody guessed a card correctly this match. Try a fresh set together.'} />
+          ? t(top.length > 1 ? 'gimbar.sharedHighest' : 'gimbar.highest', { names: top.map((row) => row.name).join(', '), score: top[0]!.score })
+          : t('gimbar.noneCorrect')} />
         <Standings rows={rows} accent={ACCENT} />
       </ScrollView>
 
@@ -466,9 +482,9 @@ function FinalPhase({ session }: { session: GimbarSession }) {
         visible={deckError}
         moon="caught"
         accent={color.brandPrimary}
-        title="Could not rematch"
-        message="No cards match these categories and levels."
-        confirmLabel="Got it"
+        title={t('gimbar.rematchError')}
+        message={t('gimbar.noMatchingCards')}
+        confirmLabel={t('common.gotIt')}
         confirmTone="honey"
         onConfirm={() => setDeckError(false)}
       />
@@ -493,6 +509,9 @@ export function GimbarSessionView({ session }: { session: GimbarSession }) {
 }
 
 const styles = StyleSheet.create({
+  stageRoot: {
+    ...StyleSheet.absoluteFill,
+  },
   stage: {
     ...StyleSheet.absoluteFill,
     alignItems: 'center',

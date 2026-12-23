@@ -42,6 +42,7 @@ import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { PrivateScreenGuard } from '../session/PrivateScreenGuard';
 import { ReportCardButton } from '../session/ReportCardButton';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameEwnetWeysSaks;
 const STAGES = ['bluff', 'vote', 'truth', 'result'] as const;
@@ -52,30 +53,32 @@ function endGame(clearSession: () => void) {
 }
 
 function Intro({ session }: { session: EwnetSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useEwnetSession();
   const question = currentQuestion(session);
   return (
     <SessionShell
-      eyebrow={`Round ${session.roundIndex + 1} of ${session.deck.length}`}
+      eyebrow={t('ewnet.roundOf', { round: session.roundIndex + 1, total: session.deck.length })}
       stage="bluff"
       stages={STAGES}
       scrollable
       centerContent
-      instruction="Write a believable bluff, or submit the truth if you know it. Keep possible answers private."
+      instruction={t('ewnet.introInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Write answers" icon="pencil" onPress={() => apply(startBluffs)} />}
+      footer={<PrimaryButton label={t('ewnet.writeAnswers')} icon="pencil" onPress={() => apply(startBluffs)} />}
     >
       <Surface accent={ACCENT} active contentStyle={styles.questionCard}>
-        <MetaChip icon="question" label="Question" tint={ACCENT} />
+        <MetaChip icon="question" label={t('ewnet.question')} tint={ACCENT} />
         <Text style={[type.displayMd, styles.question]}>{question.question_en}</Text>
-        <Text style={[type.bodySm, styles.muted]}>Do not say possible answers aloud.</Text>
+        <Text style={[type.bodySm, styles.muted]}>{t('ewnet.dontSay')}</Text>
       </Surface>
     </SessionShell>
   );
 }
 
 function Handoff({ session, kind }: { session: EwnetSession; kind: 'bluff' | 'vote' }) {
+  const { t } = useT();
   const { apply, clearSession } = useEwnetSession();
   const playerId = kind === 'bluff' ? currentBlufferId(session) : currentVoterId(session);
   return (
@@ -84,10 +87,10 @@ function Handoff({ session, kind }: { session: EwnetSession; kind: 'bluff' | 'vo
       index={(kind === 'bluff' ? session.bluffIndex : session.voteIndex) + 1}
       total={kind === 'bluff' ? session.bluffOrder.length : session.voteOrder.length}
       accent={ACCENT}
-      eyebrow={kind === 'bluff' ? 'Private bluff' : 'Private vote'}
+      eyebrow={t(kind === 'bluff' ? 'ewnet.privateBluff' : 'ewnet.privateVote')}
       stage={kind === 'bluff' ? 'bluff' : 'vote'}
       stages={STAGES}
-      note={kind === 'bluff' ? 'Keep your submitted answer private.' : 'Others should not see your choice.'}
+      note={t(kind === 'bluff' ? 'ewnet.keepAnswer' : 'ewnet.keepVote')}
       onReady={() => apply(readyForPrivateStep)}
       onEndGame={() => endGame(clearSession)}
     />
@@ -95,6 +98,7 @@ function Handoff({ session, kind }: { session: EwnetSession; kind: 'bluff' | 'vo
 }
 
 function BluffEntry({ session }: { session: EwnetSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useEwnetSession();
   const [value, setValue] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -102,7 +106,7 @@ function BluffEntry({ session }: { session: EwnetSession }) {
   const submit = () => {
     const issue = validateBluff(session, value);
     if (issue) {
-      setError(issue);
+      setError(issue === 'Write a believable answer first.' ? t('ewnet.emptyError') : t('ewnet.duplicateError'));
       return;
     }
     apply((current) => submitBluff(current, value));
@@ -110,15 +114,15 @@ function BluffEntry({ session }: { session: EwnetSession }) {
   return (
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={styles.flex}>
     <SessionShell
-      eyebrow="Your private answer"
+      eyebrow={t('ewnet.yourAnswer')}
       stage="bluff"
       stages={STAGES}
       title={ewnetPlayerName(session, playerId)}
       headingStyle="context"
-      instruction="Submit a bluff or the truth. A true submission earns 2 points at the reveal, once only."
+      instruction={t('ewnet.submitInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Lock my answer" icon="lock" disabled={!value.trim()} onPress={submit} />}
+      footer={<PrimaryButton label={t('ewnet.lockAnswer')} icon="lock" disabled={!value.trim()} onPress={submit} />}
     >
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.entryScroll}>
         <Surface contentStyle={styles.entryCard}>
@@ -131,16 +135,16 @@ function BluffEntry({ session }: { session: EwnetSession }) {
               setError(null);
             }}
             onSubmitEditing={submit}
-            placeholder="Type a bluff or the truth…"
+            placeholder={t('ewnet.placeholder')}
             placeholderTextColor={color.textMuted}
             maxLength={60}
             returnKeyType="done"
-            style={styles.input}
-            accessibilityLabel="Your private answer"
+            style={[styles.input, uiFont ? { fontFamily: uiFont } : null]}
+            accessibilityLabel={t('ewnet.yourAnswer')}
           />
           <View style={styles.inputMeta}>
             <Text style={[type.bodySm, { color: error ? color.dangerUrgency : color.textMuted }]}>
-              {error ?? 'We check your answer only at the reveal.'}
+              {error ?? t('ewnet.revealCheck')}
             </Text>
             <Text style={[type.mono, styles.count]}>{value.length}/60</Text>
           </View>
@@ -152,22 +156,23 @@ function BluffEntry({ session }: { session: EwnetSession }) {
 }
 
 function Vote({ session }: { session: EwnetSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useEwnetSession();
   const [selected, setSelected] = useState<string | null>(null);
   useEffect(() => setSelected(null), [session.voteIndex]);
   return (
     <SessionShell
-      eyebrow="Find the truth"
+      eyebrow={t('ewnet.findTruth')}
       stage="vote"
       stages={STAGES}
       title={ewnetPlayerName(session, currentVoterId(session))}
       headingStyle="context"
-      instruction="Find the true answer. You cannot choose your own bluff."
+      instruction={t('ewnet.voteInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label="Lock my answer"
+          label={t('ewnet.lockAnswer')}
           icon="lock"
           disabled={!selected}
           onPress={() => selected && apply((current) => castVote(current, selected))}
@@ -204,20 +209,21 @@ function Vote({ session }: { session: EwnetSession }) {
 }
 
 function RoundResult({ session }: { session: EwnetSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useEwnetSession();
   const question = currentQuestion(session);
   return (
     <SessionShell
-      eyebrow={`Round ${session.roundIndex + 1} reveal`}
+      eyebrow={t('ewnet.roundReveal', { round: session.roundIndex + 1 })}
       stage="truth"
       stages={STAGES}
-      title="The truth is out"
+      title={t('ewnet.truthOut')}
       headingStyle="context"
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label={session.roundIndex + 1 >= session.deck.length ? 'See final scores' : 'Next round'}
+          label={t(session.roundIndex + 1 >= session.deck.length ? 'ewnet.finalScores' : 'ewnet.nextRound')}
           icon={session.roundIndex + 1 >= session.deck.length ? 'trophy' : 'chevronRight'}
           onPress={() => apply(nextRound)}
         />
@@ -238,35 +244,36 @@ function RoundResult({ session }: { session: EwnetSession }) {
                 <Text style={[type.titleMd, styles.answerText, answer.isTruth && styles.truthAnswer]}>{answer.text}</Text>
                 <MetaChip
                   icon={answer.isTruth ? 'checkCircle' : 'users'}
-                  label={answer.isTruth ? 'TRUE' : `${fooled} fooled`}
+                  label={answer.isTruth ? t('ewnet.true') : t('ewnet.fooled', { count: fooled })}
                   tint={answer.isTruth ? color.success : ACCENT}
                 />
               </View>
               <Text style={[type.bodySm, styles.muted]}>
-                {answer.isTruth ? 'The real answer · truth voters earn 2' : `Written by ${ewnetPlayerName(session, answer.authorId)} · +${fooled}`}
+                {answer.isTruth ? t('ewnet.realAnswer') : t('ewnet.writtenBy', { name: ewnetPlayerName(session, answer.authorId), points: fooled })}
               </Text>
               {answer.isTruth ? <Text style={[type.body, styles.explanation]}>{question.explanation_en}</Text> : null}
             </Surface>
           );
         })}
-        {session.knownTruthIds.length ? <Text style={[type.body, styles.resultQuestion]}>Already knew it: {session.knownTruthIds.map((id) => ewnetPlayerName(session, id)).join(', ')}. Each earns 2 points for submitting the truth; no extra truth-vote bonus.</Text> : null}
-        <Text style={[type.eyebrow, styles.muted]}>Standings</Text>
+        {session.knownTruthIds.length ? <Text style={[type.body, styles.resultQuestion]}>{t('ewnet.knewTruth', { names: session.knownTruthIds.map((id) => ewnetPlayerName(session, id)).join(', ') })}</Text> : null}
+        <Text style={[type.eyebrow, styles.muted]}>{t('ewnet.standings')}</Text>
         <Standings rows={ewnetStandings(session).map((p) => ({ id: p.id, name: p.displayName, score: p.score }))} accent={ACCENT} />
         <ReportCardButton game="ewnet_weys_saks" cardId={question.id} />
-        {question.source_url ? <SecondaryButton label={`Source: ${question.source_name ?? 'Read more'}`} quiet onPress={() => { void Linking.openURL(question.source_url!).catch(() => undefined); }} /> : null}
+        {question.source_url ? <SecondaryButton label={t('ewnet.source', { name: question.source_name ?? t('ewnet.readMore') })} quiet onPress={() => { void Linking.openURL(question.source_url!).catch(() => undefined); }} /> : null}
       </ScrollView>
     </SessionShell>
   );
 }
 
 function Final({ session }: { session: EwnetSession }) {
+  const { t } = useT();
   const { rematch, clearSession } = useEwnetSession();
   const rows = ewnetStandings(session).map((row) => ({ id: row.id, name: row.displayName, score: row.score }));
   const top = rows[0]?.score ?? 0;
   const winners = rows.filter((row) => row.score === top).map((row) => row.name);
   return (
     <SessionShell
-      eyebrow="Final scores"
+      eyebrow={t('ewnet.final')}
       stage="result"
       stages={STAGES}
       accent={ACCENT}
@@ -279,8 +286,8 @@ function Final({ session }: { session: EwnetSession }) {
         <ResultHero
           scene="celebrate"
           accent={ACCENT}
-          title={winners.length > 1 ? 'It’s a tie!' : `${winners[0] ?? 'Nobody'} wins!`}
-          detail={`${winners.length > 1 ? `${winners.join(', ')} share the highest score` : 'Highest score'}: ${top} points after ${session.deck.length} rounds of finding the truth and fooling friends.`}
+          title={winners.length > 1 ? t('ewnet.tie') : t('ewnet.wins', { name: winners[0] ?? t('ewnet.nobody') })}
+          detail={t(winners.length > 1 ? 'ewnet.tieDetail' : 'ewnet.winDetail', { names: winners.join(', '), score: top, rounds: session.deck.length })}
         />
         <Standings rows={rows} accent={ACCENT} />
       </ScrollView>

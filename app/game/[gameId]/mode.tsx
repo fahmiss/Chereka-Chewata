@@ -9,34 +9,17 @@ import { useEnterAnimation } from '../../../src/theme/motion';
 import { alpha, color, glow, overlay, radius, space } from '../../../src/theme/tokens';
 import { type } from '../../../src/theme/typography';
 import { GlyphDisk } from '../../../src/components/ui/GlyphDisk';
-
-const MODES: {
-  id: QuizPlayMode;
-  title: string;
-  description: string;
-  details: string;
-  icon: IconName;
-}[] = [
-  {
-    id: 'pass_play',
-    title: 'Pass & Play',
-    description: 'Quick casual trivia. Answer, reveal, then pass the phone.',
-    details: 'No names · No scores · Fastest setup',
-    icon: 'phone',
-  },
-  {
-    id: 'compete',
-    title: 'Compete',
-    description: 'Add players, keep score, and see who knows the most.',
-    details: '2–12 players · Round-robin · Leaderboard',
-    icon: 'trophy',
-  },
-];
+import { useT } from '../../../src/i18n';
 
 export default function QuizModeScreen() {
   const { gameId } = useLocalSearchParams<{ gameId: string }>();
   const { patchOptions } = useQuizSetup();
   const enter = useEnterAnimation(0, 16);
+  const { t, uiFont } = useT();
+  const modes: { id: QuizPlayMode; title: string; description: string; details: string; icon: IconName }[] = [
+    { id: 'pass_play', title: t('quiz.passPlay'), description: t('setup.quizCasualSubtitle'), details: t('setup.quizCasualDetails'), icon: 'phone' },
+    { id: 'compete', title: t('quiz.compete'), description: t('setup.quizCompeteDescription'), details: t('setup.quizCompeteDetails'), icon: 'trophy' },
+  ];
 
   if (gameId !== 'quiz') {
     router.replace(`/game/${String(gameId)}/setup/review`);
@@ -51,7 +34,7 @@ export default function QuizModeScreen() {
   return (
     <Screen accent={color.gameQuiz}>
       <View style={styles.nav}>
-        <IconButton name="arrowLeft" label="Back" onPress={() => router.back()} />
+        <IconButton name="arrowLeft" label={t('setup.back')} onPress={() => router.back()} />
       </View>
       <Animated.ScrollView
         contentContainerStyle={styles.content}
@@ -60,15 +43,13 @@ export default function QuizModeScreen() {
       >
         <GlyphDisk icon="question" accent={color.gameQuiz} size={92} />
         <View style={styles.heading}>
-          <Text style={[type.eyebrow, { color: color.gameQuiz }]}>QUIZ</Text>
-          <Text style={[type.displayLg, styles.title]}>How do you want to play?</Text>
-          <Text style={[type.body, styles.subtitle]}>
-            Both modes use the same questions. Choose the rhythm that fits your table.
-          </Text>
+          <Text style={[type.eyebrow, { color: color.gameQuiz }, uiFont ? { fontFamily: uiFont } : null]}>{t('quiz.name')}</Text>
+          <Text style={[type.displayLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{t('setup.quizModeTitle')}</Text>
+          <Text style={[type.body, styles.subtitle, uiFont ? { fontFamily: uiFont } : null]}>{t('setup.quizModeBody')}</Text>
         </View>
 
         <View style={styles.modes}>
-          {MODES.map((mode) => (
+          {modes.map((mode) => (
             <PressableScale
               key={mode.id}
               accessibilityRole="button"

@@ -45,6 +45,7 @@ import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { GlyphDisk } from '../ui/GlyphDisk';
+import { useT } from '../../i18n';
 
 const ACCENT = color.gameInsider;
 const STAGES = ['roles', 'quiz', 'vote', 'result'] as const;
@@ -75,27 +76,28 @@ function formatClock(seconds: number): string {
 }
 
 function MasterIntroPhase({ session }: { session: InsiderSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const enter = useEnterAnimation(1, 16);
   const master = getInsiderPlayerName(session, session.masterId);
   return (
     <SessionShell
-      eyebrow="The Master"
+      eyebrow={t('insider.master')}
       stage="roles"
       stages={STAGES}
       scrollable
       centerContent
-      instruction="The Master answers Yes, No or I don’t know. One secret Insider also knows the word."
+      instruction={t('insider.masterInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
-      footer={<PrimaryButton label="Deal secret roles" icon="eye" onPress={() => apply(startReveals)} />}
+      footer={<PrimaryButton label={t('insider.dealRoles')} icon="eye" onPress={() => apply(startReveals)} />}
     >
       <Animated.View style={[styles.center, enter]}>
         <GlyphDisk icon="search" accent={ACCENT} size={72} />
         <Text style={[type.brushHero, styles.focusHeadline]}>{master}</Text>
-        <Text style={[type.titleMd, styles.primary]}>is the Master</Text>
+        <Text style={[type.titleMd, styles.primary]}>{t('insider.isMaster')}</Text>
         <Text style={[type.body, styles.secondaryCenter]}>
-          Everyone, the Master included, now sees a private role card.
+          {t('insider.everyoneRole')}
         </Text>
       </Animated.View>
     </SessionShell>
@@ -103,15 +105,16 @@ function MasterIntroPhase({ session }: { session: InsiderSession }) {
 }
 
 function HandoffPhase({ session, kind }: { session: InsiderSession; kind: 'reveal' | 'vote' }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const playerId = kind === 'reveal' ? currentRevealPlayerId(session) : currentVoterId(session);
   return (
     <PassPhoneHandoff
-      name={playerId ? getInsiderPlayerName(session, playerId) : 'Player'}
+      name={playerId ? getInsiderPlayerName(session, playerId) : t('insider.player')}
       index={(kind === 'reveal' ? session.revealIndex : session.voteIndex) + 1}
       total={kind === 'reveal' ? session.revealOrder.length : session.voteOrder.length}
       accent={ACCENT}
-      eyebrow={kind === 'reveal' ? 'Secret role' : session.runoffRound > 0 ? 'Runoff vote' : 'Private vote'}
+      eyebrow={t(kind === 'reveal' ? 'insider.secretRole' : session.runoffRound > 0 ? 'insider.runoffVote' : 'insider.privateVote')}
       stage={kind === 'reveal' ? 'roles' : 'vote'}
       stages={STAGES}
       onReady={() => apply(readyToReveal)}
@@ -121,6 +124,7 @@ function HandoffPhase({ session, kind }: { session: InsiderSession; kind: 'revea
 }
 
 function RevealPhase({ session }: { session: InsiderSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const { unlocked, unlock } = useHoldReveal(session.revealIndex);
   const playerId = currentRevealPlayerId(session) ?? '';
@@ -129,7 +133,7 @@ function RevealPhase({ session }: { session: InsiderSession }) {
 
   return (
     <SessionShell
-      eyebrow={`Private reveal · ${session.revealIndex + 1}/${session.revealOrder.length}`}
+      eyebrow={t('insider.privateReveal', { n: session.revealIndex + 1, total: session.revealOrder.length })}
       stage="roles"
       stages={STAGES}
       title={getInsiderPlayerName(session, playerId)}
@@ -139,12 +143,12 @@ function RevealPhase({ session }: { session: InsiderSession }) {
       footer={
         unlocked ? (
           <PrimaryButton
-            label="Hide and continue"
+            label={t('insider.hideContinue')}
             icon="checkCircle"
             onPress={() => apply(hideRevealAndContinue)}
           />
         ) : (
-          <HoldHint text="Hold until the ring fills, then read your role." />
+          <HoldHint text={t('insider.holdRole')} />
         )
       }
     >
@@ -156,14 +160,13 @@ function RevealPhase({ session }: { session: InsiderSession }) {
         resetKey={session.revealIndex}
       >
         <Text style={[type.eyebrow, { color: color.brandPrimary }]}>
-          {role === 'master' ? 'You are the Master' : role === 'insider' ? 'You are the Insider' : 'You are a Common'}
+          {t(role === 'master' ? 'insider.youMaster' : role === 'insider' ? 'insider.youInsider' : 'insider.youCommon')}
         </Text>
         {role === 'common' ? (
           <>
             <Icon name="question" size={34} color={color.brandPrimary} strokeWidth={1.8} />
             <Text style={[type.body, styles.secretBody]}>
-              You don't know the word. Ask the Master yes/no questions to find it, then work
-              out who already knew.
+              {t('insider.commonRole')}
             </Text>
           </>
         ) : (
@@ -173,8 +176,8 @@ function RevealPhase({ session }: { session: InsiderSession }) {
             </Text>
             <Text style={[type.body, styles.secretBody]}>
               {role === 'master'
-                ? 'Hold the phone during the quiz. Answer only Yes, No or I don’t know.'
-                : 'Quietly steer the questions toward the word. Do not get caught knowing it.'}
+                ? t('insider.masterRole')
+                : t('insider.insiderRole')}
             </Text>
           </>
         )}
@@ -184,6 +187,7 @@ function RevealPhase({ session }: { session: InsiderSession }) {
 }
 
 function QuizPhase({ session }: { session: InsiderSession }) {
+  const { t, uiFont } = useT();
   const { apply, clearSession } = useInsiderSession();
   const master = getInsiderPlayerName(session, session.masterId);
   const playTick = useSoundEffect(TICK_SOUND, SOUND_VOLUME.soft);
@@ -210,39 +214,39 @@ function QuizPhase({ session }: { session: InsiderSession }) {
 
   return (
     <SessionShell
-      eyebrow="Insider"
+      eyebrow={t('insider.roleLabel')}
       stage="quiz"
       stages={STAGES}
-      title={`${master} is the Master`}
+      title={t('insider.masterTitle', { name: master })}
       headingStyle="context"
       scrollable
       centerContent
-      instruction={`Ask ${master} yes/no questions. ${master} taps when someone says the word.`}
+      instruction={t('insider.quizInstruction', { name: master })}
       accent={urgent ? color.dangerUrgency : ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <>
           <PrimaryButton
-            label="Someone said the word"
+            label={t('insider.someoneSaid')}
             icon="checkCircle"
             onPress={() => apply((current) => wordFound(current, getLeftMs() / 1000))}
           />
-          <SecondaryButton label="We give up" quiet onPress={() => setConfirmGiveUp(true)} />
+          <SecondaryButton label={t('insider.giveUp')} quiet onPress={() => setConfirmGiveUp(true)} />
         </>
       }
     >
       <View style={styles.center}>
-        <Text style={[type.brushHero, styles.focusHeadline]}>FIND THE{ '\n' }WORD</Text>
+        <Text style={[type.brushHero, styles.focusHeadline, uiFont ? { fontFamily: uiFont } : null]}>{t('insider.findWord')}</Text>
         <Text style={[styles.clock, urgent && { color: color.dangerUrgency }]}>
           {formatClock(leftSeconds)}
         </Text>
         <MetaChip
           icon="layers"
-          label={`Category: ${getCategoryName(session.word.category_id, session.contentLanguage)}`}
+          label={t('insider.category', { category: getCategoryName(session.word.category_id, session.contentLanguage) })}
           tint={ACCENT}
         />
         <Text style={[type.bodySm, styles.secondaryCenter]}>
-          If time runs out before anyone says the word, everyone loses.
+          {t('insider.timeout')}
         </Text>
       </View>
 
@@ -250,11 +254,11 @@ function QuizPhase({ session }: { session: InsiderSession }) {
         visible={confirmGiveUp}
         icon="alert"
         accent={color.dangerUrgency}
-        title="Give up?"
-        message="Nobody wins this round. The word and the Insider are revealed."
-        confirmLabel="Give up"
+        title={t('insider.giveUpTitle')}
+        message={t('insider.giveUpMessage')}
+        confirmLabel={t('insider.giveUp')}
         confirmTone="danger"
-        cancelLabel="Keep asking"
+        cancelLabel={t('insider.keepAsking')}
         onConfirm={() => {
           setConfirmGiveUp(false);
           apply(quizTimedOut);
@@ -266,37 +270,38 @@ function QuizPhase({ session }: { session: InsiderSession }) {
 }
 
 function DiscussionPhase({ session }: { session: InsiderSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const privateVotes = session.setup.votingMode === 'private';
   const enter = useEnterAnimation(1, 16);
   return (
     <SessionShell
-      eyebrow="Word found"
+      eyebrow={t('insider.wordFound')}
       stage="vote"
       stages={STAGES}
-      title="Now, who already knew?"
+      title={t('insider.whoKnew')}
       headingStyle="context"
       scrollable
       centerContent
-      instruction="Discuss who guided the questions suspiciously well. The Master can be questioned but is never the Insider."
+      instruction={t('insider.discuss')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label={privateVotes ? 'Start private voting' : 'Choose the Insider'}
+          label={t(privateVotes ? 'insider.startPrivate' : 'insider.chooseInsider')}
           icon="target"
           onPress={() => apply(startVoting)}
         />
       }
     >
       <Animated.View style={[styles.center, enter]}>
-        <Text style={[type.eyebrow, { color: ACCENT }]}>The word was</Text>
+        <Text style={[type.eyebrow, { color: ACCENT }]}>{t('insider.wordWas')}</Text>
         <Text style={[styles.secretWord, wordFont(session)]} numberOfLines={2} adjustsFontSizeToFit>
           {insiderWordText(session)}
         </Text>
         {session.solvedWithSeconds !== null ? (
           <Text style={[type.mono, styles.secondary]}>
-            Found with {formatClock(session.solvedWithSeconds)} left
+            {t('insider.foundWith', { time: formatClock(session.solvedWithSeconds) })}
           </Text>
         ) : null}
       </Animated.View>
@@ -305,22 +310,23 @@ function DiscussionPhase({ session }: { session: InsiderSession }) {
 }
 
 function GroupAccusePhase({ session }: { session: InsiderSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const [selected, setSelected] = useState<string | null>(null);
   return (
     <SessionShell
-      eyebrow="Group decision"
+      eyebrow={t('insider.groupDecision')}
       stage="vote"
       stages={STAGES}
-      title="Who is the Insider?"
+      title={t('insider.whoInsider')}
       headingStyle="context"
-      instruction="Select the player your group suspects, then confirm."
+      instruction={t('insider.selectSuspect')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <>
           <PrimaryButton
-            label="Accuse this player"
+            label={t('insider.accuse')}
             icon="target"
             disabled={!selected}
             onPress={() => {
@@ -328,7 +334,7 @@ function GroupAccusePhase({ session }: { session: InsiderSession }) {
             }}
           />
           <SecondaryButton
-            label="Deadlock: Insider wins"
+            label={t('insider.deadlock')}
             quiet
             onPress={() => apply(resolveGroupDeadlock)}
           />
@@ -346,6 +352,7 @@ function GroupAccusePhase({ session }: { session: InsiderSession }) {
 }
 
 function VotingSelectPhase({ session }: { session: InsiderSession }) {
+  const { t } = useT();
   const { apply, clearSession } = useInsiderSession();
   const [selected, setSelected] = useState<string | null>(null);
   const voterId = currentVoterId(session);
@@ -356,17 +363,17 @@ function VotingSelectPhase({ session }: { session: InsiderSession }) {
 
   return (
     <SessionShell
-      eyebrow={session.runoffRound > 0 ? 'Runoff vote' : 'Your vote'}
+      eyebrow={t(session.runoffRound > 0 ? 'insider.runoffVote' : 'insider.yourVote')}
       stage="vote"
       stages={STAGES}
-      title={voterId ? getInsiderPlayerName(session, voterId) : 'Player'}
+      title={voterId ? getInsiderPlayerName(session, voterId) : t('insider.player')}
       headingStyle="context"
-      instruction="Choose who secretly knew the word, then lock your vote."
+      instruction={t('insider.voteInstruction')}
       accent={ACCENT}
       onEndGame={() => endGame(clearSession)}
       footer={
         <PrimaryButton
-          label="Lock vote"
+          label={t('insider.lockVote')}
           icon="lock"
           disabled={!selected}
           onPress={() => {
@@ -386,6 +393,7 @@ function VotingSelectPhase({ session }: { session: InsiderSession }) {
 }
 
 function ResultPhase({ session }: { session: InsiderSession }) {
+  const { t, language } = useT();
   const { rematch, clearSession } = useInsiderSession();
   const [deckError, setDeckError] = useState(false);
   const playVerdict = useSoundEffect(VERDICT_SOUND, SOUND_VOLUME.result);
@@ -409,31 +417,31 @@ function ResultPhase({ session }: { session: InsiderSession }) {
     };
   }, [caught, playLoss, playVerdict, playWin]);
 
-  const { title: headline, detail } = insiderResult(session);
+  const { title: headline, detail } = insiderResult(session, language);
 
   return (
     <SessionShell
-      eyebrow="Result"
+      eyebrow={t('insider.result')}
       stage="result"
       stages={STAGES}
       accent={caught ? color.success : ACCENT}
       footer={
-        <ResultActions gameId="insider" onPlayAgain={() => { if (!rematch()) setDeckError(true); }} onLeave={clearSession} replayHint="New word · next Master." />
+        <ResultActions gameId="insider" onPlayAgain={() => { if (!rematch()) setDeckError(true); }} onLeave={clearSession} replayHint={t('insider.replayHint')} />
       }
     >
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.stack}>
         <ResultHero scene={caught ? 'caught' : 'celebrate'} accent={ACCENT} title={headline} detail={detail} />
 
         <Surface accent={ACCENT} active contentStyle={styles.card}>
-          <Text style={[type.eyebrow, { color: ACCENT }]}>Insider</Text>
+          <Text style={[type.eyebrow, { color: ACCENT }]}>{t('insider.roleLabel')}</Text>
           <Text style={[type.titleMd, styles.primary]}>{insider}</Text>
-          <Text style={[type.eyebrow, { color: color.brandPrimary }]}>Word</Text>
+          <Text style={[type.eyebrow, { color: color.brandPrimary }]}>{t('insider.wordLabel')}</Text>
           <Text style={[type.titleMd, styles.primary, wordFont(session)]}>{insiderWordText(session)}</Text>
         </Surface>
 
         {summary.length > 0 ? (
           <Surface contentStyle={styles.card}>
-            <Text style={[type.eyebrow, styles.muted]}>Votes</Text>
+            <Text style={[type.eyebrow, styles.muted]}>{t('insider.votes')}</Text>
             {summary.map((row) => (
               <View key={row.name} style={styles.voteRow}>
                 <Text style={[type.label, styles.voteName]} numberOfLines={1}>
@@ -461,9 +469,9 @@ function ResultPhase({ session }: { session: InsiderSession }) {
         visible={deckError}
         moon="caught"
         accent={color.brandPrimary}
-        title="Could not rematch"
-        message="No words match these categories and levels."
-        confirmLabel="Got it"
+        title={t('insider.rematchError')}
+        message={t('insider.noWords')}
+        confirmLabel={t('common.gotIt')}
         confirmTone="honey"
         onConfirm={() => setDeckError(false)}
       />

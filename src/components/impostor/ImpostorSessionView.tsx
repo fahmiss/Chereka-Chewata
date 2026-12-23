@@ -11,6 +11,7 @@ import {
   getPlayerName,
   getRole,
   isImpostor,
+  privateReveal,
   voteSuspectOptions,
   voteSummary,
 } from '../../domain/impostor/machine';
@@ -240,7 +241,7 @@ function HandoffPhase({
       : session.voteIndex + 1;
   return (
     <SessionShell
-      eyebrow={kind === 'reveal' ? t('session.passPhone') : 'Private vote'}
+      eyebrow={kind === 'reveal' ? t('session.passPhone') : t('impostor.privateVote')}
       stage={kind === 'reveal' ? 'reveal' : 'vote'}
       onEndGame={() => endGame(clearSession)}
       footer={
@@ -270,14 +271,11 @@ function RevealPhase({ session }: { session: ImpostorSession }) {
   const playerId = currentRevealPlayerId(session);
   const name = playerId ? getPlayerName(session, playerId) : 'Player';
   const role = playerId ? getRole(session, playerId) : null;
+  const reveal = playerId ? privateReveal(session, playerId) : null;
   const categoryName = getCategoryName(session.word.category_id, session.contentLanguage);
   const secretWord = localizeText(session.contentLanguage, {
     en: session.word.word_en,
     am: session.word.word_am,
-  });
-  const secretHint = localizeText(session.contentLanguage, {
-    en: session.word.hint_en,
-    am: session.word.hint_am,
   });
   const secretFont =
     session.contentLanguage === 'en' ? undefined : { fontFamily: family.ethiopic.bold };
@@ -404,9 +402,7 @@ function RevealPhase({ session }: { session: ImpostorSession }) {
     >
       <PressableScale
         accessibilityRole="button"
-        accessibilityLabel={
-          unlocked ? 'Secret shown' : 'Hold to reveal your secret role'
-        }
+        accessibilityLabel={unlocked ? t('session.secretShown') : t('impostor.holdHint')}
         haptic="none"
         scaleTo={0.99}
         onPressIn={startHold}
@@ -513,11 +509,11 @@ function RevealPhase({ session }: { session: ImpostorSession }) {
                 impostor && uiFont ? { fontFamily: uiFont } : null,
               ]}
             >
-              {impostor
-                ? session.setup.showCategoryToImpostor
-                  ? t('impostor.category', { categoryName })
-                  : t('impostor.blendIn')
-                : secretHint}
+              {reveal?.showCategory
+                ? t('impostor.category', { categoryName })
+                : impostor
+                  ? t('impostor.blendIn')
+                  : null}
             </Text>
           </Animated.ScrollView>
         )}

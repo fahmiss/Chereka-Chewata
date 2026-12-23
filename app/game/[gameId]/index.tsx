@@ -7,7 +7,6 @@ import {
   ScrollView,
   StyleSheet,
   Text,
-  useWindowDimensions,
   View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -20,6 +19,8 @@ import { getGame, type GameCatalogEntry } from '../../../src/domain/games';
 import { getHowToPlay } from '../../../src/domain/howToPlay';
 import { useGameSetup } from '../../../src/domain/useGameSetup';
 import { useT } from '../../../src/i18n';
+import { localizedGame } from '../../../src/i18n/gameCatalog';
+import { useAppLayout } from '../../../src/theme/layout';
 import { useEnterAnimation } from '../../../src/theme/motion';
 import { alpha, color, mix, radius, space } from '../../../src/theme/tokens';
 import { family, type } from '../../../src/theme/typography';
@@ -55,40 +56,12 @@ export default function GameDetailsScreen() {
   }
 
   const steps = getHowToPlay(game.id, language);
-  const gameName = game.id === 'whos_the_liar'
-    ? t('liar.name')
-    : game.id === 'taboo'
-      ? t('taboo.name')
-      : game.id === 'most_likely'
-        ? t('mostLikely.name')
-      : game.name;
-  const tagline = game.id === 'impostor'
-    ? t('impostor.tagline')
-    : game.id === 'whos_the_liar'
-      ? t('liar.tagline')
-      : game.id === 'taboo'
-        ? t('taboo.tagline')
-        : game.id === 'most_likely'
-          ? t('mostLikely.tagline')
-      : game.tagline;
-  const playerCountLabel = game.id === 'impostor'
-    ? t('impostor.players')
-    : game.id === 'whos_the_liar'
-      ? t('liar.players')
-      : game.id === 'taboo'
-        ? t('taboo.players')
-        : game.id === 'most_likely'
-          ? t('mostLikely.players')
-      : game.playerCountLabel;
-  const sessionLengthLabel = game.id === 'impostor'
-    ? t('impostor.duration')
-    : game.id === 'whos_the_liar'
-      ? t('liar.duration')
-      : game.id === 'taboo'
-        ? t('taboo.duration')
-        : game.id === 'most_likely'
-          ? t('mostLikely.duration')
-      : game.sessionLengthLabel;
+  const {
+    name: gameName,
+    tagline,
+    playerCountLabel,
+    sessionLengthLabel,
+  } = localizedGame(game, t);
   const ground = mix(color.background, game.accent, 0.14);
   const returnToGames = () => {
     if (router.canGoBack()) {
@@ -108,7 +81,7 @@ export default function GameDetailsScreen() {
 
         <Animated.View style={[styles.intro, enter]}>
           <Text
-            style={[styles.title, (game.id === 'whos_the_liar' || game.id === 'taboo' || game.id === 'most_likely') && uiFont ? { fontFamily: uiFont } : null]}
+            style={[styles.title, uiFont ? { fontFamily: uiFont } : null]}
             accessibilityRole="header"
           >
             {gameName}
@@ -175,7 +148,7 @@ export default function GameDetailsScreen() {
       </ScrollView>
 
       <View style={[styles.back, { top: insets.top + space[2] }]}>
-        <IconButton name="arrowLeft" label="Back to games" onPress={returnToGames} />
+        <IconButton name="arrowLeft" label={t('game.backHome')} onPress={returnToGames} />
       </View>
 
       <View style={[styles.footer, { paddingBottom: insets.bottom + space[3] }]}>
@@ -198,7 +171,7 @@ export default function GameDetailsScreen() {
         ) : (
           <View style={styles.soonBox}>
             <Icon name="lock" size={20} color={color.textMuted} />
-            <Text style={[type.button, styles.soonLabel]}>Coming soon</Text>
+            <Text style={[type.button, styles.soonLabel]}>{t('game.comingSoon')}</Text>
           </View>
         )}
       </View>
@@ -212,7 +185,7 @@ export default function GameDetailsScreen() {
  * their mascot on a coloured halo.
  */
 function Hero({ game, ground }: { game: GameCatalogEntry; ground: string }) {
-  const { width } = useWindowDimensions();
+  const { contentWidth: width } = useAppLayout();
   const art = GAME_ART[game.id]?.wide ?? GAME_ART[game.id]?.half;
 
   return (

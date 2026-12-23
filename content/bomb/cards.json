@@ -1555,5 +1555,166 @@
     "category_id": "sports",
     "content_level": "family",
     "active": true
+  },
+  {
+    "id": "bomb_football_new_005",
+    "prompt_en": "Premier League clubs, past or present",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_006",
+    "prompt_en": "La Liga clubs, past or present",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_007",
+    "prompt_en": "Serie A clubs, past or present",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_008",
+    "prompt_en": "Bundesliga clubs, past or present",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_009",
+    "prompt_en": "Players who have played for Arsenal",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_010",
+    "prompt_en": "Players who have played for Manchester United",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_011",
+    "prompt_en": "Players who have played for Chelsea",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_012",
+    "prompt_en": "Players who have played for Liverpool",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_013",
+    "prompt_en": "Players who have played for Manchester City",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_014",
+    "prompt_en": "Players who have played for Barcelona",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_015",
+    "prompt_en": "Players who have played for Real Madrid",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_016",
+    "prompt_en": "Brazilian footballers",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_017",
+    "prompt_en": "French footballers",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_018",
+    "prompt_en": "Portuguese footballers",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_019",
+    "prompt_en": "Famous strikers",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_020",
+    "prompt_en": "Famous midfielders",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_021",
+    "prompt_en": "Famous centre-backs",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_022",
+    "prompt_en": "Famous left-backs",
+    "category_id": "football",
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_023",
+    "prompt_en": "Ballon d'Or winners",
+    "category_id": "football",
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_024",
+    "prompt_en": "Players who have won the FIFA World Cup",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_025",
+    "prompt_en": "Players who have played for both Chelsea and Arsenal",
+    "category_id": "football",
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_026",
+    "prompt_en": "Players who have played for both Barcelona and PSG",
+    "category_id": "football",
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "bomb_football_new_027",
+    "prompt_en": "Former Premier League managers",
+    "category_id": "football",
+    "content_level": "family",
+    "active": true
   }
 ]

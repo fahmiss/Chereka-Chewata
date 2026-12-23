@@ -4,11 +4,27 @@ Working tracker for what's shipped and what's next. Check items off as they land
 and add new ones at the top of **Open** as they come up. Keep entries specific
 enough to act on (file/area + why), not vague.
 
-_Last updated: 2026-11-01._
+_Last updated: 2026-12-23._
 
 ---
 
 ## Open
+
+### Large-screen layout (2026-12-23)
+
+- [x] Keep phone widths full-bleed; from 768px center a 720px column
+- [x] Size home, language, game-details heroes and Gimbar landscape play to that column
+- [ ] Optional later: wider iPad home grid, Gimbar laptop controls, PC-specific input
+
+### Football content and Quiz difficulty (2026-12-23)
+
+- [x] Expand recognizable football players across Impostor, Taboo, Man Negn, Insider, and Quiz
+- [x] Check existing decks for missing players and abbreviated-name duplicates
+- [x] Prioritize Premier League players, modern stars, football legends, and African stars
+- [x] Keep Gimbar to mimeable football mannerisms rather than inherited player names
+- [x] Audit Quiz difficulty across all categories, relative to each subject
+- [x] Review Quiz distractors, factual accuracy, and duplicate questions
+- [x] Expand Bomb with club, league, nationality, position, and career-history challenges that keep large answer pools
 
 ### Gameplay layout consistency (2026-11-01)
 
@@ -187,6 +203,16 @@ Icons + splash are branded. Skip EAS build profiles until a store submit is real
 ---
 
 ## Shipped
+
+### Complete non-card Amharic interface pass (2026-11-04)
+
+- Localized the remaining catalog, how-to, setup, session, result, dialog, and
+  shared interface copy for every playable game through the existing i18n
+  architecture.
+- Preserved all game mechanics and content decks; no file under `content/`
+  changed.
+- Added architecture mapping, terminology notes, gender-language flags, and
+  narrow-device review guidance in `docs/i18n-interface-completion.md`.
 
 ### Who's Most Likely To Amharic interface Batch 5 (2026-11-03)
 

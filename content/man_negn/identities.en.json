@@ -1,83 +1,2914 @@
 [
-  { "id": "mn_abebe_bikila", "name_en": "Abebe Bikila", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian athlete", "Olympic marathon champion", "Famous for racing barefoot"], "content_level": "family", "active": true },
-  { "id": "mn_haile", "name_en": "Haile Gebrselassie", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian runner", "Olympic champion", "Known for long-distance races"], "content_level": "family", "active": true },
-  { "id": "mn_tirunesh", "name_en": "Tirunesh Dibaba", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian runner", "Olympic champion", "Known for track and cross-country"], "content_level": "family", "active": true },
-  { "id": "mn_kenenisa", "name_en": "Kenenisa Bekele", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian runner", "Olympic champion", "Known for distance records"], "content_level": "family", "active": true },
-  { "id": "mn_mulatu", "name_en": "Mulatu Astatke", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian musician", "Plays vibraphone and percussion", "A pioneer of Ethio-jazz"], "content_level": "family", "active": true },
-  { "id": "mn_aster", "name_en": "Aster Aweke", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian singer", "Known for Amharic music", "Internationally celebrated performer"], "content_level": "family", "active": true },
-  { "id": "mn_liya", "name_en": "Liya Kebede", "category_id": "ethiopian_icons", "facts_en": ["Real person", "Ethiopian model and actor", "Humanitarian", "Worked internationally"], "content_level": "family", "active": true },
-  { "id": "mn_lucy", "name_en": "Lucy (Dinkinesh)", "category_id": "ethiopian_icons", "facts_en": ["Not alive today", "Ancient human ancestor fossil", "Found in Ethiopia", "About 3.2 million years old"], "content_level": "family", "active": true },
-  { "id": "mn_einstein", "name_en": "Albert Einstein", "category_id": "world_famous", "facts_en": ["Real person", "Scientist", "Known for relativity", "Famous wild hair"], "content_level": "family", "active": true },
-  { "id": "mn_curie", "name_en": "Marie Curie", "category_id": "world_famous", "facts_en": ["Real person", "Scientist", "Won two Nobel Prizes", "Studied radioactivity"], "content_level": "family", "active": true },
-  { "id": "mn_mandela", "name_en": "Nelson Mandela", "category_id": "world_famous", "facts_en": ["Real person", "South African leader", "Was a president", "Fought apartheid"], "content_level": "family", "active": true },
-  { "id": "mn_messi", "name_en": "Lionel Messi", "category_id": "world_famous", "facts_en": ["Real person", "Football player", "From Argentina", "Won the World Cup"], "content_level": "family", "active": true },
-  { "id": "mn_ronaldo", "name_en": "Cristiano Ronaldo", "category_id": "world_famous", "facts_en": ["Real person", "Football player", "From Portugal", "Famous number seven"], "content_level": "family", "active": true },
-  { "id": "mn_serena", "name_en": "Serena Williams", "category_id": "world_famous", "facts_en": ["Real person", "Tennis champion", "American athlete", "Has a famous tennis-playing sister"], "content_level": "family", "active": true },
-  { "id": "mn_bolt", "name_en": "Usain Bolt", "category_id": "world_famous", "facts_en": ["Real person", "Sprinter", "From Jamaica", "Known as one of the fastest people ever"], "content_level": "family", "active": true },
-  { "id": "mn_chaplin", "name_en": "Charlie Chaplin", "category_id": "world_famous", "facts_en": ["Real person", "Silent-film comedian", "Known for a small moustache and cane", "Actor and director"], "content_level": "family", "active": true },
-  { "id": "mn_sherlock", "name_en": "Sherlock Holmes", "category_id": "characters", "facts_en": ["Fictional character", "Detective", "Lives in London stories", "Known for observation and deduction"], "content_level": "family", "active": true },
-  { "id": "mn_cinderella", "name_en": "Cinderella", "category_id": "characters", "facts_en": ["Fairy-tale character", "Attends a royal ball", "Loses a glass slipper", "Has a fairy godmother"], "content_level": "family", "active": true },
-  { "id": "mn_dracula", "name_en": "Dracula", "category_id": "characters", "facts_en": ["Fictional character", "Vampire", "Associated with a castle", "Avoids sunlight"], "content_level": "family", "active": true },
-  { "id": "mn_robin_hood", "name_en": "Robin Hood", "category_id": "characters", "facts_en": ["Legendary character", "Archer", "Lives in a forest", "Takes from the rich to help the poor"], "content_level": "family", "active": true },
-  { "id": "mn_pinocchio", "name_en": "Pinocchio", "category_id": "characters", "facts_en": ["Fictional character", "Wooden puppet", "Wants to become a real boy", "Nose grows when lying"], "content_level": "family", "active": true },
-  { "id": "mn_aladdin", "name_en": "Aladdin", "category_id": "characters", "facts_en": ["Folk-tale character", "Finds a magic lamp", "Meets a genie", "Often shown traveling on a magic carpet"], "content_level": "family", "active": true },
-  { "id": "mn_lion", "name_en": "Lion", "category_id": "animals", "facts_en": ["Animal", "Wild cat", "Lives in groups called prides", "The male often has a mane"], "content_level": "family", "active": true },
-  { "id": "mn_goat", "name_en": "Goat", "category_id": "animals", "facts_en": ["Animal", "Often domesticated", "Has hooves", "Can climb steep ground"], "content_level": "family", "active": true },
-  { "id": "mn_giraffe", "name_en": "Giraffe", "category_id": "animals", "facts_en": ["Animal", "Very tall", "Has a long neck", "Has spotted fur"], "content_level": "family", "active": true },
-  { "id": "mn_octopus", "name_en": "Octopus", "category_id": "animals", "facts_en": ["Sea animal", "Has eight arms", "Can release ink", "Very intelligent"], "content_level": "family", "active": true },
-  { "id": "mn_penguin", "name_en": "Penguin", "category_id": "animals", "facts_en": ["Bird", "Cannot fly", "Excellent swimmer", "Often lives in cold regions"], "content_level": "family", "active": true },
-  { "id": "mn_camel", "name_en": "Camel", "category_id": "animals", "facts_en": ["Animal", "Has one or two humps", "Adapted to dry places", "Can travel long distances"], "content_level": "family", "active": true },
-  { "id": "mn_injera", "name_en": "Injera", "category_id": "things", "facts_en": ["Food", "Ethiopian staple", "Flat and spongy", "Often made from teff"], "content_level": "family", "active": true },
-  { "id": "mn_jebena", "name_en": "Jebena", "category_id": "things", "facts_en": ["Object", "Used to brew coffee", "Traditional Ethiopian and Eritrean pottery", "Has a round base and narrow neck"], "content_level": "family", "active": true },
-  { "id": "mn_phone", "name_en": "Smartphone", "category_id": "things", "facts_en": ["Object", "Fits in a hand", "Can make calls", "Has a touch screen"], "content_level": "family", "active": true },
-  { "id": "mn_umbrella", "name_en": "Umbrella", "category_id": "things", "facts_en": ["Object", "Opens above your head", "Used in rain or sun", "Usually has a handle"], "content_level": "family", "active": true },
-  { "id": "mn_saxophone", "name_en": "Saxophone", "category_id": "things", "facts_en": ["Musical instrument", "Usually made of brass", "Played by blowing through a mouthpiece", "Common in jazz"], "content_level": "family", "active": true },
-  { "id": "mn_airplane", "name_en": "Airplane", "category_id": "things", "facts_en": ["Vehicle", "Has wings", "Flies through the air", "Carries passengers or cargo"], "content_level": "family", "active": true },
-  { "id": "mn_addis", "name_en": "Addis Ababa", "category_id": "places", "facts_en": ["Place", "Capital city", "In Ethiopia", "Home of the African Union headquarters"], "content_level": "family", "active": true },
-  { "id": "mn_lalibela", "name_en": "Lalibela", "category_id": "places", "facts_en": ["Place", "In Ethiopia", "Known for rock-hewn churches", "Historic pilgrimage destination"], "content_level": "family", "active": true },
-  { "id": "mn_axum", "name_en": "Axum", "category_id": "places", "facts_en": ["Place", "In northern Ethiopia", "Ancient city", "Known for tall stone stelae"], "content_level": "family", "active": true },
-  { "id": "mn_everest", "name_en": "Mount Everest", "category_id": "places", "facts_en": ["Place", "Mountain", "Highest point above sea level", "In the Himalayas"], "content_level": "family", "active": true },
-  { "id": "mn_sahara", "name_en": "Sahara Desert", "category_id": "places", "facts_en": ["Place", "Very large desert", "In Africa", "Known for sand dunes and dry landscapes"], "content_level": "family", "active": true },
-  { "id": "mn_great_wall", "name_en": "Great Wall of China", "category_id": "places", "facts_en": ["Place and structure", "In China", "Built over many centuries", "Extremely long"], "content_level": "family", "active": true }
-,
-{"id":"mn_doro","name_en":"Doro wat","category_id":"things","facts_en":["Food","Ethiopian stew","Made with chicken","Often served with a boiled egg"],"content_level":"family","active":true},
-{"id":"mn_shiro","name_en":"Shiro","category_id":"things","facts_en":["Food","Ethiopian stew","Made with ground pulses","Often eaten with injera"],"content_level":"family","active":true},
-{"id":"mn_tibs","name_en":"Tibs","category_id":"things","facts_en":["Food","Ethiopian dish","Pieces of sautéed meat","Often cooked with onions and peppers"],"content_level":"family","active":true},
-{"id":"mn_kitfo","name_en":"Kitfo","category_id":"things","facts_en":["Food","Ethiopian dish","Finely minced beef","Seasoned with spiced butter and mitmita"],"content_level":"family","active":true},
-{"id":"mn_firfir","name_en":"Firfir","category_id":"things","facts_en":["Food","Ethiopian dish","Torn pieces of injera","Mixed with sauce or stew"],"content_level":"family","active":true},
-{"id":"mn_berbere","name_en":"Berbere","category_id":"things","facts_en":["Food ingredient","Ethiopian spice blend","Often red","Used in many spicy stews"],"content_level":"family","active":true},
-{"id":"mn_mitmita","name_en":"Mitmita","category_id":"things","facts_en":["Food ingredient","Hot Ethiopian spice blend","Contains chili","Often served with kitfo"],"content_level":"family","active":true},
-{"id":"mn_kolo","name_en":"Kolo","category_id":"things","facts_en":["Snack","Roasted grains","Often served during gatherings","Can include barley and peanuts"],"content_level":"family","active":true},
-{"id":"mn_popcorn","name_en":"Popcorn","category_id":"things","facts_en":["Food","Made from corn","Pops when heated","Often shared during a coffee ceremony"],"content_level":"family","active":true},
-{"id":"mn_coffee","name_en":"Coffee","category_id":"things","facts_en":["Drink","Brewed from roasted beans","Important in Ethiopian hospitality","Often served in small cups"],"content_level":"family","active":true},
-{"id":"mn_enset","name_en":"Enset","category_id":"things","facts_en":["Plant","Often called false banana","Important food crop in southern Ethiopia","Its processed material can be used to make kocho"],"content_level":"family","active":true},
-{"id":"mn_kocho","name_en":"Kocho","category_id":"things","facts_en":["Food","Made from fermented enset material","Associated with southern Ethiopia","Often cooked as a flatbread"],"content_level":"family","active":true},
-{"id":"mn_mesob","name_en":"Mesob","category_id":"things","facts_en":["Household object","Woven basket table","Often colorful","Used to serve food together"],"content_level":"family","active":true},
-{"id":"mn_mitad","name_en":"Mitad","category_id":"things","facts_en":["Cooking tool","Wide griddle","Used to bake injera","Can be heated by electricity or fire"],"content_level":"family","active":true},
-{"id":"mn_krar","name_en":"Krar","category_id":"things","facts_en":["Musical instrument","Ethiopian lyre","Has strings","Played by plucking or strumming"],"content_level":"family","active":true},
-{"id":"mn_masinko","name_en":"Masinko","category_id":"things","facts_en":["Musical instrument","Has one string","Played with a bow","Associated with Ethiopian music"],"content_level":"family","active":true},
-{"id":"mn_kebero","name_en":"Kebero","category_id":"things","facts_en":["Musical instrument","Ethiopian drum","Played with the hands","Has a skin-covered body"],"content_level":"family","active":true},
-{"id":"mn_washint","name_en":"Washint","category_id":"things","facts_en":["Musical instrument","Traditional Ethiopian flute","Played by blowing","Often made from wood or bamboo"],"content_level":"family","active":true},
-{"id":"mn_netela","name_en":"Netela","category_id":"things","facts_en":["Clothing","Light cotton shawl","Often white","May have a woven colored border"],"content_level":"family","active":true},
-{"id":"mn_gabi","name_en":"Gabi","category_id":"things","facts_en":["Clothing or covering","Thick woven cotton","Often white","Used for warmth"],"content_level":"family","active":true},
-{"id":"mn_rekebot","name_en":"Rekebot","category_id":"things","facts_en":["Household object","Used during a coffee ceremony","Small serving stand or cabinet","Holds coffee cups"],"content_level":"family","active":true},
-{"id":"mn_harar","name_en":"Harar","category_id":"places","facts_en":["Place","Historic city in Ethiopia","Known for its walled old town","Associated with mosques and shrines"],"content_level":"family","active":true},
-{"id":"mn_gondar","name_en":"Gondar","category_id":"places","facts_en":["Place","City in Ethiopia","Known for royal castles","Home of Fasil Ghebbi"],"content_level":"family","active":true},
-{"id":"mn_tana","name_en":"Lake Tana","category_id":"places","facts_en":["Place","Lake in Ethiopia","Source of the Blue Nile","Has islands with monasteries"],"content_level":"family","active":true},
-{"id":"mn_blue_nile","name_en":"Blue Nile","category_id":"places","facts_en":["Place","River","Starts at Lake Tana","Flows through Ethiopia and Sudan"],"content_level":"family","active":true},
-{"id":"mn_simien","name_en":"Simien Mountains","category_id":"places","facts_en":["Place","Highlands in Ethiopia","Known for dramatic cliffs","Home to Walia ibex"],"content_level":"family","active":true},
-{"id":"mn_danakil","name_en":"Danakil Depression","category_id":"places","facts_en":["Place","In the Afar region","Very hot lowland landscape","Known for salt flats and volcanic features"],"content_level":"family","active":true},
-{"id":"mn_ethiopia","name_en":"Ethiopia","category_id":"places","facts_en":["Place","Country in the Horn of Africa","Capital is Addis Ababa","Landlocked"],"content_level":"family","active":true},
-{"id":"mn_africa","name_en":"Africa","category_id":"places","facts_en":["Place","Continent","Ethiopia is part of it","Crossed by the equator"],"content_level":"family","active":true},
-{"id":"mn_gelada","name_en":"Gelada","category_id":"animals","facts_en":["Animal","Primate found in Ethiopian highlands","Has a red patch on its chest","Eats mostly grass"],"content_level":"family","active":true},
-{"id":"mn_walia","name_en":"Walia ibex","category_id":"animals","facts_en":["Animal","Wild goat","Found in the Simien Mountains","Known for large curved horns"],"content_level":"family","active":true},
-{"id":"mn_ethiopian_wolf","name_en":"Ethiopian wolf","category_id":"animals","facts_en":["Animal","Wild canid","Lives in Ethiopian highlands","Usually hunts small rodents"],"content_level":"family","active":true},
-{"id":"mn_hyena","name_en":"Spotted hyena","category_id":"animals","facts_en":["Animal","Wild mammal","Has a spotted coat","Known for calls that sound like laughing"],"content_level":"family","active":true},
-{"id":"mn_zebra","name_en":"Zebra","category_id":"animals","facts_en":["Animal","Related to horses","Has black and white stripes","Lives in Africa"],"content_level":"family","active":true},
-{"id":"mn_elephant","name_en":"Elephant","category_id":"animals","facts_en":["Animal","Large land mammal","Has a trunk","Has large ears"],"content_level":"family","active":true},
-{"id":"mn_crocodile","name_en":"Crocodile","category_id":"animals","facts_en":["Animal","Reptile","Often lives near water","Has a long jaw and scaly skin"],"content_level":"family","active":true},
-{"id":"mn_bee","name_en":"Honeybee","category_id":"animals","facts_en":["Animal","Insect","Helps pollinate flowers","Makes honey in a colony"],"content_level":"family","active":true},
-{"id":"mn_ostrich","name_en":"Ostrich","category_id":"animals","facts_en":["Animal","Large bird","Cannot fly","Runs fast on two legs"],"content_level":"family","active":true},
-{"id":"mn_marley","name_en":"Bob Marley","category_id":"world_famous","facts_en":["Real person","Jamaican musician","Known for reggae","Sang with the Wailers"],"content_level":"family","active":true}
-, { "id": "mn_sini", "name_en": "Sini", "category_id": "things", "facts_en": ["Household object", "Small coffee cup", "Used during buna", "Often has no handle"], "content_level": "family", "active": true }
+  {
+    "id": "mn_abebe_bikila",
+    "name_en": "Abebe Bikila",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian athlete",
+      "Olympic marathon champion",
+      "Famous for racing barefoot"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_haile",
+    "name_en": "Haile Gebrselassie",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian runner",
+      "Olympic champion",
+      "Known for long-distance races"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tirunesh",
+    "name_en": "Tirunesh Dibaba",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian runner",
+      "Olympic champion",
+      "Known for track and cross-country"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kenenisa",
+    "name_en": "Kenenisa Bekele",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian runner",
+      "Olympic champion",
+      "Known for distance records"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mulatu",
+    "name_en": "Mulatu Astatke",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian musician",
+      "Plays vibraphone and percussion",
+      "A pioneer of Ethio-jazz"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_aster",
+    "name_en": "Aster Aweke",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Known for Amharic music",
+      "Internationally celebrated performer"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_liya",
+    "name_en": "Liya Kebede",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian model and actor",
+      "Humanitarian",
+      "Worked internationally"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_lucy",
+    "name_en": "Lucy (Dinkinesh)",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Not alive today",
+      "Ancient human ancestor fossil",
+      "Found in Ethiopia",
+      "About 3.2 million years old"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_einstein",
+    "name_en": "Albert Einstein",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Scientist",
+      "Known for relativity",
+      "Famous wild hair"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_curie",
+    "name_en": "Marie Curie",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Scientist",
+      "Won two Nobel Prizes",
+      "Studied radioactivity"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mandela",
+    "name_en": "Nelson Mandela",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "South African leader",
+      "Was a president",
+      "Fought apartheid"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_messi",
+    "name_en": "Lionel Messi",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Football player",
+      "From Argentina",
+      "Won the World Cup"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ronaldo",
+    "name_en": "Cristiano Ronaldo",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Football player",
+      "From Portugal",
+      "Famous number seven"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_serena",
+    "name_en": "Serena Williams",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Tennis champion",
+      "American athlete",
+      "Has a famous tennis-playing sister"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_bolt",
+    "name_en": "Usain Bolt",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Sprinter",
+      "From Jamaica",
+      "Known as one of the fastest people ever"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_chaplin",
+    "name_en": "Charlie Chaplin",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Silent-film comedian",
+      "Known for a small moustache and cane",
+      "Actor and director"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sherlock",
+    "name_en": "Sherlock Holmes",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Detective",
+      "Lives in London stories",
+      "Known for observation and deduction"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_cinderella",
+    "name_en": "Cinderella",
+    "category_id": "characters",
+    "facts_en": [
+      "Fairy-tale character",
+      "Attends a royal ball",
+      "Loses a glass slipper",
+      "Has a fairy godmother"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_dracula",
+    "name_en": "Dracula",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Vampire",
+      "Associated with a castle",
+      "Avoids sunlight"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_robin_hood",
+    "name_en": "Robin Hood",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary character",
+      "Archer",
+      "Lives in a forest",
+      "Takes from the rich to help the poor"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_pinocchio",
+    "name_en": "Pinocchio",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Wooden puppet",
+      "Wants to become a real boy",
+      "Nose grows when lying"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_aladdin",
+    "name_en": "Aladdin",
+    "category_id": "characters",
+    "facts_en": [
+      "Folk-tale character",
+      "Finds a magic lamp",
+      "Meets a genie",
+      "Often shown traveling on a magic carpet"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_lion",
+    "name_en": "Lion",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Wild cat",
+      "Lives in groups called prides",
+      "The male often has a mane"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_goat",
+    "name_en": "Goat",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Often domesticated",
+      "Has hooves",
+      "Can climb steep ground"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_giraffe",
+    "name_en": "Giraffe",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Very tall",
+      "Has a long neck",
+      "Has spotted fur"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_octopus",
+    "name_en": "Octopus",
+    "category_id": "animals",
+    "facts_en": [
+      "Sea animal",
+      "Has eight arms",
+      "Can release ink",
+      "Very intelligent"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_penguin",
+    "name_en": "Penguin",
+    "category_id": "animals",
+    "facts_en": [
+      "Bird",
+      "Cannot fly",
+      "Excellent swimmer",
+      "Often lives in cold regions"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_camel",
+    "name_en": "Camel",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Has one or two humps",
+      "Adapted to dry places",
+      "Can travel long distances"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_injera",
+    "name_en": "Injera",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian staple",
+      "Flat and spongy",
+      "Often made from teff"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jebena",
+    "name_en": "Jebena",
+    "category_id": "things",
+    "facts_en": [
+      "Object",
+      "Used to brew coffee",
+      "Traditional Ethiopian and Eritrean pottery",
+      "Has a round base and narrow neck"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_phone",
+    "name_en": "Smartphone",
+    "category_id": "things",
+    "facts_en": [
+      "Object",
+      "Fits in a hand",
+      "Can make calls",
+      "Has a touch screen"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_umbrella",
+    "name_en": "Umbrella",
+    "category_id": "things",
+    "facts_en": [
+      "Object",
+      "Opens above your head",
+      "Used in rain or sun",
+      "Usually has a handle"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_saxophone",
+    "name_en": "Saxophone",
+    "category_id": "things",
+    "facts_en": [
+      "Musical instrument",
+      "Usually made of brass",
+      "Played by blowing through a mouthpiece",
+      "Common in jazz"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_airplane",
+    "name_en": "Airplane",
+    "category_id": "things",
+    "facts_en": [
+      "Vehicle",
+      "Has wings",
+      "Flies through the air",
+      "Carries passengers or cargo"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_addis",
+    "name_en": "Addis Ababa",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Capital city",
+      "In Ethiopia",
+      "Home of the African Union headquarters"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_lalibela",
+    "name_en": "Lalibela",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "In Ethiopia",
+      "Known for rock-hewn churches",
+      "Historic pilgrimage destination"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_axum",
+    "name_en": "Axum",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "In northern Ethiopia",
+      "Ancient city",
+      "Known for tall stone stelae"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_everest",
+    "name_en": "Mount Everest",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Mountain",
+      "Highest point above sea level",
+      "In the Himalayas"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sahara",
+    "name_en": "Sahara Desert",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Very large desert",
+      "In Africa",
+      "Known for sand dunes and dry landscapes"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_great_wall",
+    "name_en": "Great Wall of China",
+    "category_id": "places",
+    "facts_en": [
+      "Place and structure",
+      "In China",
+      "Built over many centuries",
+      "Extremely long"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_doro",
+    "name_en": "Doro wat",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian stew",
+      "Made with chicken",
+      "Often served with a boiled egg"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_shiro",
+    "name_en": "Shiro",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian stew",
+      "Made with ground pulses",
+      "Often eaten with injera"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tibs",
+    "name_en": "Tibs",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian dish",
+      "Pieces of sautéed meat",
+      "Often cooked with onions and peppers"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kitfo",
+    "name_en": "Kitfo",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian dish",
+      "Finely minced beef",
+      "Seasoned with spiced butter and mitmita"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_firfir",
+    "name_en": "Firfir",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Ethiopian dish",
+      "Torn pieces of injera",
+      "Mixed with sauce or stew"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_berbere",
+    "name_en": "Berbere",
+    "category_id": "things",
+    "facts_en": [
+      "Food ingredient",
+      "Ethiopian spice blend",
+      "Often red",
+      "Used in many spicy stews"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mitmita",
+    "name_en": "Mitmita",
+    "category_id": "things",
+    "facts_en": [
+      "Food ingredient",
+      "Hot Ethiopian spice blend",
+      "Contains chili",
+      "Often served with kitfo"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kolo",
+    "name_en": "Kolo",
+    "category_id": "things",
+    "facts_en": [
+      "Snack",
+      "Roasted grains",
+      "Often served during gatherings",
+      "Can include barley and peanuts"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_popcorn",
+    "name_en": "Popcorn",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Made from corn",
+      "Pops when heated",
+      "Often shared during a coffee ceremony"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_coffee",
+    "name_en": "Coffee",
+    "category_id": "things",
+    "facts_en": [
+      "Drink",
+      "Brewed from roasted beans",
+      "Important in Ethiopian hospitality",
+      "Often served in small cups"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_enset",
+    "name_en": "Enset",
+    "category_id": "things",
+    "facts_en": [
+      "Plant",
+      "Often called false banana",
+      "Important food crop in southern Ethiopia",
+      "Its processed material can be used to make kocho"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kocho",
+    "name_en": "Kocho",
+    "category_id": "things",
+    "facts_en": [
+      "Food",
+      "Made from fermented enset material",
+      "Associated with southern Ethiopia",
+      "Often cooked as a flatbread"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mesob",
+    "name_en": "Mesob",
+    "category_id": "things",
+    "facts_en": [
+      "Household object",
+      "Woven basket table",
+      "Often colorful",
+      "Used to serve food together"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mitad",
+    "name_en": "Mitad",
+    "category_id": "things",
+    "facts_en": [
+      "Cooking tool",
+      "Wide griddle",
+      "Used to bake injera",
+      "Can be heated by electricity or fire"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_krar",
+    "name_en": "Krar",
+    "category_id": "things",
+    "facts_en": [
+      "Musical instrument",
+      "Ethiopian lyre",
+      "Has strings",
+      "Played by plucking or strumming"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_masinko",
+    "name_en": "Masinko",
+    "category_id": "things",
+    "facts_en": [
+      "Musical instrument",
+      "Has one string",
+      "Played with a bow",
+      "Associated with Ethiopian music"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kebero",
+    "name_en": "Kebero",
+    "category_id": "things",
+    "facts_en": [
+      "Musical instrument",
+      "Ethiopian drum",
+      "Played with the hands",
+      "Has a skin-covered body"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_washint",
+    "name_en": "Washint",
+    "category_id": "things",
+    "facts_en": [
+      "Musical instrument",
+      "Traditional Ethiopian flute",
+      "Played by blowing",
+      "Often made from wood or bamboo"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_netela",
+    "name_en": "Netela",
+    "category_id": "things",
+    "facts_en": [
+      "Clothing",
+      "Light cotton shawl",
+      "Often white",
+      "May have a woven colored border"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gabi",
+    "name_en": "Gabi",
+    "category_id": "things",
+    "facts_en": [
+      "Clothing or covering",
+      "Thick woven cotton",
+      "Often white",
+      "Used for warmth"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_rekebot",
+    "name_en": "Rekebot",
+    "category_id": "things",
+    "facts_en": [
+      "Household object",
+      "Used during a coffee ceremony",
+      "Small serving stand or cabinet",
+      "Holds coffee cups"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_harar",
+    "name_en": "Harar",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Historic city in Ethiopia",
+      "Known for its walled old town",
+      "Associated with mosques and shrines"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gondar",
+    "name_en": "Gondar",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "City in Ethiopia",
+      "Known for royal castles",
+      "Home of Fasil Ghebbi"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tana",
+    "name_en": "Lake Tana",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Lake in Ethiopia",
+      "Source of the Blue Nile",
+      "Has islands with monasteries"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_blue_nile",
+    "name_en": "Blue Nile",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "River",
+      "Starts at Lake Tana",
+      "Flows through Ethiopia and Sudan"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_simien",
+    "name_en": "Simien Mountains",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Highlands in Ethiopia",
+      "Known for dramatic cliffs",
+      "Home to Walia ibex"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_danakil",
+    "name_en": "Danakil Depression",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "In the Afar region",
+      "Very hot lowland landscape",
+      "Known for salt flats and volcanic features"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ethiopia",
+    "name_en": "Ethiopia",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Country in the Horn of Africa",
+      "Capital is Addis Ababa",
+      "Landlocked"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_africa",
+    "name_en": "Africa",
+    "category_id": "places",
+    "facts_en": [
+      "Place",
+      "Continent",
+      "Ethiopia is part of it",
+      "Crossed by the equator"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gelada",
+    "name_en": "Gelada",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Primate found in Ethiopian highlands",
+      "Has a red patch on its chest",
+      "Eats mostly grass"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_walia",
+    "name_en": "Walia ibex",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Wild goat",
+      "Found in the Simien Mountains",
+      "Known for large curved horns"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ethiopian_wolf",
+    "name_en": "Ethiopian wolf",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Wild canid",
+      "Lives in Ethiopian highlands",
+      "Usually hunts small rodents"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_hyena",
+    "name_en": "Spotted hyena",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Wild mammal",
+      "Has a spotted coat",
+      "Known for calls that sound like laughing"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_zebra",
+    "name_en": "Zebra",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Related to horses",
+      "Has black and white stripes",
+      "Lives in Africa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_elephant",
+    "name_en": "Elephant",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Large land mammal",
+      "Has a trunk",
+      "Has large ears"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_crocodile",
+    "name_en": "Crocodile",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Reptile",
+      "Often lives near water",
+      "Has a long jaw and scaly skin"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_bee",
+    "name_en": "Honeybee",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Insect",
+      "Helps pollinate flowers",
+      "Makes honey in a colony"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ostrich",
+    "name_en": "Ostrich",
+    "category_id": "animals",
+    "facts_en": [
+      "Animal",
+      "Large bird",
+      "Cannot fly",
+      "Runs fast on two legs"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_marley",
+    "name_en": "Bob Marley",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Jamaican musician",
+      "Known for reggae",
+      "Sang with the Wailers"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sini",
+    "name_en": "Sini",
+    "category_id": "things",
+    "facts_en": [
+      "Household object",
+      "Small coffee cup",
+      "Used during buna",
+      "Often has no handle"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tilahun",
+    "name_en": "Tilahun Gessesse",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Known as “The Voice”",
+      "Famous for his tenor voice"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mahmoud",
+    "name_en": "Mahmoud Ahmed",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Known for a wide vocal range",
+      "Became famous in the 1970s"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_alemayehu_eshete",
+    "name_en": "Alemayehu Eshete",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Nicknamed the Abyssinian Elvis",
+      "Mixed Ethiopian music with soul and funk"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gigi",
+    "name_en": "Gigi",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Also known as Ejigayehu Shibabaw",
+      "Brought Ethiopian songs to international stages"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_teddy",
+    "name_en": "Teddy Afro",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer-songwriter",
+      "Birth name Tewodros Kassahun",
+      "Known for albums such as Yasteseryal"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_rophnan",
+    "name_en": "Rophnan",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian DJ and producer",
+      "Known for electronic music",
+      "Debut album Reflection"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_betty_g",
+    "name_en": "Betty G",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Sings in Amharic, English, and French",
+      "Debut album Manew Fitsum"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ali_birra",
+    "name_en": "Ali Birra",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Famous Oromo music icon",
+      "Sang in several Ethiopian languages"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_neway",
+    "name_en": "Neway Debebe",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Known for traditional-inspired songs",
+      "Worked with the Roha Band"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ephrem",
+    "name_en": "Ephrem Tamiru",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Known for romantic songs",
+      "Popular from the 1980s onward"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gossaye",
+    "name_en": "Gossaye Tesfaye",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Grew up in Addis Ababa",
+      "Rose through live club performances"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tsehaye",
+    "name_en": "Tsehaye Yohannes",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "Born in Addis Ababa",
+      "Known for the album Sakilegn"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_hamelmal",
+    "name_en": "Hamelmal Abate",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian singer",
+      "From the Harar region",
+      "Known for a powerful voice"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_derartu",
+    "name_en": "Derartu Tulu",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian runner",
+      "Olympic 10,000 m champion",
+      "First Black African woman to win Olympic gold"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_meseret_defar",
+    "name_en": "Meseret Defar",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian runner",
+      "Olympic 5,000 m champion",
+      "Won gold in 2004 and 2012"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_selassie",
+    "name_en": "Haile Selassie",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Emperor of Ethiopia",
+      "Reigned from 1930 to 1974",
+      "Born Tafari Makonnen"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_menelik",
+    "name_en": "Menelik II",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Emperor of Ethiopia",
+      "Led Ethiopian forces at Adwa",
+      "Founded Addis Ababa as the capital"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_taytu",
+    "name_en": "Taytu Betul",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Empress of Ethiopia",
+      "Wife of Menelik II",
+      "Helped establish Addis Ababa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tewodros",
+    "name_en": "Tewodros II",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Emperor of Ethiopia",
+      "Ruled in the 1850s and 1860s",
+      "Tried to reunify the empire"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_yohannes",
+    "name_en": "Yohannes IV",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Emperor of Ethiopia",
+      "Ruled in the 1870s and 1880s",
+      "Died at the Battle of Metema"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mahder",
+    "name_en": "Mahder Assefa",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Also a film producer",
+      "Started in entertainment as a dancer"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_selam_tesfaye",
+    "name_en": "Selam Tesfaye",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Born in Harar",
+      "Starred in the film Crumbs"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sayat",
+    "name_en": "Sayat Demissie",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress and singer",
+      "From Addis Ababa",
+      "Debuted in the film Sara"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mulualem",
+    "name_en": "Mulualem Tadesse",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Works in stage, film, and television",
+      "Known for the drama Eregnaye"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_girum",
+    "name_en": "Girum Ermias",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "Also a writer and director",
+      "From Addis Ababa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kalkidan",
+    "name_en": "Kalkidan Tibebu",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "From Addis Ababa",
+      "Won a best-actress film award"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_meseret_mebrate",
+    "name_en": "Meseret Mebrate",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "From Addis Ababa",
+      "Known for the TV dramas Gemena and Dana"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_amleset",
+    "name_en": "Amleset Muchie",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Also a filmmaker",
+      "Former model and TV personality"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_solomon_bogale",
+    "name_en": "Solomon Bogale",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "From Addis Ababa",
+      "Works in film, theatre, and television"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_abebe_balcha",
+    "name_en": "Abebe Balcha",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "Also a lawyer",
+      "Known for stage and television roles"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_theodros",
+    "name_en": "Theodros Teshome",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian filmmaker",
+      "Directs, writes, and acts",
+      "Helped revive Ethiopian cinema in the 2000s"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_etsehiwot",
+    "name_en": "Etsehiwot Abebe",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Also a model",
+      "Won a leading-actress film award"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_alemayehu_tadesse",
+    "name_en": "Alemayehu Tadesse",
+    "category_id": "ethiopian_icons",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "Also a playwright and director",
+      "Known for theatre work in Addis Ababa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mj",
+    "name_en": "Michael Jackson",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American singer",
+      "Known as the King of Pop",
+      "Famous for the moonwalk"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_beyonce",
+    "name_en": "Beyoncé",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American singer",
+      "Started in Destiny’s Child",
+      "Known for powerful live shows"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_taylor",
+    "name_en": "Taylor Swift",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American singer-songwriter",
+      "Known for storytelling songs",
+      "Has released albums in several genres"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_rihanna",
+    "name_en": "Rihanna",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Singer from Barbados",
+      "Also a fashion entrepreneur",
+      "Known for pop and R&B hits"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_adele",
+    "name_en": "Adele",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "British singer",
+      "Known for powerful ballads",
+      "Won multiple Grammy Awards"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_drake",
+    "name_en": "Drake",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Canadian rapper and singer",
+      "From Toronto",
+      "Started as a TV actor"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_eminem",
+    "name_en": "Eminem",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American rapper",
+      "From Detroit",
+      "Also known as Slim Shady"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ali",
+    "name_en": "Muhammad Ali",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American boxer",
+      "Olympic gold medalist",
+      "Known as “The Greatest”"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jordan",
+    "name_en": "Michael Jordan",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American basketball player",
+      "Played for the Chicago Bulls",
+      "Famous number 23"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kobe",
+    "name_en": "Kobe Bryant",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American basketball player",
+      "Played for the Los Angeles Lakers",
+      "Known for scoring and work ethic"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_lebron",
+    "name_en": "LeBron James",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American basketball player",
+      "From Akron, Ohio",
+      "Known as a versatile all-around star"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_pele",
+    "name_en": "Pelé",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Won three World Cups",
+      "Famous number 10"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_maradona",
+    "name_en": "Diego Maradona",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Argentine footballer",
+      "Won the 1986 World Cup",
+      "Famous for dazzling dribbling"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_neymar",
+    "name_en": "Neymar",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Known for skill and flair",
+      "Played for Brazil"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mbappe",
+    "name_en": "Kylian Mbappé",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "French footballer",
+      "Known for speed",
+      "Won the 2018 World Cup"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jackie",
+    "name_en": "Jackie Chan",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Martial artist and actor",
+      "From Hong Kong",
+      "Known for comedy action films"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_the_rock",
+    "name_en": "Dwayne Johnson",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Actor and former wrestler",
+      "Known as The Rock",
+      "Starred in many action films"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_cruise",
+    "name_en": "Tom Cruise",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American actor",
+      "Known for action films",
+      "Often performs his own stunts"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_dicaprio",
+    "name_en": "Leonardo DiCaprio",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American actor",
+      "Won an Academy Award",
+      "Known for dramatic film roles"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jolie",
+    "name_en": "Angelina Jolie",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American actor",
+      "Also a filmmaker",
+      "Known for humanitarian work"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_will_smith",
+    "name_en": "Will Smith",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American actor and rapper",
+      "Started in The Fresh Prince of Bel-Air",
+      "Starred in many blockbuster films"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_srk",
+    "name_en": "Shah Rukh Khan",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Indian actor",
+      "Star of Bollywood films",
+      "Known as King Khan"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jobs",
+    "name_en": "Steve Jobs",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American entrepreneur",
+      "Co-founded Apple",
+      "Known for the iPhone and Mac"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gates",
+    "name_en": "Bill Gates",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American entrepreneur",
+      "Co-founded Microsoft",
+      "Known for later philanthropy"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_musk",
+    "name_en": "Elon Musk",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Entrepreneur",
+      "Leads Tesla and SpaceX",
+      "Known for electric cars and rockets"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mrbeast",
+    "name_en": "MrBeast",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "YouTube creator",
+      "Real name Jimmy Donaldson",
+      "Known for large challenge videos"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ramsay",
+    "name_en": "Gordon Ramsay",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "British chef",
+      "Known for TV cooking shows",
+      "Famous for high kitchen standards"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_oprah",
+    "name_en": "Oprah Winfrey",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "American TV host",
+      "Known for The Oprah Winfrey Show",
+      "Also a media entrepreneur"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_superman",
+    "name_en": "Superman",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Comes from the planet Krypton",
+      "Has a secret identity as Clark Kent"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_batman",
+    "name_en": "Batman",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Protects Gotham City",
+      "Secret identity is Bruce Wayne"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_spiderman",
+    "name_en": "Spider-Man",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Bitten by a radioactive spider",
+      "Secret identity is Peter Parker"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ironman",
+    "name_en": "Iron Man",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Wears a powered metal suit",
+      "Secret identity is Tony Stark"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_hulk",
+    "name_en": "Hulk",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Turns green and very strong",
+      "Secret identity is Bruce Banner"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_cap",
+    "name_en": "Captain America",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Carries a round shield",
+      "Secret identity is Steve Rogers"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_thor",
+    "name_en": "Thor",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "God of thunder",
+      "Wields a hammer called Mjolnir"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_wonder",
+    "name_en": "Wonder Woman",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Superhero",
+      "Amazon warrior",
+      "Uses a golden lasso of truth"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_joker",
+    "name_en": "Joker",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Batman’s enemy",
+      "Known for a painted smile",
+      "Often wears purple and green"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_harry",
+    "name_en": "Harry Potter",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Young wizard",
+      "Has a lightning-shaped scar",
+      "Studies at Hogwarts"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_voldemort",
+    "name_en": "Voldemort",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Dark wizard",
+      "Enemy of Harry Potter",
+      "Also called He-Who-Must-Not-Be-Named"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_shrek",
+    "name_en": "Shrek",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Green ogre",
+      "Lives in a swamp",
+      "Friends with a talking donkey"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_simba",
+    "name_en": "Simba",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Lion cub",
+      "From The Lion King",
+      "Son of Mufasa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mickey",
+    "name_en": "Mickey Mouse",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Cartoon mouse",
+      "Disney mascot",
+      "Wears red shorts and yellow shoes"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tom",
+    "name_en": "Tom",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Cartoon cat",
+      "Always chasing Jerry",
+      "Often fails in funny ways"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jerry",
+    "name_en": "Jerry",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Cartoon mouse",
+      "Always escaping Tom",
+      "Small and clever"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_spongebob",
+    "name_en": "SpongeBob",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Yellow sea sponge",
+      "Lives in a pineapple",
+      "Works as a fry cook"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_scooby",
+    "name_en": "Scooby-Doo",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Talking Great Dane",
+      "Solves mysteries with friends",
+      "Loves Scooby Snacks"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mrbean",
+    "name_en": "Mr. Bean",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Silent comedy character",
+      "Played by Rowan Atkinson",
+      "Often causes clumsy trouble"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_barbie",
+    "name_en": "Barbie",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Fashion doll",
+      "Has many careers and outfits",
+      "Created by Mattel"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_elsa",
+    "name_en": "Elsa",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Queen with ice powers",
+      "From Frozen",
+      "Sister of Anna"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_naruto",
+    "name_en": "Naruto",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Ninja",
+      "Wants to become Hokage",
+      "Wears an orange outfit"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_goku",
+    "name_en": "Goku",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Martial artist",
+      "From Dragon Ball",
+      "Has spiky hair and a fighting spirit"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_pikachu",
+    "name_en": "Pikachu",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Yellow electric Pokémon",
+      "Partner of Ash",
+      "Says its own name"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sonic",
+    "name_en": "Sonic",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Blue hedgehog",
+      "Runs extremely fast",
+      "Collects golden rings"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mario",
+    "name_en": "Mario",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Video-game plumber",
+      "Wears a red cap",
+      "Brother of Luigi"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_wednesday",
+    "name_en": "Wednesday Addams",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Member of the Addams Family",
+      "Usually wears black",
+      "Known for a deadpan manner"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jack_sparrow",
+    "name_en": "Jack Sparrow",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Pirate captain",
+      "From Pirates of the Caribbean",
+      "Known for a swaggering walk"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_santa",
+    "name_en": "Santa Claus",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary character",
+      "Brings gifts at Christmas",
+      "Wears a red suit",
+      "Travels by sleigh"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_hercules",
+    "name_en": "Hercules",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary hero",
+      "Known for great strength",
+      "Faced twelve famous labors",
+      "Also called Heracles in Greek myth"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_zeus",
+    "name_en": "Zeus",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary god",
+      "King of the Greek gods",
+      "Rules from Mount Olympus",
+      "Associated with thunder and lightning"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_medusa",
+    "name_en": "Medusa",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary figure",
+      "Has snakes for hair",
+      "Her gaze can turn people to stone",
+      "From Greek mythology"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_arthur",
+    "name_en": "King Arthur",
+    "category_id": "characters",
+    "facts_en": [
+      "Legendary king",
+      "Ruled Camelot",
+      "Pulled a sword from a stone",
+      "Led the Knights of the Round Table"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_red",
+    "name_en": "Little Red Riding Hood",
+    "category_id": "characters",
+    "facts_en": [
+      "Fairy-tale character",
+      "Wears a red hood",
+      "Visits her grandmother",
+      "Meets a wolf in the woods"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_snow",
+    "name_en": "Snow White",
+    "category_id": "characters",
+    "facts_en": [
+      "Fairy-tale character",
+      "Lives with seven dwarfs",
+      "Eats a poisoned apple",
+      "Known for very fair skin"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_peter_pan",
+    "name_en": "Peter Pan",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Boy who never grows up",
+      "Lives in Neverland",
+      "Can fly"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_genie",
+    "name_en": "Genie",
+    "category_id": "characters",
+    "facts_en": [
+      "Fictional character",
+      "Lives in a magic lamp",
+      "Can grant wishes",
+      "Often shown as a large blue spirit"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_thierry_henry",
+    "name_en": "Thierry Henry",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "French footballer",
+      "Arsenal legend",
+      "Known as a clinical striker"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_wayne_rooney",
+    "name_en": "Wayne Rooney",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Manchester United legend",
+      "Record England goalscorer for years"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_didier_drogba",
+    "name_en": "Didier Drogba",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Ivorian footballer",
+      "Chelsea legend",
+      "Scored in the 2012 Champions League final"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_eden_hazard",
+    "name_en": "Eden Hazard",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Belgian footballer",
+      "Starred for Chelsea",
+      "Known for dribbling"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_steven_gerrard",
+    "name_en": "Steven Gerrard",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Liverpool captain",
+      "Famous long-range shots"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_frank_lampard",
+    "name_en": "Frank Lampard",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Chelsea legend",
+      "Midfielder who scored many goals"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_paul_scholes",
+    "name_en": "Paul Scholes",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Manchester United midfielder",
+      "Known for passing and long shots"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sergio_aguero",
+    "name_en": "Sergio Agüero",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Argentine footballer",
+      "Manchester City legend",
+      "Scored a famous title-winning goal"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_david_silva",
+    "name_en": "David Silva",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Spanish footballer",
+      "Manchester City playmaker",
+      "Won the World Cup with Spain"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ronaldo_nazario",
+    "name_en": "Ronaldo Nazário",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "World Cup winner",
+      "Famous number 9 striker"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kaka",
+    "name_en": "Kaká",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Won the Ballon d'Or",
+      "Starred for AC Milan"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_david_beckham",
+    "name_en": "David Beckham",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Famous free kicks",
+      "Played for Manchester United and Real Madrid"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_roberto_carlos",
+    "name_en": "Roberto Carlos",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Famous left-back",
+      "Known for powerful free kicks"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_andrea_pirlo",
+    "name_en": "Andrea Pirlo",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Italian footballer",
+      "Deep-lying playmaker",
+      "Won the 2006 World Cup"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_paolo_maldini",
+    "name_en": "Paolo Maldini",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Italian footballer",
+      "AC Milan legend",
+      "Famous defender"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gianluigi_buffon",
+    "name_en": "Gianluigi Buffon",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Italian goalkeeper",
+      "Juventus legend",
+      "Won the 2006 World Cup"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_samuel_etoo",
+    "name_en": "Samuel Eto'o",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Cameroonian footballer",
+      "Starred for Barcelona and Inter",
+      "African football icon"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_yaya_toure",
+    "name_en": "Yaya Touré",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Ivorian footballer",
+      "Manchester City midfielder",
+      "Also played for Barcelona"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_sadio_mane",
+    "name_en": "Sadio Mané",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Senegalese footballer",
+      "Liverpool winger",
+      "Won the Africa Cup of Nations"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_riyad_mahrez",
+    "name_en": "Riyad Mahrez",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Algerian footballer",
+      "Starred in Leicester's title win",
+      "Later played for Manchester City"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_john_obi_mikel",
+    "name_en": "John Obi Mikel",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Nigerian footballer",
+      "Chelsea midfielder",
+      "Won the Champions League"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_michael_essien",
+    "name_en": "Michael Essien",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Ghanaian footballer",
+      "Chelsea midfielder",
+      "Known for power and tackling"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_victor_osimhen",
+    "name_en": "Victor Osimhen",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Nigerian footballer",
+      "Napoli striker",
+      "Wore a protective mask"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_cole_palmer",
+    "name_en": "Cole Palmer",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Chelsea attacker",
+      "Known for a cold celebration"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_bruno_fernandes",
+    "name_en": "Bruno Fernandes",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Portuguese footballer",
+      "Manchester United captain",
+      "Creative midfielder"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_declan_rice",
+    "name_en": "Declan Rice",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Arsenal midfielder",
+      "Previously played for West Ham"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jamal_musiala",
+    "name_en": "Jamal Musiala",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "German footballer",
+      "Bayern Munich attacker",
+      "Known for close dribbling"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_florian_wirtz",
+    "name_en": "Florian Wirtz",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "German footballer",
+      "Creative attacker",
+      "Played for Bayer Leverkusen"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_phil_foden",
+    "name_en": "Phil Foden",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Manchester City academy star",
+      "Attacking midfielder"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_raphinha",
+    "name_en": "Raphinha",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Barcelona winger",
+      "Previously played for Leeds"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_martin_odegaard",
+    "name_en": "Martin Ødegaard",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Norwegian footballer",
+      "Arsenal captain",
+      "Creative midfielder"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mesut_ozil",
+    "name_en": "Mesut Özil",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "German footballer",
+      "Arsenal playmaker",
+      "Won the 2014 World Cup"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_luis_suarez",
+    "name_en": "Luis Suárez",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Uruguayan footballer",
+      "Starred for Liverpool and Barcelona",
+      "Prolific striker"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_alexis_sanchez",
+    "name_en": "Alexis Sánchez",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Chilean footballer",
+      "Played for Arsenal",
+      "Won Copa América with Chile"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_gareth_bale",
+    "name_en": "Gareth Bale",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Welsh footballer",
+      "Real Madrid winger",
+      "Famous for a golf celebration"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_mario_balotelli",
+    "name_en": "Mario Balotelli",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Italian footballer",
+      "Played for Manchester City",
+      "Known as a flashy striker"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ngolo_kante",
+    "name_en": "N'Golo Kanté",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "French footballer",
+      "Won the Premier League with Leicester",
+      "Tireless midfielder"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_marcelo",
+    "name_en": "Marcelo",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Real Madrid left-back",
+      "Known for attacking runs"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_pepe",
+    "name_en": "Pepe",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Portuguese defender",
+      "Real Madrid centre-back",
+      "Won the European Championship"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_peter_crouch",
+    "name_en": "Peter Crouch",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Very tall striker",
+      "Famous robot celebration"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_jamie_vardy",
+    "name_en": "Jamie Vardy",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "English footballer",
+      "Leicester City striker",
+      "Rose from non-league football"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_olivier_giroud",
+    "name_en": "Olivier Giroud",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "French footballer",
+      "World Cup winner",
+      "Known for spectacular goals"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_roberto_firmino",
+    "name_en": "Roberto Firmino",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Brazilian footballer",
+      "Liverpool forward",
+      "Known for clever link-up play"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_dimitri_payet",
+    "name_en": "Dimitri Payet",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "French footballer",
+      "West Ham playmaker",
+      "Known for free kicks"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_ricardo_quaresma",
+    "name_en": "Ricardo Quaresma",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Portuguese footballer",
+      "Known for the trivela",
+      "European Championship winner"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_adel_taarabt",
+    "name_en": "Adel Taarabt",
+    "category_id": "world_famous",
+    "facts_en": [
+      "Real person",
+      "Moroccan footballer",
+      "Starred for QPR",
+      "Known for flair and skills"
+    ],
+    "content_level": "family",
+    "active": true
+  }
 ]

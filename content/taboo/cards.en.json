@@ -9963,5 +9963,725 @@
     "tags": [
       "Ethiopian"
     ]
+  },
+  {
+    "id": "taboo_football_021",
+    "target_en": "Thierry Henry",
+    "forbidden_en": [
+      "Arsenal",
+      "France",
+      "Striker",
+      "Highbury",
+      "Barcelona"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_022",
+    "target_en": "Wayne Rooney",
+    "forbidden_en": [
+      "Manchester United",
+      "England",
+      "Striker",
+      "Everton",
+      "Number 10"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_023",
+    "target_en": "Didier Drogba",
+    "forbidden_en": [
+      "Chelsea",
+      "Ivory Coast",
+      "Striker",
+      "Champions League",
+      "Powerful"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_024",
+    "target_en": "Eden Hazard",
+    "forbidden_en": [
+      "Chelsea",
+      "Belgium",
+      "Winger",
+      "Real Madrid",
+      "Dribble"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_025",
+    "target_en": "Steven Gerrard",
+    "forbidden_en": [
+      "Liverpool",
+      "England",
+      "Captain",
+      "Midfielder",
+      "Anfield"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_026",
+    "target_en": "Frank Lampard",
+    "forbidden_en": [
+      "Chelsea",
+      "England",
+      "Midfielder",
+      "Goals",
+      "Captain"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_027",
+    "target_en": "Paul Scholes",
+    "forbidden_en": [
+      "Manchester United",
+      "England",
+      "Midfielder",
+      "Passing",
+      "Ginger"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_028",
+    "target_en": "Sergio Agüero",
+    "forbidden_en": [
+      "Manchester City",
+      "Argentina",
+      "Striker",
+      "Premier League",
+      "Goal"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_029",
+    "target_en": "David Silva",
+    "forbidden_en": [
+      "Manchester City",
+      "Spain",
+      "Playmaker",
+      "Midfielder",
+      "Premier League"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_030",
+    "target_en": "Ronaldo Nazário",
+    "forbidden_en": [
+      "Brazil",
+      "Striker",
+      "World Cup",
+      "Real Madrid",
+      "Inter"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_031",
+    "target_en": "Kaká",
+    "forbidden_en": [
+      "Brazil",
+      "Milan",
+      "Playmaker",
+      "Ballon",
+      "Real Madrid"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_032",
+    "target_en": "Pelé",
+    "forbidden_en": [
+      "Brazil",
+      "World Cup",
+      "Santos",
+      "Legend",
+      "Number 10"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_033",
+    "target_en": "Diego Maradona",
+    "forbidden_en": [
+      "Argentina",
+      "Napoli",
+      "World Cup",
+      "Dribble",
+      "Number 10"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_034",
+    "target_en": "David Beckham",
+    "forbidden_en": [
+      "England",
+      "Free kick",
+      "Manchester United",
+      "Real Madrid",
+      "Bend"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_035",
+    "target_en": "Roberto Carlos",
+    "forbidden_en": [
+      "Brazil",
+      "Left-back",
+      "Free kick",
+      "Real Madrid",
+      "Power"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_036",
+    "target_en": "Andrea Pirlo",
+    "forbidden_en": [
+      "Italy",
+      "Playmaker",
+      "Milan",
+      "Juventus",
+      "Free kick"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_037",
+    "target_en": "Paolo Maldini",
+    "forbidden_en": [
+      "Italy",
+      "Milan",
+      "Defender",
+      "Captain",
+      "Left-back"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_038",
+    "target_en": "Gianluigi Buffon",
+    "forbidden_en": [
+      "Italy",
+      "Goalkeeper",
+      "Juventus",
+      "Gloves",
+      "World Cup"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_039",
+    "target_en": "Samuel Eto'o",
+    "forbidden_en": [
+      "Cameroon",
+      "Barcelona",
+      "Striker",
+      "Inter",
+      "Africa"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_040",
+    "target_en": "Yaya Touré",
+    "forbidden_en": [
+      "Ivory Coast",
+      "Manchester City",
+      "Midfielder",
+      "Barcelona",
+      "Power"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_041",
+    "target_en": "Sadio Mané",
+    "forbidden_en": [
+      "Senegal",
+      "Liverpool",
+      "Winger",
+      "Africa Cup",
+      "Bayern"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_042",
+    "target_en": "Riyad Mahrez",
+    "forbidden_en": [
+      "Algeria",
+      "Leicester",
+      "Manchester City",
+      "Winger",
+      "Africa"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_043",
+    "target_en": "John Obi Mikel",
+    "forbidden_en": [
+      "Nigeria",
+      "Chelsea",
+      "Midfielder",
+      "Africa",
+      "Defensive"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_044",
+    "target_en": "Michael Essien",
+    "forbidden_en": [
+      "Ghana",
+      "Chelsea",
+      "Midfielder",
+      "Power",
+      "Africa"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_045",
+    "target_en": "Victor Osimhen",
+    "forbidden_en": [
+      "Nigeria",
+      "Napoli",
+      "Striker",
+      "Mask",
+      "Africa"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_046",
+    "target_en": "Cole Palmer",
+    "forbidden_en": [
+      "Chelsea",
+      "England",
+      "Attacker",
+      "Cold",
+      "Manchester City"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_047",
+    "target_en": "Bruno Fernandes",
+    "forbidden_en": [
+      "Manchester United",
+      "Portugal",
+      "Captain",
+      "Midfielder",
+      "Assists"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_048",
+    "target_en": "Declan Rice",
+    "forbidden_en": [
+      "Arsenal",
+      "England",
+      "Midfielder",
+      "West Ham",
+      "Tackle"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_049",
+    "target_en": "Jamal Musiala",
+    "forbidden_en": [
+      "Bayern",
+      "Germany",
+      "Attacker",
+      "Dribble",
+      "Munich"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_050",
+    "target_en": "Florian Wirtz",
+    "forbidden_en": [
+      "Germany",
+      "Playmaker",
+      "Leverkusen",
+      "Liverpool",
+      "Attacker"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_051",
+    "target_en": "Phil Foden",
+    "forbidden_en": [
+      "Manchester City",
+      "England",
+      "Midfielder",
+      "Academy",
+      "Premier League"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_052",
+    "target_en": "Raphinha",
+    "forbidden_en": [
+      "Brazil",
+      "Barcelona",
+      "Winger",
+      "Leeds",
+      "Left foot"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_053",
+    "target_en": "Martin Ødegaard",
+    "forbidden_en": [
+      "Arsenal",
+      "Norway",
+      "Captain",
+      "Midfielder",
+      "Real Madrid"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_054",
+    "target_en": "Mesut Özil",
+    "forbidden_en": [
+      "Arsenal",
+      "Germany",
+      "Playmaker",
+      "Assists",
+      "Real Madrid"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_055",
+    "target_en": "Luis Suárez",
+    "forbidden_en": [
+      "Uruguay",
+      "Liverpool",
+      "Barcelona",
+      "Striker",
+      "Goals"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_056",
+    "target_en": "Alexis Sánchez",
+    "forbidden_en": [
+      "Chile",
+      "Arsenal",
+      "Forward",
+      "Barcelona",
+      "Copa America"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_057",
+    "target_en": "Gareth Bale",
+    "forbidden_en": [
+      "Wales",
+      "Real Madrid",
+      "Tottenham",
+      "Winger",
+      "Golf"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_058",
+    "target_en": "Mario Balotelli",
+    "forbidden_en": [
+      "Italy",
+      "Striker",
+      "Manchester City",
+      "Milan",
+      "Temper"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_059",
+    "target_en": "N'Golo Kanté",
+    "forbidden_en": [
+      "France",
+      "Chelsea",
+      "Leicester",
+      "Midfielder",
+      "Tackle"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_060",
+    "target_en": "Marcelo",
+    "forbidden_en": [
+      "Brazil",
+      "Real Madrid",
+      "Left-back",
+      "Skills",
+      "Attacking"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_061",
+    "target_en": "Pepe",
+    "forbidden_en": [
+      "Portugal",
+      "Real Madrid",
+      "Defender",
+      "Centre-back",
+      "Tough"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_062",
+    "target_en": "Peter Crouch",
+    "forbidden_en": [
+      "England",
+      "Tall",
+      "Striker",
+      "Robot",
+      "Liverpool"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_063",
+    "target_en": "Jamie Vardy",
+    "forbidden_en": [
+      "Leicester",
+      "England",
+      "Striker",
+      "Premier League",
+      "Non-league"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_064",
+    "target_en": "Olivier Giroud",
+    "forbidden_en": [
+      "France",
+      "Arsenal",
+      "Chelsea",
+      "Striker",
+      "Bicycle"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "easy",
+    "active": true
+  },
+  {
+    "id": "taboo_football_065",
+    "target_en": "Roberto Firmino",
+    "forbidden_en": [
+      "Brazil",
+      "Liverpool",
+      "Forward",
+      "Pressing",
+      "No-look"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_066",
+    "target_en": "Dimitri Payet",
+    "forbidden_en": [
+      "France",
+      "West Ham",
+      "Marseille",
+      "Playmaker",
+      "Free kick"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_067",
+    "target_en": "Ricardo Quaresma",
+    "forbidden_en": [
+      "Portugal",
+      "Winger",
+      "Trivela",
+      "Porto",
+      "Besiktas"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
+  },
+  {
+    "id": "taboo_football_068",
+    "target_en": "Adel Taarabt",
+    "forbidden_en": [
+      "Morocco",
+      "QPR",
+      "Playmaker",
+      "Skills",
+      "Dribble"
+    ],
+    "category_id": "football",
+    "content_level": "family",
+    "difficulty": "medium",
+    "active": true
   }
 ]

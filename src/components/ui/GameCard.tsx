@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Animated, Image, StyleSheet, Text, View } from 'react-native';
 import type { GameCatalogEntry, GameId } from '../../domain/games';
 import { useT } from '../../i18n';
+import { localizedGame } from '../../i18n/gameCatalog';
 import { useEnterAnimation } from '../../theme/motion';
 import { alpha, color, glow, mix, overlay, radius, space } from '../../theme/tokens';
 import { family } from '../../theme/typography';
@@ -55,42 +56,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
   // the art is graded toward the same accent at export.
   const ground = mix(color.background, accent, 0.3 * tint);
   const locked = !game.playable;
-  const gameName = game.id === 'whos_the_liar'
-    ? t('liar.name')
-    : game.id === 'taboo'
-      ? t('taboo.name')
-      : game.id === 'most_likely'
-        ? t('mostLikely.name')
-      : game.name;
-  const tagline = game.id === 'impostor'
-    ? t('impostor.tagline')
-    : game.id === 'whos_the_liar'
-      ? t('liar.tagline')
-      : game.id === 'taboo'
-        ? t('taboo.tagline')
-        : game.id === 'most_likely'
-          ? t('mostLikely.tagline')
-      : game.tagline;
-  const playerCountLabel =
-    game.id === 'impostor'
-      ? t('impostor.players')
-      : game.id === 'whos_the_liar'
-        ? t('liar.players')
-        : game.id === 'taboo'
-          ? t('taboo.players')
-          : game.id === 'most_likely'
-            ? t('mostLikely.players')
-        : game.playerCountLabel;
-  const sessionLengthLabel =
-    game.id === 'impostor'
-      ? t('impostor.duration')
-      : game.id === 'whos_the_liar'
-        ? t('liar.duration')
-        : game.id === 'taboo'
-          ? t('taboo.duration')
-          : game.id === 'most_likely'
-            ? t('mostLikely.duration')
-        : game.sessionLengthLabel;
+  const { name: gameName, tagline, hook, playerCountLabel, sessionLengthLabel } = localizedGame(game, t);
 
   // Half cards have ~150pt for both chips; the icons already say "players"
   // and the tilde, so the short forms keep them on one row.
@@ -112,7 +78,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
           eyebrow,
           gameName,
           tagline,
-          locked ? 'Coming soon' : `${playerCountLabel}, ${sessionLengthLabel}`,
+          locked ? t('common.soon') : `${playerCountLabel}, ${sessionLengthLabel}`,
         ]
           .filter(Boolean)
           .join('. ')}
@@ -143,7 +109,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
               style={[
                 styles.title,
                 wide ? styles.wideTitle : styles.halfTitle,
-                (game.id === 'whos_the_liar' || game.id === 'taboo' || game.id === 'most_likely') && uiFont ? { fontFamily: uiFont } : null,
+                uiFont ? { fontFamily: uiFont } : null,
               ]}
               numberOfLines={2}
               adjustsFontSizeToFit
@@ -153,7 +119,7 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
             </Text>
             {wide ? (
               <Text style={[styles.hook, styles.wideHook]} numberOfLines={2}>
-                {game.hook}
+                {hook}
               </Text>
             ) : null}
           </View>
@@ -161,12 +127,12 @@ export function GameCard({ game, variant, eyebrow, index = 0, onPress }: Props) 
           <View style={styles.bottomBlock}>
             {!wide ? (
               <Text style={[styles.hook, styles.halfHook]} numberOfLines={1}>
-                {game.hook}
+                {hook}
               </Text>
             ) : null}
             <View style={styles.chips}>
             {locked ? (
-              <StatChip icon="lock" label="Soon" />
+              <StatChip icon="lock" label={t('common.soon')} />
             ) : (
               <>
                 <StatChip icon="users" label={players} />
