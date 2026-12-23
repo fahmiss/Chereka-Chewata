@@ -13,6 +13,7 @@ import { SetupScreen } from '../ui/SetupScreen';
 import { Surface } from '../ui/Surface';
 import { useT } from '../../i18n';
 import { useOfflinePlay } from '../../offline/useOfflinePlay';
+import { usesPreviewLook } from '../../theme/previewLook';
 
 export type QuickLink = {
   icon: IconName;
@@ -64,6 +65,7 @@ export function QuickSetup({
 }: Props) {
   const { t } = useT();
   const { gameId } = useLocalSearchParams<{ gameId: string }>();
+  const quiet = usesPreviewLook(String(gameId ?? ''));
   const { blocked, setBlocked, guard } = useOfflinePlay(String(gameId ?? ''));
   const [seenExample, setSeenExample] = useState(false);
   const [exampleOpen, setExampleOpen] = useState(false);
@@ -91,15 +93,27 @@ export function QuickSetup({
       primaryDisabled={!canStart}
       footerNote={footerNote}
       onPrimary={start}
+      quiet={quiet}
     >
-      <Surface contentStyle={styles.links}>
-        {links.map((link, index) => (
-          <View key={link.title}>
-            {index > 0 ? <QuickDivider /> : null}
-            <QuickLinkRow link={link} accent={accent} />
-          </View>
-        ))}
-      </Surface>
+      {quiet ? (
+        <View style={styles.quietLinks}>
+          {links.map((link, index) => (
+            <View key={link.title}>
+              {index > 0 ? <QuickDivider quiet /> : null}
+              <QuickLinkRow link={link} accent={accent} quiet />
+            </View>
+          ))}
+        </View>
+      ) : (
+        <Surface contentStyle={styles.links}>
+          {links.map((link, index) => (
+            <View key={link.title}>
+              {index > 0 ? <QuickDivider /> : null}
+              <QuickLinkRow link={link} accent={accent} />
+            </View>
+          ))}
+        </Surface>
+      )}
 
       {controls}
       {example ? <SecondaryButton label={t('setup.practice')} icon="book" onPress={() => { setStartAfterExample(false); setExampleOpen(true); }} /> : null}
@@ -111,9 +125,15 @@ export function QuickSetup({
       }} /> : null}
 
       {more ? (
-        <Surface contentStyle={styles.links}>
-          <QuickLinkRow link={more} accent={accent} />
-        </Surface>
+        quiet ? (
+          <View style={styles.quietLinks}>
+            <QuickLinkRow link={more} accent={accent} quiet />
+          </View>
+        ) : (
+          <Surface contentStyle={styles.links}>
+            <QuickLinkRow link={more} accent={accent} />
+          </Surface>
+        )
       ) : null}
 
       <Dialog
@@ -139,7 +159,15 @@ export function QuickSetup({
   );
 }
 
-function QuickLinkRow({ link, accent }: { link: QuickLink; accent: string }) {
+function QuickLinkRow({
+  link,
+  accent,
+  quiet = false,
+}: {
+  link: QuickLink;
+  accent: string;
+  quiet?: boolean;
+}) {
   return (
     <PressableScale
       accessibilityRole="button"
@@ -147,11 +175,15 @@ function QuickLinkRow({ link, accent }: { link: QuickLink; accent: string }) {
       onPress={() => router.push(link.href)}
       haptic="selection"
       scaleTo={0.985}
-      style={styles.link}
+      style={quiet ? styles.quietLink : styles.link}
     >
-      <View style={[styles.linkIcon, { backgroundColor: alpha(accent, 0.12) }]}>
-        <Icon name={link.icon} size={20} color={accent} />
-      </View>
+      {quiet ? (
+        <Icon name={link.icon} size={20} color={color.textPrimary} />
+      ) : (
+        <View style={[styles.linkIcon, { backgroundColor: alpha(accent, 0.12) }]}>
+          <Icon name={link.icon} size={20} color={accent} />
+        </View>
+      )}
       <View style={styles.linkCopy}>
         <Text style={[type.bodyStrong, styles.linkTitle]}>{link.title}</Text>
         <Text style={[type.body, styles.linkValue]} numberOfLines={1}>
@@ -168,6 +200,9 @@ function QuickLinkRow({ link, accent }: { link: QuickLink; accent: string }) {
 
 /** Card wrapping the inline controls for a game. */
 export function QuickControls({ children }: { children: ReactNode }) {
+  const { gameId } = useLocalSearchParams<{ gameId: string }>();
+  const quiet = usesPreviewLook(String(gameId ?? ''));
+  if (quiet) return <View style={styles.quietControls}>{children}</View>;
   return <Surface contentStyle={styles.controls}>{children}</Surface>;
 }
 
@@ -199,17 +234,32 @@ export function QuickControlBlock({
   );
 }
 
-export function QuickDivider() {
-  return <View style={styles.divider} />;
+export function QuickDivider({ quiet }: { quiet?: boolean }) {
+  const { gameId } = useLocalSearchParams<{ gameId: string }>();
+  const preview = quiet ?? usesPreviewLook(String(gameId ?? ''));
+  return <View style={preview ? styles.quietDivider : styles.divider} />;
 }
 
 const styles = StyleSheet.create({
   links: {
     paddingVertical: space[1],
   },
+  quietLinks: {
+    paddingVertical: space[1],
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: color.borderSubtle,
+  },
   link: {
     minHeight: 76,
     paddingHorizontal: space[4],
+    paddingVertical: space[3],
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space[3],
+  },
+  quietLink: {
+    minHeight: 76,
     paddingVertical: space[3],
     flexDirection: 'row',
     alignItems: 'center',
@@ -240,9 +290,20 @@ const styles = StyleSheet.create({
     marginHorizontal: space[4],
     backgroundColor: color.borderSubtle,
   },
+  quietDivider: {
+    height: 1,
+    backgroundColor: color.borderSubtle,
+  },
   controls: {
     padding: space[4],
     gap: space[4],
+  },
+  quietControls: {
+    paddingVertical: space[2],
+    gap: space[4],
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: color.borderSubtle,
   },
   block: {
     gap: space[3],

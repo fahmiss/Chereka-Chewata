@@ -18,7 +18,7 @@ import { loadLastPlayedGame } from '../src/storage/lastPlayedGame';
 import { loadLastPlayerGroup } from '../src/storage/players';
 import { useAppLayout } from '../src/theme/layout';
 import { useEnterAnimation } from '../src/theme/motion';
-import { alpha, color, mix, overlay, radius, space } from '../src/theme/tokens';
+import { alpha, color, overlay, radius, space } from '../src/theme/tokens';
 import { family } from '../src/theme/typography';
 
 const GUTTER = space[4];
@@ -182,10 +182,7 @@ export default function HomeScreen() {
           )}
 
           <View style={styles.sectionHead}>
-            <Text style={[styles.sectionLabel, font]}>
-              {t('home.allGames')} · {GAMES.length}
-            </Text>
-            <View style={styles.rule} />
+            <Text style={[styles.sectionLabel, font]}>{t('home.allGames')}</Text>
           </View>
 
           {rows.map((row) =>
@@ -244,8 +241,7 @@ function FeatureRow({ game, eyebrow, icon, actionLabel, onPress }: FeatureRowPro
       style={[
         styles.feature,
         {
-          // Warm surface with a touch of the game colour — not a grey slab.
-          backgroundColor: mix(color.surface, accent, 0.14),
+          backgroundColor: color.surface,
           borderColor: overlay.hairline,
         },
       ]}
@@ -397,10 +393,8 @@ const styles = StyleSheet.create({
   },
   featureEyebrow: {
     fontFamily: family.grotesque.semibold,
-    fontSize: 11,
-    lineHeight: 14,
-    letterSpacing: 1.8,
-    textTransform: 'uppercase',
+    fontSize: 13,
+    lineHeight: 18,
   },
   featureTitle: {
     color: color.textPrimary,
@@ -444,17 +438,10 @@ const styles = StyleSheet.create({
     marginBottom: space[1],
   },
   sectionLabel: {
-    color: color.textSecondary,
-    fontFamily: family.grotesque.semibold,
-    fontSize: 12,
-    lineHeight: 16,
-    letterSpacing: 2,
-    textTransform: 'uppercase',
-  },
-  rule: {
-    flex: 1,
-    height: 1,
-    backgroundColor: overlay.hairline,
+    color: color.textPrimary,
+    fontFamily: family.grotesque.bold,
+    fontSize: 20,
+    lineHeight: 26,
   },
   row: {
     flexDirection: 'row',

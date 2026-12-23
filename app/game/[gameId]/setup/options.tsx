@@ -8,10 +8,26 @@ import { getGame } from '../../../../src/domain/games';
 import { useSetup } from '../../../../src/domain/impostor/SetupContext';
 import { useTabooSetup } from '../../../../src/domain/taboo/SetupContext';
 import { color, overlay, space } from '../../../../src/theme/tokens';
-import { type } from '../../../../src/theme/typography';
+import { family, type } from '../../../../src/theme/typography';
 import { useT } from '../../../../src/i18n';
 
-function Group({ label, children }: { label: string; children: ReactNode }) {
+function Group({
+  label,
+  children,
+  quiet = false,
+}: {
+  label: string;
+  children: ReactNode;
+  quiet?: boolean;
+}) {
+  if (quiet) {
+    return (
+      <View style={styles.quietGroup}>
+        <Text style={styles.quietGroupLabel}>{label}</Text>
+        {children}
+      </View>
+    );
+  }
   return (
     <Surface contentStyle={styles.group}>
       <Text style={[type.eyebrow, styles.groupLabel]}>{label}</Text>
@@ -53,10 +69,11 @@ function ImpostorOptions({ accent }: { accent: string }) {
       title={t('setup.advanced')}
       subtitle={t('setup.impostorAdvanced')}
       accent={accent}
+      quiet
       primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
     >
-      <Group label={t('setup.voting')}>
+      <Group label={t('setup.voting')} quiet>
         <Segmented<'group' | 'private'>
           accent={accent}
           value={setup.votingMode}
@@ -75,7 +92,7 @@ function ImpostorOptions({ accent }: { accent: string }) {
         />
       </Group>
 
-      <Group label={t('setup.round')}>
+      <Group label={t('setup.round')} quiet>
         <Toggle
           accent={accent}
           label={t('setup.randomStarter')}
@@ -122,6 +139,19 @@ const styles = StyleSheet.create({
   },
   groupLabel: {
     color: color.textMuted,
+  },
+  quietGroup: {
+    gap: space[4],
+    paddingVertical: space[2],
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: color.borderSubtle,
+  },
+  quietGroupLabel: {
+    color: color.textSecondary,
+    fontFamily: family.grotesque.semibold,
+    fontSize: 14,
+    lineHeight: 18,
   },
   note: {
     flexDirection: 'row',

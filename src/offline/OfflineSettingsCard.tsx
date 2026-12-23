@@ -5,11 +5,10 @@ import { Icon } from '../components/ui/Icon';
 import { PressableScale } from '../components/ui/PressableScale';
 import { PrimaryButton } from '../components/ui/PrimaryButton';
 import { SecondaryButton } from '../components/ui/SecondaryButton';
-import { Surface } from '../components/ui/Surface';
 import { GAMES } from '../domain/games';
 import { useT } from '../i18n';
 import { localizedGame } from '../i18n/gameCatalog';
-import { color, overlay, radius, space } from '../theme/tokens';
+import { color, radius, space } from '../theme/tokens';
 import { type } from '../theme/typography';
 import { formatMegabytes } from './format';
 import { useOffline } from './OfflineContext';
@@ -25,13 +24,13 @@ export function OfflineSettingsCard() {
 
   if (!status) {
     return (
-      <Surface contentStyle={styles.card}>
+      <View style={styles.card}>
         <Header
           title={t('offline.eyebrow')}
           subtitle={t('offline.checking')}
           font={font}
         />
-      </Surface>
+      </View>
     );
   }
 
@@ -52,7 +51,7 @@ export function OfflineSettingsCard() {
 
   if (status.nativeBundled) {
     return (
-      <Surface contentStyle={styles.card}>
+      <View style={styles.card}>
         <Header
           title={t('offline.eyebrow')}
           subtitle={t('offline.title')}
@@ -60,7 +59,7 @@ export function OfflineSettingsCard() {
           meta={meta}
           font={font}
         />
-      </Surface>
+      </View>
     );
   }
 
@@ -68,7 +67,7 @@ export function OfflineSettingsCard() {
     progress && progress.total > 0 ? Math.round((progress.completed / progress.total) * 100) : 0;
 
   return (
-    <Surface contentStyle={styles.card}>
+    <View style={styles.card}>
       <PressableScale
         accessibilityRole="button"
         accessibilityLabel={`${t('offline.eyebrow')}. ${t('offline.title')}. ${meta}`}
@@ -242,7 +241,7 @@ export function OfflineSettingsCard() {
           />
         </View>
       ) : null}
-    </Surface>
+    </View>
   );
 }
 
@@ -263,9 +262,7 @@ function Header({
 }) {
   return (
     <View style={styles.header}>
-      <View style={styles.iconWrap}>
-        <Icon name="download" size={18} color={color.brandPrimary} />
-      </View>
+      <Icon name="download" size={20} color={color.textPrimary} />
       <View style={styles.copy}>
         <View style={styles.titleRow}>
           <Text style={[type.bodyStrong, styles.title, font]}>{title}</Text>
@@ -290,21 +287,13 @@ function Header({
 
 const styles = StyleSheet.create({
   card: {
-    padding: space[4],
-    gap: space[4],
+    paddingVertical: space[2],
+    gap: space[3],
   },
   header: {
     flexDirection: 'row',
     alignItems: 'flex-start',
     gap: space[3],
-  },
-  iconWrap: {
-    width: 36,
-    height: 36,
-    borderRadius: radius.small,
-    backgroundColor: overlay.glassStrong,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   copy: {
     flex: 1,

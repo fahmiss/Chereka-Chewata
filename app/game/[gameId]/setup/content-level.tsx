@@ -18,6 +18,7 @@ import type { ContentLevel } from '../../../../src/domain/impostor/types';
 import { useEnterAnimation } from '../../../../src/theme/motion';
 import { color, space } from '../../../../src/theme/tokens';
 import { useT } from '../../../../src/i18n';
+import { usesPreviewLook } from '../../../../src/theme/previewLook';
 
 const LEVELS: {
   id: ContentLevel;
@@ -127,6 +128,7 @@ export default function ContentLevelScreen() {
           : t('setup.contentIntroSoon')
       }
       accent={accent}
+      quiet={usesPreviewLook(gameId)}
       primaryLabel={t('setup.done')}
       primaryDisabled={!validation.contentOk || !validation.spicyOk || selectedCount === 0}
       footerNote={

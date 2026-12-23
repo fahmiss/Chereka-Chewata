@@ -28,6 +28,8 @@ type Props = {
   accent?: string;
   /** Brush lettering for the title — used when the title is the game's name. */
   brushTitle?: boolean;
+  /** Preview look: quieter labels, no tracked caps. */
+  quiet?: boolean;
 };
 
 /**
@@ -47,6 +49,7 @@ export function SetupScreen({
   footerNote,
   accent = color.gameImpostor,
   brushTitle,
+  quiet = false,
 }: Props) {
   const { t, uiFont } = useT();
   return (
@@ -58,7 +61,9 @@ export function SetupScreen({
             <View style={styles.navRow}>
               <IconButton name="arrowLeft" label={t('setup.back')} onPress={() => router.back()} />
               <View style={styles.stepMeta}>
-                <Text style={[type.eyebrow, { color: accent }]}>{stepLabel}</Text>
+                <Text style={quiet ? [styles.quietLabel, uiFont ? { fontFamily: uiFont } : null] : [type.eyebrow, { color: accent }]}>
+                  {stepLabel}
+                </Text>
                 {step ? (
                   <Text style={[type.numeric, styles.stepCount]}>
                     {String(step).padStart(2, '0')}/{String(totalSteps).padStart(2, '0')}
@@ -135,6 +140,12 @@ const styles = StyleSheet.create({
   },
   stepCount: {
     color: color.textMuted,
+  },
+  quietLabel: {
+    color: color.textSecondary,
+    fontFamily: family.grotesque.semibold,
+    fontSize: 14,
+    lineHeight: 18,
   },
   heading: {
     gap: space[2],

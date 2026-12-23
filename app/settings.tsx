@@ -12,7 +12,6 @@ import { Screen } from '../src/components/ui/Screen';
 import { PageHeader } from '../src/components/ui/PageHeader';
 import { PressableScale } from '../src/components/ui/PressableScale';
 import { Segmented, Toggle } from '../src/components/ui/Selectable';
-import { Surface } from '../src/components/ui/Surface';
 import { useSettings } from '../src/domain/settings/SettingsContext';
 import type { InterfaceLanguage } from '../src/domain/settings/types';
 import { useT } from '../src/i18n';
@@ -46,7 +45,7 @@ export default function SettingsScreen() {
         <PageHeader title={t('settings.title')} />
 
         {featureFlags.languageSelection ? (
-          <Surface contentStyle={styles.card}>
+          <View style={styles.group}>
             <View style={styles.heading}>
               <Icon name="globe" size={20} color={color.textPrimary} />
               <View style={styles.headingCopy}>
@@ -70,14 +69,15 @@ export default function SettingsScreen() {
                 { value: 'am', label: t('language.amharic') },
               ]}
             />
-          </Surface>
+          </View>
         ) : null}
 
-        <SettingsHomeInstall />
+        <View style={styles.group}>
+          <SettingsHomeInstall />
+          <OfflineSettingsCard />
+        </View>
 
-        <OfflineSettingsCard />
-
-        <Surface contentStyle={styles.stack}>
+        <View style={styles.group}>
           <Toggle
             icon="volume"
             label={t('settings.soundEffects')}
@@ -91,9 +91,9 @@ export default function SettingsScreen() {
             value={settings.vibrationEnabled}
             onPress={() => setVibrationEnabled(!settings.vibrationEnabled)}
           />
-        </Surface>
+        </View>
 
-        <Surface contentStyle={styles.stack}>
+        <View style={styles.group}>
           <NavRow
             icon="refresh"
             title={t('settings.resetLabel')}
@@ -101,9 +101,9 @@ export default function SettingsScreen() {
             font={font}
             onPress={() => setResetVisible(true)}
           />
-        </Surface>
+        </View>
 
-        <Surface contentStyle={styles.stack}>
+        <View style={styles.group}>
           <NavRow
             icon="pencil"
             title={t('settings.sendFeedback')}
@@ -131,9 +131,9 @@ export default function SettingsScreen() {
               void setConsent(next).then(() => onConsentChanged(next === 'accepted'));
             }}
           />
-        </Surface>
+        </View>
 
-        <Surface contentStyle={styles.stack}>
+        <View style={styles.group}>
           <NavRow
             icon="shield"
             title={t('settings.privacyPolicy')}
@@ -147,7 +147,7 @@ export default function SettingsScreen() {
             font={font}
             onPress={() => setTermsVisible(true)}
           />
-        </Surface>
+        </View>
 
         <View style={styles.brand}>
           <Image
@@ -267,16 +267,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: space[4],
     paddingTop: space[2],
     paddingBottom: space[10],
-    gap: space[4],
+    gap: space[5],
   },
-  card: {
-    padding: space[4],
-    gap: space[4],
-  },
-  stack: {
-    paddingHorizontal: space[4],
-    paddingVertical: space[3],
+  group: {
     gap: space[2],
+    paddingBottom: space[2],
+    borderBottomWidth: 1,
+    borderBottomColor: overlay.hairline,
   },
   heading: {
     flexDirection: 'row',

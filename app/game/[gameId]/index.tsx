@@ -29,6 +29,7 @@ import { Dialog } from '../../../src/components/ui/Dialog';
 import { FallbackImage } from '../../../src/components/ui/FallbackImage';
 import { useOfflinePlay } from '../../../src/offline/useOfflinePlay';
 import { markSetupStart, track } from '../../../src/analytics/client';
+import { usesPreviewLook } from '../../../src/theme/previewLook';
 
 /** Tall enough that the scene reads as a place, not a thumbnail. */
 const HERO_HEIGHT = 340;
@@ -72,7 +73,8 @@ export default function GameDetailsScreen() {
     playerCountLabel,
     sessionLengthLabel,
   } = localizedGame(game, t);
-  const ground = mix(color.background, game.accent, 0.14);
+  const preview = usesPreviewLook(game.id);
+  const ground = preview ? color.background : mix(color.background, game.accent, 0.14);
   const returnToGames = () => {
     if (router.canGoBack()) {
       router.back();
@@ -118,37 +120,57 @@ export default function GameDetailsScreen() {
         </Animated.View>
 
         <View style={styles.steps}>
-          <Text style={[type.eyebrow, { color: game.accent }, uiFont ? { fontFamily: uiFont } : null]}>
+          <Text
+            style={[
+              preview ? styles.howTo : type.eyebrow,
+              preview ? null : { color: game.accent },
+              uiFont ? { fontFamily: uiFont } : null,
+            ]}
+          >
             {t('game.howToPlay')}
           </Text>
           {steps ? (
-            steps.map((step, index) => (
-              <View
-                key={`${index}-${step.slice(0, 24)}`}
-                style={[
-                  styles.step,
-                  {
-                    borderColor: alpha(game.accent, 0.16),
-                    backgroundColor: alpha(game.accent, 0.06),
-                  },
-                ]}
-              >
+            steps.map((step, index) =>
+              preview ? (
                 <View
+                  key={`${index}-${step.slice(0, 24)}`}
+                  style={[styles.previewStep, index === steps.length - 1 ? styles.previewStepLast : null]}
+                >
+                  <Text style={[styles.previewStepNumber, uiFont ? { fontFamily: uiFont } : null]}>
+                    {index + 1}
+                  </Text>
+                  <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
+                    {step}
+                  </Text>
+                </View>
+              ) : (
+                <View
+                  key={`${index}-${step.slice(0, 24)}`}
                   style={[
-                    styles.stepNumber,
+                    styles.step,
                     {
-                      backgroundColor: alpha(game.accent, 0.18),
-                      borderColor: alpha(game.accent, 0.5),
+                      borderColor: alpha(game.accent, 0.16),
+                      backgroundColor: alpha(game.accent, 0.06),
                     },
                   ]}
                 >
-                  <Text style={[styles.stepNumberText, { color: game.accent }]}>{index + 1}</Text>
+                  <View
+                    style={[
+                      styles.stepNumber,
+                      {
+                        backgroundColor: alpha(game.accent, 0.18),
+                        borderColor: alpha(game.accent, 0.5),
+                      },
+                    ]}
+                  >
+                    <Text style={[styles.stepNumberText, { color: game.accent }]}>{index + 1}</Text>
+                  </View>
+                  <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
+                    {step}
+                  </Text>
                 </View>
-                <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
-                  {step}
-                </Text>
-              </View>
-            ))
+              ),
+            )
           ) : (
             <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
               {t('game.rulesLater')}
@@ -308,6 +330,30 @@ const styles = StyleSheet.create({
   steps: {
     paddingHorizontal: space[4],
     gap: space[3],
+  },
+  howTo: {
+    color: color.textPrimary,
+    fontFamily: family.grotesque.bold,
+    fontSize: 20,
+    lineHeight: 26,
+  },
+  previewStep: {
+    flexDirection: 'row',
+    gap: space[3],
+    alignItems: 'flex-start',
+    paddingVertical: space[2],
+    borderBottomWidth: 1,
+    borderBottomColor: color.borderSubtle,
+  },
+  previewStepNumber: {
+    color: color.textMuted,
+    fontFamily: family.grotesque.bold,
+    fontSize: 16,
+    lineHeight: 24,
+    width: 18,
+  },
+  previewStepLast: {
+    borderBottomWidth: 0,
   },
   step: {
     flexDirection: 'row',
