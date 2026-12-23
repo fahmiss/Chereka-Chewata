@@ -13,7 +13,7 @@ import { TABOO_MAX_PLAYERS, TABOO_MIN_PLAYERS } from '../../../../src/domain/tab
 import { QUIZ_MAX_PLAYERS, QUIZ_MIN_PLAYERS } from '../../../../src/domain/quiz/types';
 import { useT } from '../../../../src/i18n';
 import { useEnterAnimation } from '../../../../src/theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../../../src/theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../../../src/theme/tokens';
 import { seatColor } from '../../../../src/theme/seats';
 import { family, type } from '../../../../src/theme/typography';
 
@@ -50,7 +50,6 @@ function PlayerRow({
           borderTopColor: focused ? alpha(accent, 0.6) : overlay.hairlineTop,
           backgroundColor: focused ? alpha(accent, 0.1) : overlay.glass,
         },
-        focused ? glow(accent, 0.25, 14) : null,
       ]}
     >
       <View

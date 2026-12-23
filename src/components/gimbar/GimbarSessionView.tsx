@@ -602,9 +602,6 @@ const styles = StyleSheet.create({
     lineHeight: 88,
     textAlign: 'center',
     paddingHorizontal: 6,
-    textShadowColor: alpha(ACCENT, 0.45),
-    textShadowOffset: { width: 0, height: 0 },
-    textShadowRadius: 18,
   },
   flashText: {
     ...type.brushHero,

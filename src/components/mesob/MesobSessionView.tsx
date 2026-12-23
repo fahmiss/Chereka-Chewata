@@ -38,7 +38,7 @@ import {
 import type { MesobSession } from '../../domain/mesob/types';
 import { hapticSuccess } from '../../theme/haptics';
 import { useEnterAnimation } from '../../theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { SOUND_VOLUME } from '../../theme/soundLevels';
 import { useSoundEffect } from '../../theme/useSoundEffect';
@@ -614,7 +614,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: space[2],
-    ...glow(color.success, 0.3, 16),
   },
   correctLabel: {
     color: color.void,

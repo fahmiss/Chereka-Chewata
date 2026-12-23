@@ -9,7 +9,7 @@ import { ScreenFrame } from './ScreenFrame';
 
 type ScreenProps = {
   children: ReactNode;
-  /** Tints the lower bloom of the backdrop. */
+  /** Kept for call sites; the backdrop no longer paints a coloured bloom. */
   accent?: string;
   intensity?: number;
   style?: StyleProp<ViewStyle>;
@@ -17,7 +17,7 @@ type ScreenProps = {
   edges?: Edge[];
 };
 
-/** Every screen sits on the same lit room so navigation feels continuous. */
+/** Every screen sits on the same quiet room so navigation feels continuous. */
 export function Screen({
   children,
   accent,

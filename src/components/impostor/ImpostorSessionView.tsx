@@ -1,4 +1,3 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { Animated, AppState, Easing, ScrollView, StyleSheet, Text, View } from 'react-native';
@@ -25,7 +24,7 @@ import {
   useEnterAnimation,
   useReducedMotion,
 } from '../../theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { ResultHero } from '../session/ResultHero';
 import { ResultActions } from '../session/ResultActions';
@@ -88,7 +87,6 @@ function PlayerChoice({
             borderColor: selected ? alpha(ACCENT, 0.6) : color.borderSubtle,
             backgroundColor: selected ? alpha(ACCENT, 0.12) : overlay.glass,
           },
-          selected ? glow(ACCENT, 0.25, 14) : null,
         ]}
       >
         <View
@@ -409,22 +407,12 @@ function RevealPhase({ session }: { session: ImpostorSession }) {
         onPressOut={cancelHold}
         style={[
           styles.secretCard,
-          { borderColor: alpha(cardAccent, unlocked ? 0.55 : 0.22) },
-          glow(cardAccent, unlocked ? 0.4 : 0.18, 28),
+          {
+            borderColor: alpha(cardAccent, unlocked ? 0.55 : 0.22),
+            backgroundColor: unlocked ? color.surfaceRaised : color.surface,
+          },
         ]}
       >
-        <LinearGradient
-          colors={[color.surfaceRaised, color.void]}
-          start={{ x: 0.2, y: 0 }}
-          end={{ x: 0.8, y: 1 }}
-          style={StyleSheet.absoluteFill}
-        />
-        <LinearGradient
-          colors={[alpha(cardAccent, unlocked ? 0.3 : 0.12), 'transparent']}
-          start={{ x: 0.5, y: 0 }}
-          end={{ x: 0.5, y: 1 }}
-          style={StyleSheet.absoluteFill}
-        />
 
         {!unlocked ? (
           <View style={styles.secretInner}>

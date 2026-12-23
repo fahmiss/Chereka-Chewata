@@ -5,7 +5,7 @@ import { currentDilemma } from '../../domain/wouldRather/machine';
 import { useWouldRatherSession } from '../../domain/wouldRather/SessionContext';
 import type { WouldRatherSession, WouldRatherSide } from '../../domain/wouldRather/types';
 import { useEnterAnimation } from '../../theme/motion';
-import { alpha, color, glow, radius, space } from '../../theme/tokens';
+import { alpha, color, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { ReportCardButton } from '../session/ReportCardButton';
 import { SessionShell } from '../session/SessionShell';
@@ -145,7 +145,6 @@ function Option({
         styles.option,
         { borderColor: alpha(tint, isChosen ? 0.85 : 0.45) },
         isChosen && { backgroundColor: alpha(tint, 0.14) },
-        isChosen ? glow(tint, 0.35, 20) : null,
         isRejected && styles.rejected,
       ]}
     >
@@ -259,7 +258,6 @@ const styles = StyleSheet.create({
     // Overlap both option cards so the badge reads as the hinge between them.
     marginVertical: -space[5],
     zIndex: 1,
-    ...glow(color.void, 0.6, 14),
   },
   orText: {
     ...type.brushTitle,

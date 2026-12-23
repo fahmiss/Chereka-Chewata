@@ -24,7 +24,7 @@ import type { QuizSetup } from '../../../../src/domain/quiz/types';
 import { useT } from '../../../../src/i18n';
 import { localizeText } from '../../../../src/content/localize';
 import { useEnterAnimation } from '../../../../src/theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../../../src/theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../../../src/theme/tokens';
 import { type } from '../../../../src/theme/typography';
 
 // One shared icon set, keyed by the standardized category vocabulary — every
@@ -222,7 +222,6 @@ function CategoryCard({
             borderColor: selected ? alpha(accent, 0.6) : color.borderSubtle,
             backgroundColor: selected ? alpha(accent, 0.12) : overlay.glass,
           },
-          selected ? glow(accent, 0.28, 16) : null,
         ]}
       >
         <View style={styles.cardTop}>

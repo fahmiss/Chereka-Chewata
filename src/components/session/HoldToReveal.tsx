@@ -1,4 +1,3 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import { preload } from 'expo-audio';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Animated, AppState, Easing, StyleSheet, Text, View } from 'react-native';
@@ -6,7 +5,7 @@ import Svg, { Circle } from 'react-native-svg';
 import { useT } from '../../i18n';
 import { hapticImpact, hapticSuccess } from '../../theme/haptics';
 import { duration, easeOut, useReducedMotion } from '../../theme/motion';
-import { alpha, color, glow, radius, space } from '../../theme/tokens';
+import { alpha, color, radius, space } from '../../theme/tokens';
 import { type } from '../../theme/typography';
 import { SOUND_VOLUME } from '../../theme/soundLevels';
 import { useSoundEffect } from '../../theme/useSoundEffect';
@@ -163,22 +162,12 @@ export function HoldToReveal({
       onPressOut={cancelHold}
       style={[
         styles.card,
-        { borderColor: alpha(cardAccent, unlocked ? 0.55 : 0.22) },
-        glow(cardAccent, unlocked ? 0.4 : 0.18, 28),
+        {
+          borderColor: alpha(cardAccent, unlocked ? 0.55 : 0.22),
+          backgroundColor: unlocked ? color.surfaceRaised : color.surface,
+        },
       ]}
     >
-      <LinearGradient
-        colors={[color.surfaceRaised, color.void]}
-        start={{ x: 0.2, y: 0 }}
-        end={{ x: 0.8, y: 1 }}
-        style={StyleSheet.absoluteFill}
-      />
-      <LinearGradient
-        colors={[alpha(cardAccent, unlocked ? 0.3 : 0.12), 'transparent']}
-        start={{ x: 0.5, y: 0 }}
-        end={{ x: 0.5, y: 1 }}
-        style={StyleSheet.absoluteFill}
-      />
 
       {!unlocked ? (
         <View style={styles.inner}>

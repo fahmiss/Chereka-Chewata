@@ -552,9 +552,6 @@ const styles = StyleSheet.create({
     ...type.brushHero,
     color: ACCENT,
     paddingHorizontal: 4,
-    textShadowColor: alpha(ACCENT, 0.45),
-    textShadowOffset: { width: 0, height: 0 },
-    textShadowRadius: 18,
   },
   forbiddenLabel: {
     color: color.dangerUrgency,

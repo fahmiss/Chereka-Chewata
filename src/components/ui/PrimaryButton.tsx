@@ -1,7 +1,6 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import { StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 import { useT } from '../../i18n';
-import { alpha, color, radius, touchTarget } from '../../theme/tokens';
+import { color, radius, touchTarget } from '../../theme/tokens';
 import { type } from '../../theme/typography';
 import { Icon, type IconName } from './Icon';
 import { PressableScale } from './PressableScale';
@@ -17,11 +16,10 @@ type Props = {
   style?: StyleProp<ViewStyle>;
 };
 
-/** Each tone is a lit gradient, not a single flat fill. */
-const TONES: Record<ButtonTone, { from: string; to: string; ink: string }> = {
-  honey: { from: '#FFC96B', to: color.brandPrimary, ink: color.void },
-  violet: { from: '#A48BFF', to: color.brandMystery, ink: color.void },
-  danger: { from: '#FF7359', to: color.dangerUrgency, ink: color.void },
+const TONES: Record<ButtonTone, { fill: string; ink: string }> = {
+  honey: { fill: color.brandPrimary, ink: color.void },
+  violet: { fill: color.brandMystery, ink: color.void },
+  danger: { fill: color.dangerUrgency, ink: color.void },
 };
 
 export function PrimaryButton({
@@ -45,18 +43,11 @@ export function PrimaryButton({
       scaleTo={0.975}
       style={[
         styles.button,
+        { backgroundColor: palette.fill },
         disabled && styles.disabled,
         style,
       ]}
     >
-      <LinearGradient
-        colors={[palette.from, palette.to]}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 1 }}
-        style={StyleSheet.absoluteFill}
-      />
-      {/* Specular top edge — the light source is above. */}
-      <View style={[styles.sheen, { backgroundColor: alpha('#FFFFFF', 0.45) }]} />
       <View style={styles.row}>
         {icon ? <Icon name={icon} size={19} color={palette.ink} strokeWidth={2.4} /> : null}
         <Text
@@ -82,13 +73,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingHorizontal: 20,
     paddingVertical: 12,
-  },
-  sheen: {
-    position: 'absolute',
-    top: 0,
-    left: 14,
-    right: 14,
-    height: 1,
   },
   row: {
     flexDirection: 'row',

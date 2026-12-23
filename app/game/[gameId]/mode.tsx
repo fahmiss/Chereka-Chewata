@@ -6,7 +6,7 @@ import { IconButton, Screen } from '../../../src/components/ui/Screen';
 import { useQuizSetup } from '../../../src/domain/quiz/SetupContext';
 import type { QuizPlayMode } from '../../../src/domain/quiz/types';
 import { useEnterAnimation } from '../../../src/theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../../src/theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../../src/theme/tokens';
 import { type } from '../../../src/theme/typography';
 import { GlyphDisk } from '../../../src/components/ui/GlyphDisk';
 import { useT } from '../../../src/i18n';
@@ -111,7 +111,6 @@ const styles = StyleSheet.create({
     gap: space[4],
     flexDirection: 'row',
     alignItems: 'center',
-    ...glow(color.gameQuiz, 0.14, 14),
   },
   icon: {
     width: 56,

@@ -16,7 +16,7 @@ import {
 } from '../src/storage/players';
 import { useEnterAnimation } from '../src/theme/motion';
 import { seatColor } from '../src/theme/seats';
-import { alpha, color, glow, overlay, radius, space } from '../src/theme/tokens';
+import { alpha, color, overlay, radius, space } from '../src/theme/tokens';
 import { family } from '../src/theme/typography';
 import { GlyphDisk } from '../src/components/ui/GlyphDisk';
 
@@ -216,7 +216,6 @@ function PlayerRow({ index, name, label, removeLabel, onChange, onRemove }: RowP
           borderTopColor: focused ? alpha(seat, 0.55) : overlay.hairlineTop,
           backgroundColor: focused ? alpha(seat, 0.1) : overlay.glass,
         },
-        focused ? glow(seat, 0.25, 14) : null,
       ]}
     >
       <View
@@ -383,7 +382,6 @@ const styles = StyleSheet.create({
     backgroundColor: color.brandPrimary,
     alignItems: 'center',
     justifyContent: 'center',
-    ...glow(color.brandPrimary, 0.35, 12),
   },
   addButtonIdle: {
     opacity: 0.35,

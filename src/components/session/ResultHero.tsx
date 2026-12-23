@@ -1,8 +1,7 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import { Animated, StyleSheet, Text, View } from 'react-native';
 import { FallbackImage } from '../ui/FallbackImage';
 import { useResultReveal } from '../../theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 
 export type ResultScene = 'caught' | 'celebrate';
@@ -32,19 +31,13 @@ export function ResultHero({ scene, accent, title, detail, uiFont }: Props) {
     <View style={styles.root}>
       <Text style={[styles.title, uiFont ? { fontFamily: uiFont } : null]} accessibilityRole="header">{title}</Text>
       {detail ? <Text style={[type.body, styles.detail, uiFont ? { fontFamily: uiFont } : null]}>{detail}</Text> : null}
-      {/* Glow on the outer view: iOS clips shadows on a view that crops. */}
       <Animated.View
-        style={[styles.bandShell, glow(accent, 0.3, 22), reveal]}
+        style={[styles.bandShell, reveal]}
         accessibilityElementsHidden
         importantForAccessibility="no-hide-descendants"
       >
         <View style={[styles.band, { borderColor: alpha(accent, 0.3) }]}>
           <FallbackImage source={SCENES[scene]} style={styles.image} resizeMode="cover" />
-          <LinearGradient
-            colors={[alpha(accent, 0), alpha(accent, 0.22), alpha(color.void, 0.55)]}
-            locations={[0.35, 0.75, 1]}
-            style={StyleSheet.absoluteFill}
-          />
         </View>
       </Animated.View>
     </View>

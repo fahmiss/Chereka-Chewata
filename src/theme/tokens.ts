@@ -120,20 +120,20 @@ export function mix(from: string, to: string, amount: number): string {
   return `#${hex.toString(16).padStart(6, '0')}`;
 }
 
-/** Coloured bloom under a raised element — reads as light, not as a drop shadow. */
-export function glow(hex: string, opacity = 0.4, radius = 20) {
+/** Kept for call sites; surfaces now use a hairline edge instead of a bloom. */
+export function glow(_hex: string, _opacity = 0.4, _radius = 20) {
   return {
-    shadowColor: hex,
-    shadowOpacity: opacity,
-    shadowRadius: radius,
-    shadowOffset: { width: 0, height: radius / 2.5 },
-    elevation: Math.round(radius / 2),
+    shadowColor: 'transparent',
+    shadowOpacity: 0,
+    shadowRadius: 0,
+    shadowOffset: { width: 0, height: 0 },
+    elevation: 0,
   };
 }
 
 export const elevation = {
-  card: glow('#050302', 0.5, 18),
-  raised: glow('#050302', 0.6, 26),
+  card: glow('#050302', 0, 0),
+  raised: glow('#050302', 0, 0),
 } as const;
 
 export type GameAccentKey =

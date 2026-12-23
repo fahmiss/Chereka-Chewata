@@ -10,6 +10,12 @@ _Last updated: 2026-12-23._
 
 ## Open
 
+### Quieter surfaces (2026-12-23)
+
+- [x] Flatten decorative card, button, and icon-disk gradients
+- [x] Remove colored glows and heavy shadows; keep photo fades and selected borders
+- [x] Put back a few still cream specks on empty dark screens, without glow or a star wallpaper
+
 ### Feedback, consent, and Gembar name (2026-12-23)
 
 - [x] Show Feedback received only after the server confirms the note

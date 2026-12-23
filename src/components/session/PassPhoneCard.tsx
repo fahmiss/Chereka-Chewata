@@ -1,7 +1,7 @@
 import { Animated, StyleSheet, Text, View } from 'react-native';
 import { useEnterAnimation } from '../../theme/motion';
 import { seatColor } from '../../theme/seats';
-import { alpha, color, glow, radius, space } from '../../theme/tokens';
+import { alpha, color, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { useT } from '../../i18n';
 
@@ -40,7 +40,6 @@ export function PassPhoneCard({
         style={[
           styles.avatar,
           { backgroundColor: alpha(seat, 0.16), borderColor: alpha(seat, 0.55) },
-          glow(seat, 0.4, 26),
         ]}
       >
         <Text style={[styles.initial, { color: seat }]}>{initial}</Text>

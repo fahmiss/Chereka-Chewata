@@ -1,7 +1,6 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import type { ReactNode } from 'react';
 import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
-import { alpha, color, overlay, radius } from '../../theme/tokens';
+import { alpha, color, radius } from '../../theme/tokens';
 
 type Props = {
   children: ReactNode;
@@ -30,31 +29,16 @@ export function Surface({
 
   return (
     <View style={[{ borderRadius: corner }, style]}>
-      <View style={[styles.clip, { borderRadius: corner, borderColor: border }]}>
-        <LinearGradient
-          colors={
-            active ? [color.surfaceRaised, color.surface] : [overlay.glass, color.surface]
-          }
-          start={{ x: 0.1, y: 0 }}
-          end={{ x: 0.9, y: 1 }}
-          style={StyleSheet.absoluteFill}
-        />
-        {accent ? (
-          <LinearGradient
-            colors={[alpha(accent, active ? 0.12 : 0.035), 'transparent']}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 0.85, y: 1 }}
-            style={StyleSheet.absoluteFill}
-          />
-        ) : null}
-        {active ? (
-          <View
-            style={[
-              styles.hairline,
-              { backgroundColor: accent ? alpha(accent, 0.4) : overlay.hairlineTop },
-            ]}
-          />
-        ) : null}
+      <View
+        style={[
+          styles.clip,
+          {
+            borderRadius: corner,
+            borderColor: border,
+            backgroundColor: active ? color.surfaceRaised : color.surface,
+          },
+        ]}
+      >
         <View style={contentStyle}>{children}</View>
       </View>
     </View>
@@ -65,13 +49,5 @@ const styles = StyleSheet.create({
   clip: {
     overflow: 'hidden',
     borderWidth: 1,
-    backgroundColor: color.surface,
-  },
-  hairline: {
-    position: 'absolute',
-    top: 0,
-    left: 16,
-    right: 16,
-    height: 1,
   },
 });

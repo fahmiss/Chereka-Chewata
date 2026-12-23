@@ -1,7 +1,7 @@
 import { Animated, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { Player } from '../../domain/shared/types';
 import { useEnterAnimation } from '../../theme/motion';
-import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
+import { alpha, color, overlay, radius, space } from '../../theme/tokens';
 import { type } from '../../theme/typography';
 import { Icon } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
@@ -80,7 +80,6 @@ function PlayerRow({
             borderColor: selected ? alpha(accent, 0.6) : color.borderSubtle,
             backgroundColor: selected ? alpha(accent, 0.12) : overlay.glass,
           },
-          selected ? glow(accent, 0.25, 14) : null,
           disabled && styles.disabled,
         ]}
       >

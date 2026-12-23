@@ -10,7 +10,7 @@ import { hapticHeavy } from '../../theme/haptics';
 import { SOUND_VOLUME } from '../../theme/soundLevels';
 import { useLoopingSound, useSoundEffect } from '../../theme/useSoundEffect';
 import { easeInOut, easeOut, useEnterAnimation, useReducedMotion } from '../../theme/motion';
-import { alpha, color, glow, radius, space } from '../../theme/tokens';
+import { alpha, color, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { ReportCardButton } from '../session/ReportCardButton';
 import { SessionShell } from '../session/SessionShell';
@@ -252,7 +252,7 @@ function ExplodedPhase(_: { session: BombSession }) {
           </View>
           <View style={styles.tooHotBlock}>
             {/* Plain Image + aspectRatio on the image itself — no animated wrappers, no % height nesting. */}
-            <View style={[styles.tooHotFrame, glow(ACCENT, 0.45, 34)]}>
+            <View style={styles.tooHotFrame}>
               <Image
                 source={TOO_HOT_SOURCE}
                 resizeMode="cover"

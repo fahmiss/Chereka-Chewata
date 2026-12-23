@@ -10,7 +10,7 @@ import { hapticImpact, hapticSuccess } from '../../theme/haptics';
 import { SOUND_VOLUME } from '../../theme/soundLevels';
 import { useSoundEffect } from '../../theme/useSoundEffect';
 import { useEnterAnimation } from '../../theme/motion';
-import { alpha, color, glow, radius, space } from '../../theme/tokens';
+import { alpha, color, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
 import { SessionShell } from '../session/SessionShell';
 import { ReportCardButton } from '../session/ReportCardButton';
@@ -139,7 +139,7 @@ function CountdownBeat({ value }: { value: 3 | 2 | 1 | 0 }) {
 
   return (
     <Animated.View style={[styles.countdownBody, enter]}>
-      <View style={[styles.countdownHalo, glow(ACCENT, 0.48, 38)]}>
+      <View style={styles.countdownHalo}>
         <View style={styles.countdownCore}>
           <Text style={[styles.countdownValue, pointNow && styles.pointValue, pointNow && uiFont ? { fontFamily: uiFont } : null]}>
             {pointNow ? t('mostLikely.point') : value}
