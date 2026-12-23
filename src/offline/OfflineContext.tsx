@@ -1,0 +1,141 @@
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from 'react';
+import { Platform } from 'react-native';
+import {
+  applyOfflineUpdate,
+  cancelOfflineDownload,
+  downloadOfflinePackage,
+  isGameAvailableOffline,
+  readOfflineStatus,
+  registerOfflineWorker,
+  removeOptionalOfflineFiles,
+} from './client';
+import type { OfflineDownloadProgress, OfflinePackage, OfflineStatus } from './types';
+
+type OfflineContextValue = {
+  status: OfflineStatus | null;
+  progress: OfflineDownloadProgress | null;
+  downloading: Exclude<OfflinePackage, 'none'> | null;
+  error: string | null;
+  lastPack: Exclude<OfflinePackage, 'none'> | null;
+  refresh: () => Promise<void>;
+  download: (pack: Exclude<OfflinePackage, 'none'>) => Promise<void>;
+  cancel: () => void;
+  removeOptional: () => Promise<void>;
+  applyUpdate: () => Promise<void>;
+  canPlay: (gameId: string) => Promise<boolean>;
+};
+
+const OfflineContext = createContext<OfflineContextValue | null>(null);
+
+export function OfflineProvider({ children }: { children: ReactNode }) {
+  const [status, setStatus] = useState<OfflineStatus | null>(null);
+  const [progress, setProgress] = useState<OfflineDownloadProgress | null>(null);
+  const [downloading, setDownloading] = useState<Exclude<OfflinePackage, 'none'> | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [lastPack, setLastPack] = useState<Exclude<OfflinePackage, 'none'> | null>(null);
+
+  const refresh = useCallback(async () => {
+    const next = await readOfflineStatus();
+    setStatus(next);
+  }, []);
+
+  useEffect(() => {
+    void registerOfflineWorker().finally(() => {
+      void refresh();
+    });
+    if (Platform.OS !== 'web') return;
+    const onOnline = () => {
+      void refresh();
+    };
+    window.addEventListener('online', onOnline);
+    window.addEventListener('offline', onOnline);
+    const timer = window.setInterval(() => {
+      void refresh();
+    }, 30000);
+    return () => {
+      window.removeEventListener('online', onOnline);
+      window.removeEventListener('offline', onOnline);
+      window.clearInterval(timer);
+    };
+  }, [refresh]);
+
+  const download = useCallback(
+    async (pack: Exclude<OfflinePackage, 'none'>) => {
+      setError(null);
+      setLastPack(pack);
+      setDownloading(pack);
+      setProgress({ completed: 0, total: 0, bytes: 0, totalBytes: 0 });
+      try {
+        await downloadOfflinePackage(pack, setProgress);
+        await refresh();
+      } catch (caught) {
+        const code = caught instanceof Error ? caught.message : 'failed';
+        setError(code);
+        await refresh();
+        throw caught;
+      } finally {
+        setDownloading(null);
+      }
+    },
+    [refresh],
+  );
+
+  const value = useMemo<OfflineContextValue>(
+    () => ({
+      status,
+      progress,
+      downloading,
+      error,
+      lastPack,
+      refresh,
+      download,
+      cancel: () => {
+        cancelOfflineDownload();
+      },
+      removeOptional: async () => {
+        await removeOptionalOfflineFiles();
+        await refresh();
+      },
+      applyUpdate: async () => {
+        const pack = status?.packageReady === 'full' ? 'full' : status?.packageReady === 'essential' ? 'essential' : null;
+        if (!pack) {
+          await refresh();
+          return;
+        }
+        setLastPack(pack);
+        setDownloading(pack);
+        try {
+          await applyOfflineUpdate(pack, setProgress);
+          await refresh();
+        } catch (caught) {
+          const code = caught instanceof Error ? caught.message : 'failed';
+          setError(code);
+          await refresh();
+          throw caught;
+        } finally {
+          setDownloading(null);
+        }
+      },
+      canPlay: (gameId: string) => isGameAvailableOffline(gameId),
+    }),
+    [download, downloading, error, lastPack, progress, refresh, status],
+  );
+
+  return <OfflineContext.Provider value={value}>{children}</OfflineContext.Provider>;
+}
+
+export function useOffline() {
+  const value = useContext(OfflineContext);
+  if (!value) {
+    throw new Error('useOffline must be used within OfflineProvider');
+  }
+  return value;
+}

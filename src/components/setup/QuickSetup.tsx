@@ -1,4 +1,4 @@
-import { router, type Href } from 'expo-router';
+import { router, useLocalSearchParams, type Href } from 'expo-router';
 import { useEffect, useState, type ReactNode } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { GameExample, type ExampleGame } from './GameExample';
@@ -12,6 +12,7 @@ import { PressableScale } from '../ui/PressableScale';
 import { SetupScreen } from '../ui/SetupScreen';
 import { Surface } from '../ui/Surface';
 import { useT } from '../../i18n';
+import { useOfflinePlay } from '../../offline/useOfflinePlay';
 
 export type QuickLink = {
   icon: IconName;
@@ -62,6 +63,8 @@ export function QuickSetup({
   example,
 }: Props) {
   const { t } = useT();
+  const { gameId } = useLocalSearchParams<{ gameId: string }>();
+  const { blocked, setBlocked, guard } = useOfflinePlay(String(gameId ?? ''));
   const [seenExample, setSeenExample] = useState(false);
   const [exampleOpen, setExampleOpen] = useState(false);
   const [startAfterExample, setStartAfterExample] = useState(false);
@@ -70,9 +73,12 @@ export function QuickSetup({
     if (example) void AsyncStorage.getItem(`chereka.example.${example}.v1`).then((value) => { if (active) setSeenExample(value === 'seen'); }).catch(() => undefined);
     return () => { active = false; };
   }, [example]);
-  const start = () => {
+  const begin = () => {
     if (example && !seenExample) { setStartAfterExample(true); setExampleOpen(true); }
     else onStart();
+  };
+  const start = () => {
+    void guard(begin);
   };
   return (
     <SetupScreen
@@ -101,7 +107,7 @@ export function QuickSetup({
         setExampleOpen(false);
         setSeenExample(true);
         void AsyncStorage.setItem(`chereka.example.${example}.v1`, 'seen').catch(() => undefined);
-        if (startAfterExample) onStart();
+        if (startAfterExample) void guard(onStart);
       }} /> : null}
 
       {more ? (
@@ -119,6 +125,15 @@ export function QuickSetup({
         confirmLabel={t('common.gotIt')}
         confirmTone="danger"
         onConfirm={onClearError}
+      />
+      <Dialog
+        visible={blocked}
+        icon="alert"
+        accent={accent}
+        title={t('offline.playBlockedTitle')}
+        message={t('offline.playBlockedBody')}
+        confirmLabel={t('common.gotIt')}
+        onConfirm={() => setBlocked(false)}
       />
     </SetupScreen>
   );

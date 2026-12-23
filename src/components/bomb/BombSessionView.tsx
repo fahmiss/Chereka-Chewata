@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useEffect, useRef } from 'react';
-import { Animated, AppState, Image, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Animated, AppState, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { localizeText } from '../../content/localize';
 import { currentBombCard, getBombPlayerName } from '../../domain/bomb/machine';
 import { useBombSession } from '../../domain/bomb/SessionContext';
@@ -21,11 +21,12 @@ import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { GlyphDisk } from '../ui/GlyphDisk';
 import { useT } from '../../i18n';
+import { TOO_HOT_SOURCE } from './tooHotArt';
 
 const ACCENT = color.gameBomb;
 const STAGES = ['ready', 'pass', 'boom'] as const;
 const FUSE_SOUND = require('../../../assets/sounds/bomb-fuse.wav');
-const EXPLOSION_SOUND = require('../../../assets/sounds/bomb-explosion.wav');
+const EXPLOSION_SOUND = require('../../../assets/sounds/bomb-explosion.m4a');
 
 function endGame(clearSession: () => void) {
   router.replace('/home');
@@ -38,11 +39,6 @@ function localizedPrompt(session: BombSession): string {
   return localizeText(session.contentLanguage, { en: card.prompt_en, am: card.prompt_am });
 }
 
-const TOO_HOT_ART = require('../../../assets/illustrations/tikus-dinich-too-hot.jpg');
-/** Public URL avoids RN-web require/layout bugs that left a blank black card on iOS Safari. */
-const TOO_HOT_SOURCE = Platform.OS === 'web'
-  ? { uri: '/too-hot.jpg' }
-  : TOO_HOT_ART;
 
 function useHeatAnimation() {
   const reducedMotion = useReducedMotion();

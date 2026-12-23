@@ -59,10 +59,10 @@ import type { MessageKey } from '../../i18n/en';
 
 const ACCENT = color.gameMesob;
 const STAGES = ['fill', 'play', 'summary', 'result'] as const;
-const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.wav');
-const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.wav');
-const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.wav');
-const WIN_SOUND = require('../../../assets/sounds/result-win.wav');
+const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.m4a');
+const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.m4a');
+const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.m4a');
+const WIN_SOUND = require('../../../assets/sounds/result-win.m4a');
 
 void preload(CORRECT_SOUND);
 void preload(TICK_SOUND);

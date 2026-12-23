@@ -11,6 +11,7 @@ import { Surface } from '../src/components/ui/Surface';
 import { useSettings } from '../src/domain/settings/SettingsContext';
 import type { ContentLanguage, InterfaceLanguage } from '../src/domain/settings/types';
 import { useT } from '../src/i18n';
+import { OfflineSettingsCard } from '../src/offline/OfflineSettingsCard';
 import { color, space } from '../src/theme/tokens';
 import { family, type } from '../src/theme/typography';
 
@@ -72,6 +73,8 @@ export default function SettingsScreen() {
             <Text style={[type.bodySm, styles.cardBody, font]}>{t('settings.contentNote')}</Text>
           </Surface>
         ) : null}
+
+        <OfflineSettingsCard />
 
         <Surface contentStyle={styles.card}>
           <Text style={[type.eyebrow, styles.cardLabel, font]}>{t('settings.feel')}</Text>

@@ -3,7 +3,6 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect } from 'react';
 import {
   Animated,
-  Image,
   ScrollView,
   StyleSheet,
   Text,
@@ -26,6 +25,9 @@ import { alpha, color, mix, radius, space } from '../../../src/theme/tokens';
 import { family, type } from '../../../src/theme/typography';
 import { GlyphDisk } from '../../../src/components/ui/GlyphDisk';
 import { Icon } from '../../../src/components/ui/Icon';
+import { Dialog } from '../../../src/components/ui/Dialog';
+import { FallbackImage } from '../../../src/components/ui/FallbackImage';
+import { useOfflinePlay } from '../../../src/offline/useOfflinePlay';
 
 /** Tall enough that the scene reads as a place, not a thumbnail. */
 const HERO_HEIGHT = 340;
@@ -37,6 +39,7 @@ export default function GameDetailsScreen() {
   const insets = useSafeAreaInsets();
   const { t, language, uiFont } = useT();
   const { useLastGroup: seatSavedPlayers } = useGameSetup(String(gameId));
+  const { blocked, setBlocked, guard } = useOfflinePlay(String(gameId));
 
   // The Players tab is the table: opening a game seats that group. Games
   // that need more players than are saved keep their defaults.
@@ -162,11 +165,13 @@ export default function GameDetailsScreen() {
             label={t('game.playGame', { name: gameName })}
             // Every game opens on its ready-to-play overview — defaults are
             // already playable, so setup is opt-in rather than a journey.
-            onPress={() =>
-              router.push(
-                game.id === 'quiz' ? `/game/${game.id}/mode` : `/game/${game.id}/setup/review`,
-              )
-            }
+            onPress={() => {
+              void guard(() => {
+                router.push(
+                  game.id === 'quiz' ? `/game/${game.id}/mode` : `/game/${game.id}/setup/review`,
+                );
+              });
+            }}
           />
         ) : (
           <View style={styles.soonBox}>
@@ -175,6 +180,15 @@ export default function GameDetailsScreen() {
           </View>
         )}
       </View>
+      <Dialog
+        visible={blocked}
+        icon="alert"
+        accent={color.brandPrimary}
+        title={t('offline.playBlockedTitle')}
+        message={t('offline.playBlockedBody')}
+        confirmLabel={t('common.gotIt')}
+        onConfirm={() => setBlocked(false)}
+      />
     </Screen>
   );
 }
@@ -191,7 +205,7 @@ function Hero({ game, ground }: { game: GameCatalogEntry; ground: string }) {
   return (
     <View style={[styles.hero, { height: HERO_HEIGHT }]} accessibilityElementsHidden>
       {art ? (
-        <Image
+        <FallbackImage
           source={art.source}
           resizeMode="cover"
           style={{

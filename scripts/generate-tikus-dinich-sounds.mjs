@@ -66,3 +66,5 @@ function steamBurst() {
 
 writeFileSync(resolve(output, 'bomb-fuse.wav'), wav(sizzle()));
 writeFileSync(resolve(output, 'bomb-explosion.wav'), wav(steamBurst()));
+
+await import('./encode-sounds.mjs');

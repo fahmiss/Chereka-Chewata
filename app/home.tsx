@@ -4,6 +4,7 @@ import { useCallback, useMemo, useState } from 'react';
 import { Animated, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GAME_ART, HERO_HOME, WORDMARK } from '../src/components/brand/gameArt';
+import { FallbackImage } from '../src/components/ui/FallbackImage';
 import { GameCard } from '../src/components/ui/GameCard';
 import { Icon, type IconName } from '../src/components/ui/Icon';
 import { PressableScale } from '../src/components/ui/PressableScale';
@@ -103,7 +104,7 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         <View style={[styles.hero, { height: heroHeight }]}>
-          <Image
+          <FallbackImage
             source={HERO_HOME.source}
             style={{ width, height: imageHeight, marginTop: heroOffset }}
             resizeMode="cover"

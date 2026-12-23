@@ -31,11 +31,11 @@ import { useT } from '../../i18n';
 
 const ACCENT = color.gameTaboo;
 const LOCK_MS = 420;
-const WARNING_SOUND = require('../../../assets/sounds/taboo-warning.wav');
-const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.wav');
-const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.wav');
-const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.wav');
-const VIOLATION_SOUND = require('../../../assets/sounds/taboo-violation.wav');
+const WARNING_SOUND = require('../../../assets/sounds/taboo-warning.m4a');
+const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.m4a');
+const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.m4a');
+const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.m4a');
+const VIOLATION_SOUND = require('../../../assets/sounds/taboo-violation.m4a');
 
 void preload(WARNING_SOUND);
 void preload(TICK_SOUND);

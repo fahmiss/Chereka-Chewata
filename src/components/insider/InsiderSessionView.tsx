@@ -49,11 +49,11 @@ import { useT } from '../../i18n';
 
 const ACCENT = color.gameInsider;
 const STAGES = ['roles', 'quiz', 'vote', 'result'] as const;
-const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.wav');
-const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.wav');
-const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.wav');
-const WIN_SOUND = require('../../../assets/sounds/result-win.wav');
-const LOSS_SOUND = require('../../../assets/sounds/result-loss.wav');
+const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.m4a');
+const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.m4a');
+const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.m4a');
+const WIN_SOUND = require('../../../assets/sounds/result-win.m4a');
+const LOSS_SOUND = require('../../../assets/sounds/result-loss.m4a');
 
 void preload(TICK_SOUND);
 void preload(TIME_UP_SOUND);

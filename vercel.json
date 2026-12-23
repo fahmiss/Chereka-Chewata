@@ -1,5 +1,5 @@
 {
-  "buildCommand": "expo export -p web",
+  "buildCommand": "expo export -p web && node scripts/build-offline-manifest.mjs",
   "outputDirectory": "dist",
   "devCommand": "expo",
   "cleanUrls": true,
@@ -9,6 +9,12 @@
       "source": "/(apple-touch-icon.*\\.png|chereka-.*\\.png|icon-.*\\.png)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/(sw\\.js|offline-manifest\\.json)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" }
       ]
     }
   ],

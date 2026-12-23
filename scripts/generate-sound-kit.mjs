@@ -8,6 +8,7 @@
  *    generated here, so there is nothing to license.
  * 2. Normalizes every WAV in assets/sounds to one loudness per role, so no
  *    game is louder than another. Run it after any other sound script.
+ * 3. Encodes playback files to AAC, keeping the looping Bomb fuse as WAV.
  *
  *    node scripts/generate-sound-kit.mjs
  */
@@ -491,3 +492,5 @@ for (const name of readdirSync(outputDirectory).filter((file) => file.endsWith('
   const after = 20 * Math.log10(activeRms(out, sampleRate) || 1e-9);
   console.log(`${name.padEnd(30)} ${before.toFixed(1).padStart(6)} → ${after.toFixed(1).padStart(6)} dBFS`);
 }
+
+await import('./encode-sounds.mjs');

@@ -83,3 +83,5 @@ function explosion() {
 mkdirSync(outputDirectory, { recursive: true });
 writeFileSync(resolve(outputDirectory, 'bomb-fuse.wav'), wavBuffer(fuseLoop()));
 writeFileSync(resolve(outputDirectory, 'bomb-explosion.wav'), wavBuffer(explosion()));
+
+await import('./encode-sounds.mjs');

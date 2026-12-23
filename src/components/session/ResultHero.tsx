@@ -1,5 +1,6 @@
 import { LinearGradient } from 'expo-linear-gradient';
-import { Animated, Image, StyleSheet, Text, View } from 'react-native';
+import { Animated, StyleSheet, Text, View } from 'react-native';
+import { FallbackImage } from '../ui/FallbackImage';
 import { useResultReveal } from '../../theme/motion';
 import { alpha, color, glow, overlay, radius, space } from '../../theme/tokens';
 import { family, type } from '../../theme/typography';
@@ -7,8 +8,8 @@ import { family, type } from '../../theme/typography';
 export type ResultScene = 'caught' | 'celebrate';
 
 const SCENES: Record<ResultScene, number> = {
-  caught: require('../../../assets/illustrations/result-caught.jpg'),
-  celebrate: require('../../../assets/illustrations/result-celebrate.jpg'),
+  caught: require('../../../assets/illustrations/result-caught.webp'),
+  celebrate: require('../../../assets/illustrations/result-celebrate.webp'),
 };
 
 type Props = {
@@ -38,7 +39,7 @@ export function ResultHero({ scene, accent, title, detail, uiFont }: Props) {
         importantForAccessibility="no-hide-descendants"
       >
         <View style={[styles.band, { borderColor: alpha(accent, 0.3) }]}>
-          <Image source={SCENES[scene]} style={styles.image} resizeMode="cover" />
+          <FallbackImage source={SCENES[scene]} style={styles.image} resizeMode="cover" />
           <LinearGradient
             colors={[alpha(accent, 0), alpha(accent, 0.22), alpha(color.void, 0.55)]}
             locations={[0.35, 0.75, 1]}

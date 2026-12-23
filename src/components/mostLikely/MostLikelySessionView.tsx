@@ -31,8 +31,8 @@ function promptBody(text: string): string {
   return text.replace(/^who is most likely to\s+/i, '');
 }
 const STAGES = ['prompt', 'point', 'discuss', 'result'] as const;
-const COUNT_SOUND = require('../../../assets/sounds/most-likely-count.wav');
-const POINT_SOUND = require('../../../assets/sounds/most-likely-point.wav');
+const COUNT_SOUND = require('../../../assets/sounds/most-likely-count.m4a');
+const POINT_SOUND = require('../../../assets/sounds/most-likely-point.m4a');
 
 void preload(COUNT_SOUND);
 void preload(POINT_SOUND);

@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { lazy, Suspense, useEffect, useRef, type ReactNode } from 'react';
+import { Component, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { SessionControlsProvider } from '../../src/components/session/SessionControlsContext';
 import { Icon } from '../../src/components/ui/Icon';
@@ -106,17 +106,17 @@ const ManNegnSessionView = lazy(() =>
  * Impostor stays silent by design (playtested: quiet reveals read better).
  */
 const SIGNATURE_SOUNDS: Partial<Record<GameId, number>> = {
-  whos_the_liar: require('../../assets/sounds/signature-whos-the-liar.wav'),
-  taboo: require('../../assets/sounds/signature-taboo.wav'),
-  most_likely: require('../../assets/sounds/signature-most-likely.wav'),
-  bomb: require('../../assets/sounds/signature-bomb.wav'),
-  would_you_rather: require('../../assets/sounds/signature-would-you-rather.wav'),
-  quiz: require('../../assets/sounds/signature-quiz.wav'),
-  gimbar: require('../../assets/sounds/signature-gimbar.wav'),
-  mesob: require('../../assets/sounds/signature-mesob.wav'),
-  mizan: require('../../assets/sounds/signature-mizan.wav'),
-  wink_killer: require('../../assets/sounds/signature-wink-killer.wav'),
-  insider: require('../../assets/sounds/signature-insider.wav'),
+  whos_the_liar: require('../../assets/sounds/signature-whos-the-liar.m4a'),
+  taboo: require('../../assets/sounds/signature-taboo.m4a'),
+  most_likely: require('../../assets/sounds/signature-most-likely.m4a'),
+  bomb: require('../../assets/sounds/signature-bomb.m4a'),
+  would_you_rather: require('../../assets/sounds/signature-would-you-rather.m4a'),
+  quiz: require('../../assets/sounds/signature-quiz.m4a'),
+  gimbar: require('../../assets/sounds/signature-gimbar.m4a'),
+  mesob: require('../../assets/sounds/signature-mesob.m4a'),
+  mizan: require('../../assets/sounds/signature-mizan.m4a'),
+  wink_killer: require('../../assets/sounds/signature-wink-killer.m4a'),
+  insider: require('../../assets/sounds/signature-insider.m4a'),
 };
 
 /** Plays the game's signature once per session (restarts get it again). */
@@ -154,8 +154,35 @@ function withSessionControls<TSetup>(
   return (
     <SessionControlsProvider rules={rules} onRestartRound={restart}>
       {signature ? <SignatureCue source={signature} /> : null}
-      <Suspense fallback={<SessionLoading />}>{child}</Suspense>
+      <SessionChunkBoundary>
+        <Suspense fallback={<SessionLoading />}>{child}</Suspense>
+      </SessionChunkBoundary>
     </SessionControlsProvider>
+  );
+}
+
+class SessionChunkBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  render() {
+    if (this.state.failed) return <SessionUnavailable />;
+    return this.props.children;
+  }
+}
+
+function SessionUnavailable() {
+  const { t, uiFont } = useT();
+  const font = uiFont ? { fontFamily: uiFont } : null;
+  return (
+    <Screen accent={color.brandPrimary} style={styles.fallback}>
+      <Text style={[type.displayMd, styles.title, font]}>{t('offline.playBlockedTitle')}</Text>
+      <Text style={[type.body, styles.body, font]}>{t('offline.playBlockedBody')}</Text>
+      <PrimaryButton label={t('game.backHome')} icon="home" onPress={() => router.replace('/home')} />
+    </Screen>
   );
 }
 

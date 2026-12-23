@@ -45,10 +45,10 @@ import { HoldCore } from '../session/HoldToReveal';
 
 const ACCENT = color.gameLiar;
 const LIAR_STAGES = ['reveal', 'answers', 'vote', 'result'] as const;
-const REVEAL_SOUND = require('../../../assets/sounds/secret-reveal.wav');
-const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.wav');
-const WIN_SOUND = require('../../../assets/sounds/result-win.wav');
-const LOSS_SOUND = require('../../../assets/sounds/result-loss.wav');
+const REVEAL_SOUND = require('../../../assets/sounds/secret-reveal.m4a');
+const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.m4a');
+const WIN_SOUND = require('../../../assets/sounds/result-win.m4a');
+const LOSS_SOUND = require('../../../assets/sounds/result-loss.m4a');
 
 void preload(REVEAL_SOUND);
 void preload(VERDICT_SOUND);

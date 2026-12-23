@@ -19,7 +19,7 @@ One Expo app. Earliest build keeps navigation minimal:
 | Quiz mode choice | Pass & Play or Compete, selected before Quiz setup |
 | Setup chain | Players → categories → content level → options → review |
 | Session | State-machine-driven gameplay screens |
-| Settings | Language, sound, vibration, reduce motion, legal |
+| Settings | Language, sound, vibration, reduce motion, optional web offline downloads, legal |
 
 No mandatory onboarding carousel. No bottom tabs with empty destinations. Packs may open as a secondary screen later.
 
@@ -325,6 +325,10 @@ Rules of thumb:
 - iOS and Android from the same Expo project (EAS Build later for store binaries).
 - Screenshot / app-switcher blocking is deferred — do not reintroduce unless asked.
 - Haptics and sound are independently toggleable; respect Reduce Motion.
+- Native builds include gameplay content and assets. Web play stays online-first:
+  the service worker caches the shell and used files, and Settings may save an
+  optional Essential or Full package from `offline-manifest.json`. Do not put
+  secret words, roles, or votes in that cache metadata or in route params.
 
 ---
 

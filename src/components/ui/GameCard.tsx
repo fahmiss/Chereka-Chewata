@@ -1,6 +1,6 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
-import { Animated, Image, StyleSheet, Text, View } from 'react-native';
+import { Animated, StyleSheet, Text, View } from 'react-native';
 import type { GameCatalogEntry, GameId } from '../../domain/games';
 import { useT } from '../../i18n';
 import { localizedGame } from '../../i18n/gameCatalog';
@@ -10,6 +10,7 @@ import { family } from '../../theme/typography';
 import { GAME_ART } from '../brand/gameArt';
 import { Icon, type IconName } from './Icon';
 import { PressableScale } from './PressableScale';
+import { FallbackImage } from './FallbackImage';
 import { GlyphDisk } from './GlyphDisk';
 
 type Props = {
@@ -169,7 +170,7 @@ function WideArt({ game, height, ground }: ArtProps) {
   const artWidth = height * art.aspect;
   return (
     <View style={[styles.wideArt, { width: artWidth }]}>
-      <Image source={art.source} style={styles.fill} resizeMode="cover" />
+      <FallbackImage source={art.source} style={styles.fill} resizeMode="cover" />
       {/* Scrim before fade, so the fade also swallows the scrim's left edge. */}
       <LinearGradient
         colors={[alpha(color.void, 0), alpha(color.void, 0.55)]}
@@ -199,7 +200,7 @@ function HalfArt({ game, width, height, ground }: ArtProps & { width: number }) 
     <>
       {art ? (
         width > 0 ? (
-          <Image
+          <FallbackImage
             source={art.source}
             style={[
               styles.halfImage,

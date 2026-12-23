@@ -26,6 +26,7 @@ import { SetupProvider } from '../src/domain/impostor/SetupContext';
 import { LiarSessionProvider } from '../src/domain/liar/SessionContext';
 import { LiarSetupProvider } from '../src/domain/liar/SetupContext';
 import { SettingsProvider } from '../src/domain/settings/SettingsContext';
+import { OfflineProvider } from '../src/offline/OfflineContext';
 import { MostLikelySessionProvider } from '../src/domain/mostLikely/SessionContext';
 import { MostLikelySetupProvider } from '../src/domain/mostLikely/SetupContext';
 import { TabooSessionProvider } from '../src/domain/taboo/SessionContext';
@@ -88,6 +89,7 @@ export default function RootLayout() {
     <GestureHandlerRootView style={styles.root}>
       {ready ? (
       <SettingsProvider>
+        <OfflineProvider>
         <SetupProvider>
           <LiarSetupProvider>
             <TabooSetupProvider>
@@ -134,6 +136,7 @@ export default function RootLayout() {
             </TabooSetupProvider>
           </LiarSetupProvider>
         </SetupProvider>
+        </OfflineProvider>
       </SettingsProvider>
       ) : null}
       <AnimatedSplash ready={ready} />

@@ -41,8 +41,8 @@ import { useT } from '../../i18n';
 
 const ACCENT = color.gameMizan;
 const STAGES = ['peek', 'guess', 'reveal', 'result'] as const;
-const REVEAL_SOUND = require('../../../assets/sounds/mizan-reveal.wav');
-const WIN_SOUND = require('../../../assets/sounds/result-win.wav');
+const REVEAL_SOUND = require('../../../assets/sounds/mizan-reveal.m4a');
+const WIN_SOUND = require('../../../assets/sounds/result-win.m4a');
 
 void preload(REVEAL_SOUND);
 void preload(WIN_SOUND);

@@ -59,3 +59,5 @@ function pointCue() {
 mkdirSync(outputDirectory, { recursive: true });
 writeFileSync(resolve(outputDirectory, 'most-likely-count.wav'), wavBuffer(countdownBeat()));
 writeFileSync(resolve(outputDirectory, 'most-likely-point.wav'), wavBuffer(pointCue()));
+
+await import('./encode-sounds.mjs');

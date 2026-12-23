@@ -10,6 +10,14 @@ _Last updated: 2026-12-23._
 
 ## Open
 
+### Hybrid offline gameplay (2026-12-23)
+
+- [x] Keep online play available with no mandatory download
+- [x] Cache the web shell and resources as they are used
+- [x] Add optional Essential and Full downloads with sizes from the production manifest
+- [x] Keep native builds bundled and hide web download controls there
+- [ ] Physical-device checks: iOS Safari/PWA, Android Chrome/PWA, native airplane mode, storage eviction
+
 ### Large-screen layout (2026-12-23)
 
 - [x] Keep phone widths full-bleed; from 768px center a 720px column
@@ -369,7 +377,8 @@ Icons + splash are branded. Skip EAS build profiles until a store submit is real
 - Added the manifest and iOS standalone links to the SPA HTML template that
   Expo actually exports. The existing manifest and home-screen icons now let
   installed web shortcuts launch without the browser toolbar.
-- Web installation does not yet cache the app for offline startup.
+- Web installation can cache the app shell for a later offline start. Optional
+  Essential and Full packages are saved only after the player asks.
 
 ### Tighter Liar, Most Likely, and Bomb loops (2026-10-15)
 

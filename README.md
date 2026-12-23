@@ -1,7 +1,7 @@
 # Chereka Chewata
 
 <p align="center">
-  <img src="assets/illustrations/wordmark.png" alt="Chereka Chewata" width="320" />
+  <img src="assets/illustrations/wordmark.webp" alt="Chereka Chewata" width="320" />
 </p>
 
 > Pass the phone. Start the chaos. — ጨረቃ ጨዋታ
@@ -29,8 +29,12 @@ https://chereka-chewata.vercel.app in **Safari**, wait until the page finishes
 loading, then Add to Home Screen again — the preview must show the yellow moon
 before you tap Add. Old shortcuts never update themselves.
 
-This web install still needs a connection to start; offline support is currently
-provided by native builds.
+The website can be opened and played immediately with no download. After a first
+online visit, the app shell is saved automatically, and games you actually play
+can work offline later if their required files are still on the device. Optional
+Essential and Full downloads live in Settings. Native builds already include the
+games and do not ask for those downloads. Browsers may later clear saved files,
+so offline web play is helpful rather than permanent.
 
 ## Current status
 
@@ -39,6 +43,8 @@ provided by native builds.
 - Family and Friends start selected in social games; Spicy is shown as Coming soon.
 - Amharic and Mixed decks remain in the repository behind feature flags for a later native-reviewed release.
 - Native builds bundle all gameplay content for offline sessions.
+- Web play stays available online without a download; Settings can save an
+  optional offline package after sizes are read from the production manifest.
 - No account or gameplay backend is required.
 - The `main` branch deploys automatically to Vercel.
 
@@ -172,10 +178,13 @@ npm run typecheck
 npm run validate:content
 npm run test:party-rules
 npx expo export -p web
+node scripts/build-offline-manifest.mjs
+npm run test:offline
 ```
 
 The production web export is written to `dist/` and deployed using
-[`vercel.json`](vercel.json).
+[`vercel.json`](vercel.json). The web build writes `offline-manifest.json` from
+that export so Settings can show real Essential and Full download sizes.
 
 ## Project layout
 

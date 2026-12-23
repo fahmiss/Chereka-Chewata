@@ -53,12 +53,12 @@ import { ScreenFrame } from '../ui/ScreenFrame';
 const ACCENT = color.gameGimbar;
 const STAGES = ['ready', 'play', 'summary', 'result'] as const;
 const FLASH_MS = 650;
-const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.wav');
-const PASS_SOUND = require('../../../assets/sounds/gimbar-pass.wav');
-const COUNT_SOUND = require('../../../assets/sounds/most-likely-count.wav');
-const GO_SOUND = require('../../../assets/sounds/most-likely-point.wav');
-const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.wav');
-const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.wav');
+const CORRECT_SOUND = require('../../../assets/sounds/taboo-correct.m4a');
+const PASS_SOUND = require('../../../assets/sounds/gimbar-pass.m4a');
+const COUNT_SOUND = require('../../../assets/sounds/most-likely-count.m4a');
+const GO_SOUND = require('../../../assets/sounds/most-likely-point.m4a');
+const TICK_SOUND = require('../../../assets/sounds/taboo-last-three.m4a');
+const TIME_UP_SOUND = require('../../../assets/sounds/taboo-time-up.m4a');
 
 void preload(CORRECT_SOUND);
 void preload(PASS_SOUND);

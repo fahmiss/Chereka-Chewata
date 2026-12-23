@@ -15,7 +15,7 @@ import { Icon } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
 import { GlyphDisk } from '../ui/GlyphDisk';
 
-const REVEAL_SOUND = require('../../../assets/sounds/secret-reveal.wav');
+const REVEAL_SOUND = require('../../../assets/sounds/secret-reveal.m4a');
 void preload(REVEAL_SOUND);
 
 const HOLD_RING = 168;

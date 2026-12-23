@@ -25,6 +25,12 @@ export default function Root({ children }: PropsWithChildren) {
         <link rel="icon" type="image/png" sizes="192x192" href="/chereka-192.png" />
         <link rel="icon" type="image/png" sizes="512x512" href="/chereka-512.png" />
         <link rel="manifest" href="/manifest.webmanifest" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}",
+          }}
+        />
         <ScrollViewStyleReset />
         <style dangerouslySetInnerHTML={{ __html: darkCanvas }} />
       </head>

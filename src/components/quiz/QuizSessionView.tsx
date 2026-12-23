@@ -37,8 +37,8 @@ const LETTER_COLORS = [
   color.gameMostLikely,
   color.gameTaboo,
 ] as const;
-const CORRECT_SOUND = require('../../../assets/sounds/quiz-correct.wav');
-const INCORRECT_SOUND = require('../../../assets/sounds/quiz-incorrect.wav');
+const CORRECT_SOUND = require('../../../assets/sounds/quiz-correct.m4a');
+const INCORRECT_SOUND = require('../../../assets/sounds/quiz-incorrect.m4a');
 
 void preload(CORRECT_SOUND);
 void preload(INCORRECT_SOUND);

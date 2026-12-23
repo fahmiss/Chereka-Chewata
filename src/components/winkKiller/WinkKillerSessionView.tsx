@@ -46,9 +46,9 @@ import { useT } from '../../i18n';
 
 const ACCENT = color.gameWinkKiller;
 const STAGES = ['roles', 'play', 'result'] as const;
-const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.wav');
-const WIN_SOUND = require('../../../assets/sounds/result-win.wav');
-const LOSS_SOUND = require('../../../assets/sounds/result-loss.wav');
+const VERDICT_SOUND = require('../../../assets/sounds/verdict-sting.m4a');
+const WIN_SOUND = require('../../../assets/sounds/result-win.m4a');
+const LOSS_SOUND = require('../../../assets/sounds/result-loss.m4a');
 
 void preload(VERDICT_SOUND);
 void preload(WIN_SOUND);

@@ -132,3 +132,5 @@ mkdirSync(outputDirectory, { recursive: true });
 for (const [filename, samples] of Object.entries(sounds)) {
   writeFileSync(resolve(outputDirectory, filename), wavBuffer(samples));
 }
+
+await import('./encode-sounds.mjs');
