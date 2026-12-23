@@ -123,8 +123,7 @@ export const am: Record<MessageKey, string> = {
 
   'consent.eyebrow': 'አማራጭ የሙከራ ትንታኔ',
   'consent.title': 'ጨዋታዎቹን ለማሻሻል ትረዳላችሁ?',
-  'consent.body':
-    'ስም-አልባ የጨዋታ፣ የጊዜ እና የብልሽት ቆጠራ ፍቀዱ። የተጫዋች ስሞች፣ ምስጢር ቃላት፣ ሚናዎች እና ድምጾች በዚህ ስልክ ይቀራሉ። በኋላ ከቅንብሮች መቀየር ትችላላችሁ።',
+  'consent.body': 'ስም-አልባ የጨዋታ፣ የጊዜ እና የብልሽት ቆጠራ። በኋላ ከቅንብሮች መቀየር ትችላላችሁ።',
   'consent.accept': 'ፍቀድ',
   'consent.decline': 'አይ አመሰግናለሁ',
 
@@ -151,8 +150,10 @@ export const am: Record<MessageKey, string> = {
   'feedback.telegram': 'ወይም በቴሌግራም ይጻፉልን',
   'feedback.send': 'ላክ',
   'feedback.sending': 'በመላክ ላይ…',
-  'feedback.sentTitle': 'አመሰግናለን',
-  'feedback.sentBody': 'መልእክታችሁ ደርሷል። መገኛ ከተዉ፣ ልንመልስ እንችላለን።',
+  'feedback.sentTitle': 'አስተያየቱ ደርሷል',
+  'feedback.sentBody': 'አመሰግናለን። መገኛ ከተዉ፣ ልንመልስ እንችላለን።',
+  'feedback.savedTitle': 'በመሣሪያዎ ላይ ተቀምጧል',
+  'feedback.savedBody': 'ኢንተርኔት ሲመለስ እንልከዋለን።',
   'feedback.errorTitle': 'መላክ አልተቻለም',
   'feedback.errorBody': 'ግንኙነቱን አረጋግጡና እንደገና ሞክሩ። ጨዋታው አይቋረጥም።',
 

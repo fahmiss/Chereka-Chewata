@@ -40,14 +40,27 @@ async function persist() {
   await AsyncStorage.setItem(storageKeys.analyticsQueue, JSON.stringify(memory));
 }
 
+function queueId(payload: Record<string, unknown>) {
+  return String(
+    payload.submission_id ?? payload.event_id ?? payload.session_id ?? `${Date.now()}-${Math.random()}`,
+  );
+}
+
 export async function enqueue(payload: Record<string, unknown>) {
   await loadQueue();
+  const id = queueId(payload);
+  if (memory.some((item) => item.id === id)) return;
   memory.push({
-    id: String(payload.event_id ?? payload.session_id ?? `${Date.now()}-${Math.random()}`),
+    id,
     createdAt: new Date().toISOString(),
     payload,
   });
   await persist();
+}
+
+export async function hasQueuedId(id: string) {
+  await loadQueue();
+  return memory.some((item) => item.id === id);
 }
 
 export async function peekBatch(limit = 20) {

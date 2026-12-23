@@ -120,8 +120,7 @@ export const en = {
 
   'consent.eyebrow': 'Optional beta analytics',
   'consent.title': 'Help improve the games?',
-  'consent.body':
-    'Allow anonymous counts of games, playtime, and crashes. Player names, secret words, roles, and votes stay on this phone. You can change this later in Settings.',
+  'consent.body': 'Anonymous counts of games, playtime, and crashes. Change this later in Settings.',
   'consent.accept': 'Allow',
   'consent.decline': 'No thanks',
 
@@ -148,8 +147,10 @@ export const en = {
   'feedback.telegram': 'Or message us on Telegram',
   'feedback.send': 'Send',
   'feedback.sending': 'Sending…',
-  'feedback.sentTitle': 'Thanks',
-  'feedback.sentBody': 'Your note is in. If you left a contact, we may write back.',
+  'feedback.sentTitle': 'Feedback received',
+  'feedback.sentBody': 'Thanks. If you left a contact, we may write back.',
+  'feedback.savedTitle': 'Saved on your device',
+  'feedback.savedBody': 'We’ll send it when you’re back online.',
   'feedback.errorTitle': 'Could not send',
   'feedback.errorBody': 'Check the connection and try again. Your game is unaffected.',
 
@@ -315,7 +316,7 @@ export const en = {
   'setup.slipsEach': 'Slips each',
   'setup.slipsEachHint': 'Each player writes this many names or things.',
   'setup.addDeckSlips': 'Add deck slips',
-  'setup.addDeckSlipsHint': 'Two extra slips per player from the Gimbar deck, for groups short on ideas.',
+  'setup.addDeckSlipsHint': 'Two extra slips per player from the Gembar deck, for groups short on ideas.',
   'setup.mizanSubtitle': 'One clue, one hidden point between two opposites. Read each other’s minds.',
   'setup.modeTeamsHint': 'Teams race to a score. Together plays a set of rounds as one side.',
   'setup.modeLockedHint': 'Teams unlock with 4 or more players.',
@@ -790,7 +791,7 @@ export const en = {
   'quiz.easy': 'Easy',
   'quiz.medium': 'Medium',
   'quiz.hard': 'Hard',
-  'gimbar.name': 'Gimbar',
+  'gimbar.name': 'Gembar',
   'gimbar.tagline': 'Hold the phone to your forehead while friends act, hum and describe.',
   'gimbar.players': '2–20 players',
   'gimbar.duration': '~10 min',

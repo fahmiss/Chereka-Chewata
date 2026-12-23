@@ -10,6 +10,13 @@ _Last updated: 2026-12-23._
 
 ## Open
 
+### Feedback, consent, and Gembar name (2026-12-23)
+
+- [x] Show Feedback received only after the server confirms the note
+- [x] Queue feedback locally when offline or upload fails, then retry without duplicates
+- [x] Make the Home consent banner more compact
+- [x] Spell the forehead game Gembar in player-facing English
+
 ### Home Screen install prompt (2026-12-23)
 
 - [x] Suggest adding the web app to the Home Screen on phones, after the first visit or a finished game

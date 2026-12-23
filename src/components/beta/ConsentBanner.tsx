@@ -23,9 +23,10 @@ export function ConsentBanner() {
 
   return (
     <Surface contentStyle={styles.card}>
-      <Text style={[type.eyebrow, styles.label, font]}>{t('consent.eyebrow')}</Text>
-      <Text style={[type.titleMd, styles.title, font]}>{t('consent.title')}</Text>
-      <Text style={[type.bodySm, styles.body, font]}>{t('consent.body')}</Text>
+      <View style={styles.copy}>
+        <Text style={[type.bodyStrong, styles.title, font]}>{t('consent.title')}</Text>
+        <Text style={[type.bodySm, styles.body, font]}>{t('consent.body')}</Text>
+      </View>
       <View style={styles.row}>
         <PrimaryButton
           label={t('consent.accept')}
@@ -47,10 +48,10 @@ export function ConsentBanner() {
 }
 
 const styles = StyleSheet.create({
-  card: { padding: space[5], gap: space[3] },
-  label: { color: color.textMuted },
+  card: { paddingHorizontal: space[4], paddingVertical: space[3], gap: space[3] },
+  copy: { gap: 2 },
   title: { color: color.textPrimary },
   body: { color: color.textSecondary },
-  row: { flexDirection: 'row', gap: space[3] },
-  half: { flex: 1 },
+  row: { flexDirection: 'row', gap: space[2] },
+  half: { flex: 1, minHeight: 44, paddingVertical: 8 },
 });

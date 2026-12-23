@@ -11,11 +11,27 @@ import {
   referrer,
 } from './device';
 import { getInstallId, newEventId } from './ids';
-import { dropAnalyticsOnly, dropIds, enqueue, loadQueue, peekBatch } from './queue';
+import { dropAnalyticsOnly, dropIds, enqueue, hasQueuedId, loadQueue, peekBatch } from './queue';
 
 let flushing = false;
+let retryTimer: ReturnType<typeof setTimeout> | null = null;
+let flushWaiters: Array<() => void> = [];
 let appSessionId: string | null = null;
 let setupStartedAt: Record<string, number> = {};
+
+function notifyFlushWaiters() {
+  const waiters = flushWaiters;
+  flushWaiters = [];
+  for (const waiter of waiters) waiter();
+}
+
+function scheduleRetry() {
+  if (retryTimer || !isOnline()) return;
+  retryTimer = setTimeout(() => {
+    retryTimer = null;
+    void flushQueue();
+  }, 8000);
+}
 
 export function getAppSessionId() {
   return appSessionId;
@@ -72,6 +88,17 @@ export async function submitItem(payload: Record<string, unknown>) {
   await flushQueue();
 }
 
+export async function submitFeedback(payload: Record<string, unknown>) {
+  const submissionId = newEventId();
+  await enqueue({ ...payload, kind: 'feedback', submission_id: submissionId });
+  if (!isOnline()) {
+    scheduleRetry();
+    return 'queued' as const;
+  }
+  await flushQueue();
+  return (await hasQueuedId(submissionId)) ? ('queued' as const) : ('sent' as const);
+}
+
 export async function recordGameplay(payload: Record<string, unknown>) {
   if (getConsent() !== 'accepted') return;
   await enqueue({ kind: 'gameplay', ...payload });
@@ -123,7 +150,14 @@ export async function onConsentChanged(accepted: boolean) {
 }
 
 export async function flushQueue() {
-  if (flushing || !isOnline()) return;
+  if (flushing) {
+    await new Promise<void>((resolve) => {
+      flushWaiters.push(resolve);
+    });
+    await flushQueue();
+    return;
+  }
+  if (!isOnline()) return;
   flushing = true;
   try {
     await loadQueue();
@@ -143,16 +177,32 @@ export async function flushQueue() {
         items: batch.map((item) => item.payload),
       }),
     });
-    if (!response.ok) return;
-    await dropIds(batch.map((item) => item.id));
-    if ((await peekBatch(1)).length > 0) {
+    if (!response.ok) {
+      scheduleRetry();
+      return;
+    }
+    const body = (await response.json().catch(() => null)) as { accepted?: unknown } | null;
+    const accepted = new Set(
+      Array.isArray(body?.accepted) ? body.accepted.filter((id): id is string => typeof id === 'string') : [],
+    );
+    const drop = batch
+      .filter((item) => item.payload.kind !== 'feedback' || accepted.has(item.id))
+      .map((item) => item.id);
+    await dropIds(drop);
+    if (batch.some((item) => item.payload.kind === 'feedback' && !accepted.has(item.id))) {
+      scheduleRetry();
+    }
+    if ((await peekBatch(1)).length > 0 && drop.length > 0) {
       flushing = false;
+      notifyFlushWaiters();
       await flushQueue();
       return;
     }
   } catch {
     // Offline or ingest failure must never interrupt play.
+    scheduleRetry();
   } finally {
     flushing = false;
+    notifyFlushWaiters();
   }
 }

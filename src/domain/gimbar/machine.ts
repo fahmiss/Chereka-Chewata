@@ -18,7 +18,7 @@ export function createGimbarSession(
   sessionId: string = createId('sess'),
 ): GimbarSession | { error: string } {
   if (setup.players.length < GIMBAR_MIN_PLAYERS || setup.players.length > GIMBAR_MAX_PLAYERS) {
-    return { error: `Gimbar needs ${GIMBAR_MIN_PLAYERS}–${GIMBAR_MAX_PLAYERS} players.` };
+    return { error: `Gembar needs ${GIMBAR_MIN_PLAYERS}–${GIMBAR_MAX_PLAYERS} players.` };
   }
   if (setup.players.some((player) => !player.displayName.trim())) {
     return { error: 'Every player needs a name.' };

@@ -1,7 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { submitItem } from '../src/analytics/client';
+import { submitFeedback } from '../src/analytics/client';
 import { openTelegramSupport } from '../src/config/contact';
 import { isOnline, platformName } from '../src/analytics/device';
 import { Dialog } from '../src/components/ui/Dialog';
@@ -14,6 +14,7 @@ import { color, radius, space } from '../src/theme/tokens';
 import { type } from '../src/theme/typography';
 
 type Kind = 'general' | 'technical' | 'idea';
+type Outcome = 'sent' | 'queued' | null;
 
 export default function FeedbackScreen() {
   const { t, uiFont, language } = useT();
@@ -24,8 +25,7 @@ export default function FeedbackScreen() {
   const [message, setMessage] = useState('');
   const [contact, setContact] = useState('');
   const [busy, setBusy] = useState(false);
-  const [done, setDone] = useState(false);
-  const [error, setError] = useState(false);
+  const [outcome, setOutcome] = useState<Outcome>(null);
 
   const kinds = useMemo(
     () =>
@@ -40,10 +40,8 @@ export default function FeedbackScreen() {
   const send = async () => {
     if (!message.trim() || busy) return;
     setBusy(true);
-    setError(false);
     try {
-      await submitItem({
-        kind: 'feedback',
+      const result = await submitFeedback({
         feedback_kind: kind,
         message: message.trim(),
         contact: contact.trim() || null,
@@ -51,14 +49,19 @@ export default function FeedbackScreen() {
         platform: platformName(),
         interface_language: language,
       });
-      setDone(true);
+      setOutcome(result);
       setMessage('');
       setContact('');
     } catch {
-      setError(true);
+      setOutcome('queued');
     } finally {
       setBusy(false);
     }
+  };
+
+  const closeOutcome = () => {
+    setOutcome(null);
+    router.back();
   };
 
   return (
@@ -100,6 +103,7 @@ export default function FeedbackScreen() {
           ) : null}
           <SecondaryButton
             label={busy ? t('feedback.sending') : t('feedback.send')}
+            disabled={busy}
             onPress={() => {
               void send();
             }}
@@ -115,27 +119,24 @@ export default function FeedbackScreen() {
       </ScrollView>
 
       <Dialog
-        visible={done}
+        visible={outcome === 'sent'}
         icon="checkCircle"
         accent={color.success}
         title={t('feedback.sentTitle')}
         message={t('feedback.sentBody')}
         confirmLabel={t('common.gotIt')}
         confirmTone="honey"
-        onConfirm={() => {
-          setDone(false);
-          router.back();
-        }}
+        onConfirm={closeOutcome}
       />
       <Dialog
-        visible={error}
-        icon="alert"
-        accent={color.dangerUrgency}
-        title={t('feedback.errorTitle')}
-        message={t('feedback.errorBody')}
+        visible={outcome === 'queued'}
+        icon="checkCircle"
+        accent={color.brandPrimary}
+        title={t('feedback.savedTitle')}
+        message={t('feedback.savedBody')}
         confirmLabel={t('common.gotIt')}
         confirmTone="honey"
-        onConfirm={() => setError(false)}
+        onConfirm={closeOutcome}
       />
     </Screen>
   );

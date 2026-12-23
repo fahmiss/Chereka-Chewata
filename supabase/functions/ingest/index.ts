@@ -340,25 +340,32 @@ Deno.serve(async (req) => {
         const feedbackKind = asString(row.feedback_kind, 16);
         const message = scrubText(row.message, 2000);
         if (!feedbackKind || !['general', 'technical', 'idea'].includes(feedbackKind) || !message) continue;
-        const { data } = await supabase
-          .from('feedback_submissions')
-          .insert({
-            install_id: installId,
-            kind: feedbackKind,
-            message,
-            contact: scrubText(row.contact, 120),
-            interface_language: interfaceLanguage,
-            app_version: appVersion,
-            game_id: GAME_IDS.has(String(row.game_id)) ? row.game_id : null,
-            phase: asString(row.phase, 40),
-            platform,
-            browser_family: browserFamily,
-            online: asBool(row.online),
-            env,
-          })
-          .select('id')
-          .maybeSingle();
-        if (data?.id) accepted.push(data.id);
+        const submissionId = asUuid(row.submission_id);
+        const feedbackRow = {
+          install_id: installId,
+          kind: feedbackKind,
+          message,
+          contact: scrubText(row.contact, 120),
+          interface_language: interfaceLanguage,
+          app_version: appVersion,
+          game_id: GAME_IDS.has(String(row.game_id)) ? row.game_id : null,
+          phase: asString(row.phase, 40),
+          platform,
+          browser_family: browserFamily,
+          online: asBool(row.online),
+          env,
+          submission_id: submissionId,
+        };
+        if (submissionId) {
+          const { error } = await supabase.from('feedback_submissions').upsert(feedbackRow, {
+            onConflict: 'submission_id',
+            ignoreDuplicates: true,
+          });
+          if (!error) accepted.push(submissionId);
+        } else {
+          const { data } = await supabase.from('feedback_submissions').insert(feedbackRow).select('id').maybeSingle();
+          if (data?.id) accepted.push(data.id);
+        }
       } else if (kind === 'report') {
         const gameId = asString(row.game_id, 32);
         const cardId = asString(row.card_id, 80);

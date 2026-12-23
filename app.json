@@ -42,7 +42,7 @@
       [
         "expo-sensors",
         {
-          "motionPermission": "Chereka Chewata uses motion to detect forehead tilts in Gimbar."
+          "motionPermission": "Chereka Chewata uses motion to detect forehead tilts in Gembar."
         }
       ],
       "expo-asset"
