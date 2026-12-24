@@ -107,6 +107,39 @@ Deno.serve(async (req) => {
     return json({ ok: true });
   }
 
+  if (action === 'delete_install') {
+    const installId = typeof body.install_id === 'string' ? body.install_id.trim() : '';
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(installId)) {
+      return json({ error: 'invalid-install-id' }, 400);
+    }
+    const { error } = await supabase.rpc('delete_beta_install_data', { p_install_id: installId });
+    if (error) return json({ error: error.message }, 500);
+    return json({ ok: true });
+  }
+
+  if (action === 'delete_contact') {
+    const contact = typeof body.contact === 'string' ? body.contact.trim().slice(0, 120) : '';
+    if (!contact) return json({ error: 'invalid-contact' }, 400);
+    const { data, error } = await supabase.rpc('delete_beta_contact_data', { p_contact: contact });
+    if (error) return json({ error: error.message }, 500);
+    return json({ ok: true, deleted_installs: data ?? 0 });
+  }
+
+  if (action === 'delete_telegram') {
+    const username = typeof body.username === 'string' ? body.username.trim().slice(0, 64) : '';
+    const telegramUserId =
+      typeof body.telegram_user_id === 'number' && Number.isFinite(body.telegram_user_id)
+        ? Math.trunc(body.telegram_user_id)
+        : null;
+    if (!username && telegramUserId == null) return json({ error: 'invalid-telegram' }, 400);
+    const { data, error } = await supabase.rpc('delete_beta_telegram_data', {
+      p_telegram_user_id: telegramUserId,
+      p_username: username || null,
+    });
+    if (error) return json({ error: error.message }, 500);
+    return json({ ok: true, deleted_messages: data ?? 0 });
+  }
+
   let installs = supabase.from('installations').select('install_id, first_seen_at, last_seen_at, platform, env, analytics_consent');
   let sessions = supabase.from('app_sessions').select('app_session_id, install_id, started_at, env, is_pwa');
   let games = supabase.from('gameplay_sessions').select('*');

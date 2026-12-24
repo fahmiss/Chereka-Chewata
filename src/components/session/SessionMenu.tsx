@@ -58,7 +58,6 @@ export function SessionMenu({
               </View>
               <View style={styles.headingCopy}>
                 <Text style={[type.titleLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{t('session.gameMenu')}</Text>
-                <Text style={[type.bodySm, styles.subtitle, uiFont ? { fontFamily: uiFont } : null]}>{t('session.menuHint')}</Text>
               </View>
             </View>
 
@@ -68,7 +67,6 @@ export function SessionMenu({
             <View style={styles.divider} />
             <Toggle
               label={t('session.sound')}
-              hint={t('session.soundHint')}
               value={settings.soundEnabled}
               onPress={() => setSoundEnabled(!settings.soundEnabled)}
               accent={accent}
@@ -76,7 +74,6 @@ export function SessionMenu({
             <View style={styles.divider} />
             <Toggle
               label={t('session.vibration')}
-              hint={t('session.vibrationHint')}
               value={settings.vibrationEnabled}
               onPress={() => setVibrationEnabled(!settings.vibrationEnabled)}
               accent={accent}

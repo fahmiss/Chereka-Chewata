@@ -110,6 +110,15 @@
       h1.app-title { margin: 2px 0 0; font-size: 28px; letter-spacing: -0.03em; }
       .toolbar, nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
       .toolbar { margin-top: 18px; }
+      .deletion { display: grid; gap: 8px; margin-bottom: 18px; }
+      .deletion input {
+        width: 100%;
+        background: var(--void);
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 10px 12px;
+      }
       select, .toolbar button {
         background: var(--panel);
         color: inherit;
@@ -359,9 +368,36 @@
           : empty('No offline download events in this range.');
 
         $('feedback').innerHTML =
+          '<h2>Delete request</h2>' +
+          '<div class="item deletion">' +
+          '<p class="lede">Use the support ID, contact, or Telegram username from a privacy request.</p>' +
+          '<input id="delete-install" placeholder="Support ID" />' +
+          '<input id="delete-contact" placeholder="Contact email or phone" />' +
+          '<input id="delete-telegram" placeholder="Telegram username" />' +
+          '<button id="delete-request" class="quiet" type="button">Delete matching data</button>' +
+          '<p id="delete-status" class="meta"></p>' +
+          '</div>' +
           '<h2>Telegram</h2>' + messageList(data.telegram, 'telegram', 'No Telegram messages yet.') +
           '<h2>App feedback</h2>' + messageList(data.feedback, 'feedback', 'No app feedback yet.') +
           '<h2>Content reports</h2>' + messageList(data.reports, 'report', 'No content reports yet.');
+        const deleteButton = $('delete-request');
+        if (deleteButton) {
+          deleteButton.onclick = async () => {
+            const installId = $('delete-install').value.trim();
+            const contact = $('delete-contact').value.trim();
+            const username = $('delete-telegram').value.trim();
+            $('delete-status').textContent = 'Deleting…';
+            try {
+              if (installId) await api({ action: 'delete_install', install_id: installId });
+              if (contact) await api({ action: 'delete_contact', contact });
+              if (username) await api({ action: 'delete_telegram', username });
+              $('delete-status').textContent = 'Matching records deleted.';
+              await loadDashboard();
+            } catch (error) {
+              $('delete-status').textContent = error.message;
+            }
+          };
+        }
 
         $('quality').innerHTML = (data.errors || []).length
           ? '<div class="list">' + data.errors.map((row) => '<article class="item"><header><strong>' + escapeHtml(row.message) + '</strong><span class="meta">' + when(row.occurred_at) + '</span></header><div class="meta">' + escapeHtml([gameName(row.game_id), row.platform].filter(Boolean).join(' · ')) + '</div></article>').join('') + '</div>'

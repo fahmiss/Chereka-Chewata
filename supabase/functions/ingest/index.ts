@@ -172,6 +172,10 @@ function scrubText(value: unknown, max: number) {
   return text.replace(/\b[\w.+-]+@[\w.-]+\.\w+\b/g, '[redacted]');
 }
 
+function cleanContact(value: unknown, max: number) {
+  return asString(value, max);
+}
+
 async function hashKey(value: string) {
   const bytes = new TextEncoder().encode(value);
   const digest = await crypto.subtle.digest('SHA-256', bytes);
@@ -345,7 +349,7 @@ Deno.serve(async (req) => {
           install_id: installId,
           kind: feedbackKind,
           message,
-          contact: scrubText(row.contact, 120),
+          contact: cleanContact(row.contact, 120),
           interface_language: interfaceLanguage,
           app_version: appVersion,
           game_id: GAME_IDS.has(String(row.game_id)) ? row.game_id : null,
@@ -434,8 +438,26 @@ Deno.serve(async (req) => {
     }
   }
 
+  await maybePurgeExpiredData(supabase);
+
   return json({ ok: true, accepted }, 200, origin);
 });
+
+async function maybePurgeExpiredData(supabase: ReturnType<typeof createClient>) {
+  try {
+    const { data } = await supabase.from('beta_maintenance').select('last_purge_at').eq('id', 1).maybeSingle();
+    const lastPurge = data?.last_purge_at ? new Date(data.last_purge_at).getTime() : 0;
+    if (lastPurge && Date.now() - lastPurge < 20 * 60 * 60 * 1000) return;
+    const { error } = await supabase.rpc('purge_expired_beta_data');
+    if (error) return;
+    await supabase.from('beta_maintenance').upsert({
+      id: 1,
+      last_purge_at: new Date().toISOString(),
+    });
+  } catch {
+    // Retention must never interrupt ingest.
+  }
+}
 
 async function hitLimit(
   supabase: ReturnType<typeof createClient>,

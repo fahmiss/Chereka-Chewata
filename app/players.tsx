@@ -72,7 +72,6 @@ export default function PlayersScreen() {
         showsVerticalScrollIndicator={false}
       >
         <PageHeader
-          eyebrow={t('players.eyebrow')}
           title={t('players.title')}
           subtitle={t('players.subtitle')}
           action={

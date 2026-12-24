@@ -6,7 +6,7 @@ const MAX_BODY = 32_000;
 const MAX_MESSAGE = 2000;
 
 const WELCOME =
-  'Hi, this is Chereka Chewata support.\n\nSend feedback, a problem report, or a game idea in this chat. You can also use /feedback, /report, /suggest, or /contact.';
+  'Hi, this is Chereka Chewata support.\n\nSend feedback, a problem report, a game idea, or a privacy request in this chat. You can also use /feedback, /report, /suggest, or /contact. To ask us to delete your data, say so here and include the support ID from the Privacy Policy page if you have it.';
 
 const PROMPTS: Record<string, string> = {
   feedback: 'Send your feedback as the next message.',

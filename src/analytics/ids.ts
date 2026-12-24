@@ -10,8 +10,12 @@ function randomId() {
   });
 }
 
+export async function peekInstallId(): Promise<string | null> {
+  return AsyncStorage.getItem(storageKeys.installId);
+}
+
 export async function getInstallId(): Promise<string> {
-  const existing = await AsyncStorage.getItem(storageKeys.installId);
+  const existing = await peekInstallId();
   if (existing) return existing;
   const created = randomId();
   await AsyncStorage.setItem(storageKeys.installId, created);

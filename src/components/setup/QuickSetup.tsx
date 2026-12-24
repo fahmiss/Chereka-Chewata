@@ -81,10 +81,9 @@ export function QuickSetup({
   };
   return (
     <SetupScreen
-      stepLabel={t('setup.quick')}
       title={title}
       brushTitle
-      subtitle={subtitle ?? t('setup.readyDefault')}
+      subtitle={subtitle}
       accent={accent}
       primaryLabel={t('setup.startGame')}
       primaryDisabled={!canStart}

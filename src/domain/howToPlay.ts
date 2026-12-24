@@ -59,14 +59,14 @@ export const GAME_HOW_TO_PLAY: Record<GameId, string[]> = {
     'Tap the one the room agreed on, then move to the next dilemma.',
   ],
   bomb: [
-    'Read the category and heat the potato. Its ending time stays completely hidden.',
+    'Read the category and heat the potato. Its ending time stays hidden.',
     'Say a new valid answer (no repeats), then pass the phone.',
     'Whoever holds the phone when the potato becomes too hot loses the round.',
   ],
   quiz: [
-    'Each question has four choices. Pick one, then reveal the answer and a short explanation.',
+    'Each question has four choices. Pick one, then reveal the answer.',
     'Pass & Play is casual — no scores, just pass the phone.',
-    'Compete gives everyone the same number of questions, with matched difficulty each round. The starter rotates on rematch.',
+    'Compete: same number of questions, matched difficulty, one point per correct answer.',
   ],
   gimbar: [
     'The guesser holds the phone sideways on their forehead, screen facing the room.',
@@ -90,8 +90,8 @@ export const GAME_HOW_TO_PLAY: Record<GameId, string[]> = {
   ],
   insider: [
     'The Master knows the secret word and may only answer Yes, No, or I don’t know.',
-    'Phase 1: ask yes/no questions and find the word before time runs out.',
-    'Phase 2: one of you already knew it — vote to catch the Insider.',
+    'Ask yes-or-no questions and find the word before time runs out.',
+    'One player already knew the word. Vote to catch the Insider.',
   ],
   ewnet_weys_saks: [
     'Everyone privately writes a believable bluff, or submits the real answer if they know it.',

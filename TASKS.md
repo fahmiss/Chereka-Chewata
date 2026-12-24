@@ -10,6 +10,15 @@ _Last updated: 2026-12-24._
 
 ## Open
 
+### Pre-launch legal checklist (2026-12-24)
+
+- [ ] Review whether the standalone beta must name a legal operator, address, or registration details
+- [ ] Confirm whether Telegram alone is enough as the support and privacy contact under applicable law
+- [ ] Decide whether any age restriction or children notice is required before publishing one
+- [ ] Record the actual copyright holder internally before making a stronger public ownership claim
+- [ ] Confirm Vercel, Supabase, and Telegram log retention for provider records
+- [ ] Decide seller identity requirements before any later store listing
+
 ### Quieter surfaces (2026-12-23)
 
 - [x] Flatten decorative card, button, and icon-disk gradients

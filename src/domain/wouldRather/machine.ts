@@ -23,7 +23,7 @@ export function createWouldRatherSession(
     contentLanguage,
     count: Math.max(1, setup.cardCount),
   });
-  if (!deck.length) return { error: 'No dilemmas available for these filters.' };
+  if (!deck.length) return { error: 'No dilemmas match these categories and levels.' };
   recordPlayed('would_you_rather', deck[0]!.id);
   return {
     sessionId: createId('sess'),

@@ -29,8 +29,6 @@ export default function SettingsScreen() {
   const { t, uiFont } = useT();
   const [resetVisible, setResetVisible] = useState(false);
   const [resetDone, setResetDone] = useState(false);
-  const [privacyVisible, setPrivacyVisible] = useState(false);
-  const [termsVisible, setTermsVisible] = useState(false);
   const [languageSoonVisible, setLanguageSoonVisible] = useState(false);
   const [consent, setConsentState] = useState(getConsent());
   const font = uiFont ? { fontFamily: uiFont } : null;
@@ -97,7 +95,6 @@ export default function SettingsScreen() {
           <NavRow
             icon="refresh"
             title={t('settings.resetLabel')}
-            hint={t('settings.resetHint')}
             font={font}
             onPress={() => setResetVisible(true)}
           />
@@ -107,7 +104,6 @@ export default function SettingsScreen() {
           <NavRow
             icon="pencil"
             title={t('settings.sendFeedback')}
-            hint={t('settings.feedbackHint')}
             font={font}
             onPress={() => router.push('/feedback' as '/settings')}
           />
@@ -138,14 +134,21 @@ export default function SettingsScreen() {
             icon="shield"
             title={t('settings.privacyPolicy')}
             font={font}
-            onPress={() => setPrivacyVisible(true)}
+            onPress={() => router.push('/privacy')}
           />
           <View style={styles.divider} />
           <NavRow
             icon="fileText"
             title={t('settings.termsOfService')}
             font={font}
-            onPress={() => setTermsVisible(true)}
+            onPress={() => router.push('/terms')}
+          />
+          <View style={styles.divider} />
+          <NavRow
+            icon="fileText"
+            title={t('settings.legalNotices')}
+            font={font}
+            onPress={() => router.push('/legal-notices')}
           />
         </Surface>
 
@@ -157,11 +160,6 @@ export default function SettingsScreen() {
             accessibilityLabel="Chereka Chewata"
           />
           <Text style={styles.amharic}>{AMHARIC}</Text>
-          {featureFlags.languageSelection ? null : (
-            <Text style={[type.bodySm, styles.languageComingSoon]}>
-              {t('settings.languageComingSoon')}
-            </Text>
-          )}
         </View>
       </ScrollView>
 
@@ -179,7 +177,7 @@ export default function SettingsScreen() {
             setResetDone(true);
           });
         }}
-        cancelLabel={t('common.back')}
+        cancelLabel={t('common.cancel')}
         onCancel={() => setResetVisible(false)}
       />
 
@@ -205,27 +203,6 @@ export default function SettingsScreen() {
         onConfirm={() => setLanguageSoonVisible(false)}
       />
 
-      <Dialog
-        visible={privacyVisible}
-        moon="ready"
-        accent={color.brandPrimary}
-        title={t('settings.privacyTitle')}
-        message={t('settings.privacyMessage')}
-        confirmLabel={t('common.gotIt')}
-        confirmTone="honey"
-        onConfirm={() => setPrivacyVisible(false)}
-      />
-
-      <Dialog
-        visible={termsVisible}
-        moon="ready"
-        accent={color.brandPrimary}
-        title={t('settings.termsTitle')}
-        message={t('settings.termsMessage')}
-        confirmLabel={t('common.gotIt')}
-        confirmTone="honey"
-        onConfirm={() => setTermsVisible(false)}
-      />
     </Screen>
   );
 }
@@ -316,10 +293,5 @@ const styles = StyleSheet.create({
     color: color.brandPrimary,
     fontFamily: family.ethiopic.medium,
     fontSize: 14,
-  },
-  languageComingSoon: {
-    color: color.textMuted,
-    marginTop: space[2],
-    textAlign: 'center',
   },
 });

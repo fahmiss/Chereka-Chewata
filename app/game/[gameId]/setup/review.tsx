@@ -25,7 +25,7 @@ import {
 } from '../../../../src/content/wouldRather';
 import { countQuizQuestions, getQuizCategories } from '../../../../src/content/quiz';
 import { getGame } from '../../../../src/domain/games';
-import { featureFlags, isContentLevelAvailable } from '../../../../src/config/features';
+import { isContentLevelAvailable } from '../../../../src/config/features';
 import { useBombSession } from '../../../../src/domain/bomb/SessionContext';
 import { useBombSetup } from '../../../../src/domain/bomb/SetupContext';
 import { useSession } from '../../../../src/domain/impostor/SessionContext';
@@ -181,7 +181,6 @@ function ManNegnQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('manNegn.name')}
-      subtitle={t('setup.manNegnSubtitle')}
       canStart={canStart}
       footerNote={canStart ? t('setup.manNegnReady') : t('setup.manNegnBlocked')}
       startError={startError}
@@ -229,7 +228,6 @@ function EwnetQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('ewnet.name')}
-      subtitle={t('setup.ewnetSubtitle')}
       canStart={canStart}
       footerNote={canStart && cardCount < setup.roundCount ? t('setup.availableRounds', { count: cardCount }) : useStartNote(canStart, cardCount)}
       startError={startError}
@@ -325,11 +323,6 @@ function QuizQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('quiz.name')}
-      subtitle={
-        setup.playMode === 'compete'
-          ? t('setup.quizCompeteSubtitle')
-          : t('setup.quizCasualSubtitle')
-      }
       canStart={canStart}
       footerNote={
         questionCount === 0
@@ -436,7 +429,6 @@ function BombQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('bomb.name')}
-      subtitle={t('setup.bombSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -498,9 +490,9 @@ function useContentLink(gameId: string, levels: string[]): QuickLink {
     value: availableLevels.length
       ? availableLevels.map((level) => t(`setup.${level}` as Parameters<typeof t>[0])).join(' + ')
       : t('setup.chooseContent'),
-    detail: featureFlags.spicyContent
-      ? t('setup.contentLevels')
-      : t('setup.contentLevelsSoon'),
+    detail: availableLevels.length
+      ? availableLevels.map((level) => t(`setup.${level}` as Parameters<typeof t>[0])).join(' · ')
+      : t('setup.contentLevels'),
     href: `/game/${gameId}/setup/content-level`,
   };
 }
@@ -766,7 +758,6 @@ function TabooQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('taboo.name')}
-      subtitle={t('setup.tabooSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -878,7 +869,6 @@ function MostLikelyQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('mostLikely.name')}
-      subtitle={t('setup.mostLikelySubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -960,7 +950,6 @@ function WouldRatherQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('wouldRather.name')}
-      subtitle={t('setup.wouldSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -1044,7 +1033,6 @@ function GimbarQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('gimbar.name')}
-      subtitle={t('setup.gimbarSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -1140,7 +1128,6 @@ function MesobQuickSetup({ gameId }: { gameId: string }) {
       accent={accent}
       title={t('mesob.name')}
       example="mesob"
-      subtitle={t('setup.mesobSubtitle')}
       canStart={canStart}
       footerNote={canStart ? undefined : t('setup.addPlayers420')}
       startError={startError}
@@ -1235,7 +1222,6 @@ function MizanQuickSetup({ gameId }: { gameId: string }) {
       accent={accent}
       title={t('mizan.name')}
       example="mizan"
-      subtitle={t('setup.mizanSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}
@@ -1332,7 +1318,6 @@ function WinkKillerQuickSetup({ gameId }: { gameId: string }) {
     <QuickSetup
       accent={accent}
       title={t('wink.name')}
-      subtitle={t('setup.winkSubtitle')}
       canStart={canStart}
       footerNote={canStart ? undefined : t('setup.addPlayers430')}
       startError={startError}
@@ -1425,7 +1410,6 @@ function InsiderQuickSetup({ gameId }: { gameId: string }) {
       accent={accent}
       title={t('insider.name')}
       example="insider"
-      subtitle={t('setup.insiderSubtitle')}
       canStart={canStart}
       footerNote={useStartNote(canStart, cardCount)}
       startError={startError}

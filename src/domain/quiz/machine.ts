@@ -78,7 +78,7 @@ export function createQuizSession(
     contentLanguage,
     count: setup.questionCount,
   });
-  if (!questions.length) return { error: 'No Quiz questions match these filters.' };
+  if (!questions.length) return { error: 'No questions match these categories and difficulty.' };
 
   return {
     sessionId: options.sessionId ?? createId('sess'),

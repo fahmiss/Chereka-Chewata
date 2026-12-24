@@ -17,7 +17,7 @@ type Props = {
   /** 1-based position in the setup flow; omit on the review step. */
   step?: number;
   totalSteps?: number;
-  stepLabel: string;
+  stepLabel?: string;
   title: string;
   subtitle?: string;
   children: ReactNode;
@@ -58,9 +58,11 @@ export function SetupScreen({
             <View style={styles.navRow}>
               <IconButton name="arrowLeft" label={t('setup.back')} onPress={() => router.back()} />
               <View style={styles.stepMeta}>
-                <Text style={[styles.stepLabel, uiFont ? { fontFamily: uiFont } : null]}>
-                  {stepLabel}
-                </Text>
+                {stepLabel ? (
+                  <Text style={[styles.stepLabel, uiFont ? { fontFamily: uiFont } : null]}>
+                    {stepLabel}
+                  </Text>
+                ) : null}
                 {step ? (
                   <Text style={[type.numeric, styles.stepCount]}>
                     {String(step).padStart(2, '0')}/{String(totalSteps).padStart(2, '0')}

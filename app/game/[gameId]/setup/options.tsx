@@ -50,7 +50,6 @@ function ImpostorOptions({ accent }: { accent: string }) {
     <SetupScreen
       stepLabel={t('setup.moreOptions')}
       title={t('setup.advanced')}
-      subtitle={t('setup.impostorAdvanced')}
       accent={accent}
       primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
@@ -94,7 +93,6 @@ function TabooOptions({ accent }: { accent: string }) {
     <SetupScreen
       stepLabel={t('setup.moreOptions')}
       title={t('setup.advanced')}
-      subtitle={t('setup.tabooAdvanced')}
       accent={accent}
       primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
