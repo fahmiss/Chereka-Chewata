@@ -117,7 +117,7 @@ export const termsOfService: LegalBlock[] = [
   {
     type: 'bullets',
     items: [
-      'copy, sell, or redistribute the app, cards, artwork, or audio except as allowed by the licenses in Legal Notices',
+      'copy, sell, or redistribute the app, cards, artwork, or audio except as allowed by their licenses',
       'interfere with the service, its security, or other people’s use of the beta',
       'send unlawful, abusive, or infringing material through feedback, reports, ratings, or Telegram',
       'share other people’s secrets or private details without permission',
@@ -126,7 +126,7 @@ export const termsOfService: LegalBlock[] = [
   { type: 'heading', text: 'Intellectual property' },
   {
     type: 'paragraph',
-    text: 'Chereka Chewata, including its name, branding, and original materials, is provided by the Chereka Chewata team. Third-party software, fonts, and sourced quiz material remain under their own licenses. Those licenses are listed in Legal Notices.',
+    text: 'Chereka Chewata, including its name, branding, and original materials, is provided by the Chereka Chewata team. Third-party software, fonts, and sourced quiz material remain under their own licenses.',
   },
   {
     type: 'paragraph',
@@ -155,18 +155,3 @@ export const termsOfService: LegalBlock[] = [
   { type: 'paragraph', text: 'Message @cherekachewatabot.' },
 ];
 
-export const legalNotices: LegalBlock[] = [
-  {
-    type: 'paragraph',
-    text: 'Chereka Chewata uses third-party material under these licenses:',
-  },
-  {
-    type: 'bullets',
-    items: [
-      'Expo and related open-source software, including MIT-licensed components where applicable',
-      'Bricolage Grotesque, Knewave, Noto Sans Ethiopic, and Space Mono, under the SIL Open Font License 1.1',
-      'three quiz items sourced from the UNESCO World Heritage Centre, marked CC-BY-SA IGO 3.0',
-    ],
-  },
-  { type: 'paragraph', text: 'Familiar party-game names in the app are labels for play.' },
-];

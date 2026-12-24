@@ -109,7 +109,6 @@ export const en = {
   'settings.termsTitle': 'Terms',
   'settings.termsMessage':
     'For private fun with people you trust. You are responsible for the content level your group chooses and for keeping secret screens away from other players. Full legal terms will ship with the store release.',
-  'settings.legalNotices': 'Legal Notices',
   'settings.languageComingSoon': 'Amharic menus and game cards coming soon',
   'settings.feedback': 'Feedback',
   'settings.feedbackHint': 'Tell us what worked, what broke, or what to add.',

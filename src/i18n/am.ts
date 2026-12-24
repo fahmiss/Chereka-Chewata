@@ -111,7 +111,6 @@ export const am: Record<MessageKey, string> = {
   'settings.termsTitle': 'ውሎች',
   'settings.termsMessage':
     'ለሚታመኑ ሰዎች የግል ደስታ። ቡድናችሁ የሚመርጠውን የይዘት ደረጃ እና ምስጢር ማያ ገጾችን ከሌሎች ተጫዋቾች ማራቅ ኃላፊነታችሁ ነው። ሙሉ ህጋዊ ውሎች ከመደብር ልቀት ጋር ይመጣሉ።',
-  'settings.legalNotices': 'Legal Notices',
   'settings.languageComingSoon': 'የአማርኛ ምናሌዎችና የጨዋታ ካርዶች በቅርቡ ይመጣሉ።',
   'settings.feedback': 'አስተያየት',
   'settings.feedbackHint': 'የሠራውን፣ የተበላሸውን ወይም የሚጨመረውን ንገሩን።',

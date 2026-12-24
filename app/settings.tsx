@@ -143,13 +143,6 @@ export default function SettingsScreen() {
             font={font}
             onPress={() => router.push('/terms')}
           />
-          <View style={styles.divider} />
-          <NavRow
-            icon="fileText"
-            title={t('settings.legalNotices')}
-            font={font}
-            onPress={() => router.push('/legal-notices')}
-          />
         </Surface>
 
         <View style={styles.brand}>

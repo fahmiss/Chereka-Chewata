@@ -120,7 +120,11 @@ export default function ContentLevelScreen() {
     <SetupScreen
       stepLabel={t('setup.content')}
       title={t('setup.contentTitle')}
-      subtitle={t('setup.contentIntro')}
+      subtitle={
+        featureFlags.spicyContent
+          ? t('setup.contentIntro')
+          : t('setup.contentIntroSoon')
+      }
       accent={accent}
       primaryLabel={t('setup.done')}
       primaryDisabled={!validation.contentOk || !validation.spicyOk || selectedCount === 0}
@@ -136,20 +140,23 @@ export default function ContentLevelScreen() {
       onPrimary={() => router.back()}
     >
       <View style={styles.list}>
-        {LEVELS.filter((level) => level.id !== 'spicy' || featureFlags.spicyContent).map((level, index) => (
+        {LEVELS.map((level, index) => {
+          const comingSoon = level.id === 'spicy' && !featureFlags.spicyContent;
+          return (
             <LevelRow
               key={level.id}
               index={index}
-              title={t(`setup.${level.id}` as 'setup.family' | 'setup.friends' | 'setup.spicy')}
-              body={t(`setup.${level.id}Body` as 'setup.familyBody' | 'setup.friendsBody' | 'setup.spicyBody')}
+              title={comingSoon ? t('setup.spicySoon') : t(`setup.${level.id}` as 'setup.family' | 'setup.friends' | 'setup.spicy')}
+              body={comingSoon ? t('setup.spicySoonBody') : t(`setup.${level.id}Body` as 'setup.familyBody' | 'setup.friendsBody' | 'setup.spicyBody')}
               icon={level.icon}
               accent={level.accent}
-              selected={setup.contentLevels.includes(level.id)}
+              selected={setup.contentLevels.includes(level.id) && !comingSoon}
               count={countFor([level.id])}
-              comingSoon={false}
+              comingSoon={comingSoon}
               onPress={() => onToggle(level.id)}
             />
-        ))}
+          );
+        })}
       </View>
 
       <Dialog
