@@ -327,8 +327,9 @@ Rules of thumb:
 - Haptics and sound are independently toggleable; respect Reduce Motion.
 - Native builds include gameplay content and assets. Web play stays online-first:
   the service worker caches the shell and used files, and Settings may save an
-  optional Essential or Full package from `offline-manifest.json`. Do not put
-  secret words, roles, or votes in that cache metadata or in route params.
+  optional Essential or Full package from `offline-manifest.json`. Play and Start
+  only check that cache when the phone is offline. Do not put secret words,
+  roles, or votes in that cache metadata or in route params.
 
 ---
 

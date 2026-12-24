@@ -129,8 +129,22 @@ async function precache(urls, kind, version) {
   }
 }
 
-async function cachedUrls() {
+async function cachedUrls(versions) {
   const found = new Set();
+  const wanted = (versions || []).filter(Boolean);
+  if (wanted.length) {
+    for (const version of wanted) {
+      const stores = await openVersionCaches(version);
+      for (const cache of stores) {
+        const requests = await cache.keys();
+        for (const request of requests) {
+          found.add(new URL(request.url).pathname);
+        }
+      }
+    }
+    return found;
+  }
+
   const keys = await caches.keys();
   for (const key of keys) {
     if (!key.startsWith('chereka-')) continue;
@@ -143,23 +157,43 @@ async function cachedUrls() {
   return found;
 }
 
-async function verify(urls, version) {
-  const missing = [];
-  for (const url of urls) {
-    const hit = await matchAny(url, version);
-    if (!hit) missing.push(url);
-  }
-  return missing;
+function hasCachedUrl(present, url) {
+  if (present.has(url)) return true;
+  if (url === '/' && present.has('/index.html')) return true;
+  if (url === '/index.html' && present.has('/')) return true;
+  return false;
 }
 
-async function cachedBytes(manifest) {
-  const present = await cachedUrls();
+async function verify(urls, version, present) {
+  const available = present || (await cachedUrls(version ? [version] : []));
+  return urls.filter((url) => !hasCachedUrl(available, url));
+}
+
+async function cachedBytes(manifest, present) {
+  const available = present || (await cachedUrls());
   const sizes = new Map((manifest.files || []).map((file) => [file.url, file.bytes]));
   let bytes = 0;
-  for (const url of present) {
+  for (const url of available) {
     bytes += sizes.get(url) || 0;
   }
   return bytes;
+}
+
+async function clearStaleCaches() {
+  const manifest = await loadManifest(false).catch(() => null);
+  const state = await readState();
+  const keepVersions = new Set([state.activeVersion, manifest && manifest.version].filter(Boolean));
+  const keep = new Set([META_CACHE]);
+  for (const version of keepVersions) {
+    keep.add(cacheName('shell', version));
+    keep.add(cacheName('runtime', version));
+    keep.add(cacheName('essential', version));
+    keep.add(cacheName('full', version));
+  }
+  const keys = await caches.keys();
+  await Promise.all(
+    keys.filter((key) => key.startsWith('chereka-') && !keep.has(key)).map((key) => caches.delete(key)),
+  );
 }
 
 async function offlineDocument() {
@@ -187,7 +221,12 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    (async () => {
+      await self.clients.claim();
+      await clearStaleCaches();
+    })(),
+  );
 });
 
 self.addEventListener('fetch', (event) => {
@@ -310,7 +349,6 @@ self.addEventListener('message', (event) => {
         const forceNetwork = data.type === 'CHECK_UPDATE' || data.type === 'DOWNLOAD';
         const manifest = await loadManifest(forceNetwork);
         const state = await readState();
-        const present = await cachedUrls();
 
         if (data.type === 'GET_STATUS' || data.type === 'CHECK_UPDATE') {
           let playable = manifest;
@@ -318,11 +356,12 @@ self.addEventListener('message', (event) => {
             const previous = await caches.match('/offline-manifest.prev.json');
             if (previous) playable = await previous.json();
           }
-          const essentialMissing = await verify(playable.packages.essential.urls, playable.version);
-          const fullMissing = await verify(playable.packages.full.urls, playable.version);
+          const present = await cachedUrls([playable.version, manifest.version, state.activeVersion]);
+          const essentialMissing = await verify(playable.packages.essential.urls, playable.version, present);
+          const fullMissing = await verify(playable.packages.full.urls, playable.version, present);
           const games = {};
           for (const [gameId, pack] of Object.entries(playable.games)) {
-            games[gameId] = (await verify(pack.urls, playable.version)).length === 0;
+            games[gameId] = (await verify(pack.urls, playable.version, present)).length === 0;
           }
           reply({
             type: 'STATUS',
@@ -331,7 +370,7 @@ self.addEventListener('message', (event) => {
             packages: manifest.packages,
             games,
             present: [...present],
-            cachedBytes: await cachedBytes(manifest),
+            cachedBytes: await cachedBytes(manifest, present),
             essentialReady: essentialMissing.length === 0 && playable.version === manifest.version,
             fullReady: fullMissing.length === 0 && playable.version === manifest.version,
             essentialMissing,
@@ -351,7 +390,7 @@ self.addEventListener('message', (event) => {
             postMessage: reply,
           });
           if (!ok) return;
-          const missing = await verify(pack.urls, manifest.version);
+          const missing = await verify(pack.urls, manifest.version, await cachedUrls([manifest.version]));
           if (missing.length) {
             reply({ type: 'ERROR', code: 'incomplete', missing });
             return;

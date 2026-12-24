@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Dialog } from '../components/ui/Dialog';
 import { Icon } from '../components/ui/Icon';
@@ -22,6 +22,10 @@ export function OfflineSettingsCard() {
   const [confirm, setConfirm] = useState<'essential' | 'full' | 'remove' | null>(null);
   const [gamesOpen, setGamesOpen] = useState(false);
   const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    void refresh({ checkUpdate: true });
+  }, [refresh]);
 
   if (!status) {
     return (
@@ -179,7 +183,7 @@ export function OfflineSettingsCard() {
             <SecondaryButton
               label={t('offline.checkUpdates')}
               onPress={() => {
-                void refresh();
+                void refresh({ checkUpdate: true });
               }}
             />
           )}

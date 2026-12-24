@@ -26,7 +26,7 @@ type OfflineContextValue = {
   downloading: Exclude<OfflinePackage, 'none'> | null;
   error: string | null;
   lastPack: Exclude<OfflinePackage, 'none'> | null;
-  refresh: () => Promise<void>;
+  refresh: (options?: { checkUpdate?: boolean }) => Promise<void>;
   download: (pack: Exclude<OfflinePackage, 'none'>) => Promise<void>;
   cancel: () => void;
   removeOptional: () => Promise<void>;
@@ -43,8 +43,8 @@ export function OfflineProvider({ children }: { children: ReactNode }) {
   const [error, setError] = useState<string | null>(null);
   const [lastPack, setLastPack] = useState<Exclude<OfflinePackage, 'none'> | null>(null);
 
-  const refresh = useCallback(async () => {
-    const next = await readOfflineStatus();
+  const refresh = useCallback(async (options?: { checkUpdate?: boolean }) => {
+    const next = await readOfflineStatus(options);
     setStatus(next);
   }, []);
 
@@ -53,18 +53,15 @@ export function OfflineProvider({ children }: { children: ReactNode }) {
       void refresh();
     });
     if (Platform.OS !== 'web') return;
-    const onOnline = () => {
-      void refresh();
+    const onConnectivity = () => {
+      const online = navigator.onLine;
+      setStatus((current) => (current ? { ...current, online } : current));
     };
-    window.addEventListener('online', onOnline);
-    window.addEventListener('offline', onOnline);
-    const timer = window.setInterval(() => {
-      void refresh();
-    }, 30000);
+    window.addEventListener('online', onConnectivity);
+    window.addEventListener('offline', onConnectivity);
     return () => {
-      window.removeEventListener('online', onOnline);
-      window.removeEventListener('offline', onOnline);
-      window.clearInterval(timer);
+      window.removeEventListener('online', onConnectivity);
+      window.removeEventListener('offline', onConnectivity);
     };
   }, [refresh]);
 

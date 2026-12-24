@@ -138,7 +138,62 @@ export async function probeOnline() {
   }
 }
 
-export async function readOfflineStatus(): Promise<OfflineStatus> {
+async function loadCachedManifest(): Promise<OfflineManifest | null> {
+  try {
+    const cached = await caches.match('/offline-manifest.json');
+    if (cached) return cached.json();
+  } catch {
+    // Fall through to a normal fetch, which the worker can still answer offline.
+  }
+  return loadManifest();
+}
+
+async function presentPathnames(): Promise<Set<string>> {
+  const found = new Set<string>();
+  if (typeof caches === 'undefined') return found;
+  const keys = await caches.keys();
+  await Promise.all(
+    keys
+      .filter((key) => key.startsWith('chereka-'))
+      .map(async (key) => {
+        const cache = await caches.open(key);
+        const requests = await cache.keys();
+        for (const request of requests) {
+          found.add(new URL(request.url).pathname);
+        }
+      }),
+  );
+  return found;
+}
+
+function hasCachedUrl(present: Set<string>, url: string) {
+  if (present.has(url)) return true;
+  if (url === '/' && present.has('/index.html')) return true;
+  if (url === '/index.html' && present.has('/')) return true;
+  return false;
+}
+
+function urlsReady(urls: string[], present: Set<string>) {
+  return urls.every((url) => hasCachedUrl(present, url));
+}
+
+async function gameReadyOffline(gameId: string) {
+  const stored = readState();
+  const manifest = await loadCachedManifest();
+  if (!manifest) {
+    return stored.packageReady === 'essential' || stored.packageReady === 'full';
+  }
+
+  const present = await presentPathnames();
+  const gameUrls = manifest.games[gameId]?.urls;
+  if (gameUrls?.length) return urlsReady(gameUrls, present);
+
+  if (stored.packageReady === 'full') return urlsReady(manifest.packages.full.urls, present);
+  if (stored.packageReady === 'essential') return urlsReady(manifest.packages.essential.urls, present);
+  return false;
+}
+
+export async function readOfflineStatus(options?: { checkUpdate?: boolean }): Promise<OfflineStatus> {
   const online = await probeOnline();
   const manifest = await loadManifest();
   const stored = readState();
@@ -165,7 +220,7 @@ export async function readOfflineStatus(): Promise<OfflineStatus> {
   let workerStatus: WorkerStatus | null = null;
   try {
     const reply = await ask<{ type: string } & WorkerStatus>({
-      type: online ? 'CHECK_UPDATE' : 'GET_STATUS',
+      type: online && options?.checkUpdate ? 'CHECK_UPDATE' : 'GET_STATUS',
     });
     if (reply.type === 'STATUS') workerStatus = reply;
   } catch {
@@ -226,11 +281,11 @@ export async function readOfflineStatus(): Promise<OfflineStatus> {
 }
 
 export async function isGameAvailableOffline(gameId: GameId | string) {
-  const status = await readOfflineStatus();
-  if (status.nativeBundled) return true;
-  if (status.online) return true;
-  if (status.packageReady === 'essential' || status.packageReady === 'full') return true;
-  return status.gamesReady.includes(gameId);
+  // Online play does not need a download, so Play and Start must not wait on
+  // the Settings inventory of every cached file.
+  if (typeof navigator === 'undefined' || navigator.onLine !== false) return true;
+  if (!isOfflineSupported()) return false;
+  return gameReadyOffline(String(gameId));
 }
 
 function listenDownload(

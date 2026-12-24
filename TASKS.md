@@ -4,7 +4,7 @@ Working tracker for what's shipped and what's next. Check items off as they land
 and add new ones at the top of **Open** as they come up. Keep entries specific
 enough to act on (file/area + why), not vague.
 
-_Last updated: 2026-12-23._
+_Last updated: 2026-12-24._
 
 ---
 
@@ -35,6 +35,13 @@ _Last updated: 2026-12-23._
 - [x] Show Amharic as Coming soon on the language gate and Settings
 - [x] Skip the first-launch language prompt while Amharic is locked
 - [x] Keep the public app in English until that review is signed off
+
+### Play and Start lag after offline caching (2026-12-24)
+
+- [x] Let online Play and Start continue without scanning every cached file
+- [x] Keep the full offline inventory for Settings, and check it on open, download, and update
+- [x] Stop the 30-second background cache scan; online/offline only flips the Settings flag
+- [x] Clear leftover caches from older deploys when the service worker activates
 
 ### Hybrid offline gameplay (2026-12-23)
 

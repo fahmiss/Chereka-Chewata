@@ -27,7 +27,7 @@ export async function registerOfflineWorker() {
   return null;
 }
 
-export async function readOfflineStatus(): Promise<OfflineStatus> {
+export async function readOfflineStatus(_options?: { checkUpdate?: boolean }): Promise<OfflineStatus> {
   return NATIVE_STATUS;
 }
 
