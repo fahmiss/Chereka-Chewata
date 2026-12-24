@@ -6,8 +6,8 @@ import { IconButton, Screen } from '../../../src/components/ui/Screen';
 import { useQuizSetup } from '../../../src/domain/quiz/SetupContext';
 import type { QuizPlayMode } from '../../../src/domain/quiz/types';
 import { useEnterAnimation } from '../../../src/theme/motion';
-import { alpha, color, overlay, radius, space } from '../../../src/theme/tokens';
-import { type } from '../../../src/theme/typography';
+import { color, space } from '../../../src/theme/tokens';
+import { family, type } from '../../../src/theme/typography';
 import { GlyphDisk } from '../../../src/components/ui/GlyphDisk';
 import { useT } from '../../../src/i18n';
 
@@ -43,7 +43,7 @@ export default function QuizModeScreen() {
       >
         <GlyphDisk icon="question" accent={color.gameQuiz} size={92} />
         <View style={styles.heading}>
-          <Text style={[type.eyebrow, { color: color.gameQuiz }, uiFont ? { fontFamily: uiFont } : null]}>{t('quiz.name')}</Text>
+          <Text style={[styles.modeLabel, uiFont ? { fontFamily: uiFont } : null]}>{t('quiz.name')}</Text>
           <Text style={[type.displayLg, styles.title, uiFont ? { fontFamily: uiFont } : null]}>{t('setup.quizModeTitle')}</Text>
           <Text style={[type.body, styles.subtitle, uiFont ? { fontFamily: uiFont } : null]}>{t('setup.quizModeBody')}</Text>
         </View>
@@ -57,11 +57,9 @@ export default function QuizModeScreen() {
               haptic="medium"
               onPress={() => choose(mode.id)}
               scaleTo={0.98}
-              style={styles.card}
+              style={[styles.card, mode.id === 'compete' ? styles.cardLast : null]}
             >
-              <View style={[styles.icon, { backgroundColor: alpha(color.gameQuiz, 0.14) }]}>
-                <Icon name={mode.icon} size={28} color={color.gameQuiz} />
-              </View>
+              <Icon name={mode.icon} size={22} color={color.textPrimary} />
               <View style={styles.copy}>
                 <Text style={[type.titleLg, styles.modeTitle]}>{mode.title}</Text>
                 <Text style={[type.body, styles.description]}>{mode.description}</Text>
@@ -90,6 +88,12 @@ const styles = StyleSheet.create({
   heading: {
     gap: space[2],
   },
+  modeLabel: {
+    color: color.textSecondary,
+    fontFamily: family.grotesque.semibold,
+    fontSize: 14,
+    lineHeight: 18,
+  },
   title: {
     color: color.textPrimary,
   },
@@ -99,25 +103,21 @@ const styles = StyleSheet.create({
     lineHeight: 26,
   },
   modes: {
-    gap: space[4],
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: color.borderSubtle,
   },
   card: {
-    minHeight: 184,
-    borderRadius: radius.large,
-    borderWidth: 1,
-    borderColor: alpha(color.gameQuiz, 0.35),
-    backgroundColor: overlay.glass,
-    padding: space[5],
-    gap: space[4],
+    minHeight: 88,
+    paddingVertical: space[4],
+    gap: space[3],
     flexDirection: 'row',
     alignItems: 'center',
+    borderBottomWidth: 1,
+    borderBottomColor: color.borderSubtle,
   },
-  icon: {
-    width: 56,
-    height: 56,
-    borderRadius: radius.medium,
-    alignItems: 'center',
-    justifyContent: 'center',
+  cardLast: {
+    borderBottomWidth: 0,
   },
   copy: {
     flex: 1,

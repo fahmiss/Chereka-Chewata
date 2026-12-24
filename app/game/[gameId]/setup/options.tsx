@@ -3,7 +3,6 @@ import type { ReactNode } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Segmented, Toggle } from '../../../../src/components/ui/Selectable';
 import { SetupScreen } from '../../../../src/components/ui/SetupScreen';
-import { Surface } from '../../../../src/components/ui/Surface';
 import { getGame } from '../../../../src/domain/games';
 import { useSetup } from '../../../../src/domain/impostor/SetupContext';
 import { useTabooSetup } from '../../../../src/domain/taboo/SetupContext';
@@ -11,28 +10,12 @@ import { color, overlay, space } from '../../../../src/theme/tokens';
 import { family, type } from '../../../../src/theme/typography';
 import { useT } from '../../../../src/i18n';
 
-function Group({
-  label,
-  children,
-  quiet = false,
-}: {
-  label: string;
-  children: ReactNode;
-  quiet?: boolean;
-}) {
-  if (quiet) {
-    return (
-      <View style={styles.quietGroup}>
-        <Text style={styles.quietGroupLabel}>{label}</Text>
-        {children}
-      </View>
-    );
-  }
+function Group({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <Surface contentStyle={styles.group}>
-      <Text style={[type.eyebrow, styles.groupLabel]}>{label}</Text>
+    <View style={styles.quietGroup}>
+      <Text style={styles.quietGroupLabel}>{label}</Text>
       {children}
-    </Surface>
+    </View>
   );
 }
 
@@ -69,11 +52,10 @@ function ImpostorOptions({ accent }: { accent: string }) {
       title={t('setup.advanced')}
       subtitle={t('setup.impostorAdvanced')}
       accent={accent}
-      quiet
       primaryLabel={t('setup.done')}
       onPrimary={() => router.back()}
     >
-      <Group label={t('setup.voting')} quiet>
+      <Group label={t('setup.voting')}>
         <Segmented<'group' | 'private'>
           accent={accent}
           value={setup.votingMode}
@@ -92,7 +74,7 @@ function ImpostorOptions({ accent }: { accent: string }) {
         />
       </Group>
 
-      <Group label={t('setup.round')} quiet>
+      <Group label={t('setup.round')}>
         <Toggle
           accent={accent}
           label={t('setup.randomStarter')}
@@ -133,13 +115,6 @@ function TabooOptions({ accent }: { accent: string }) {
 }
 
 const styles = StyleSheet.create({
-  group: {
-    padding: space[5],
-    gap: space[4],
-  },
-  groupLabel: {
-    color: color.textMuted,
-  },
   quietGroup: {
     gap: space[4],
     paddingVertical: space[2],

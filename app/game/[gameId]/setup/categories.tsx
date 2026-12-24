@@ -26,8 +26,6 @@ import { localizeText } from '../../../../src/content/localize';
 import { useEnterAnimation } from '../../../../src/theme/motion';
 import { alpha, color, overlay, radius, space } from '../../../../src/theme/tokens';
 import { type } from '../../../../src/theme/typography';
-import { usesPreviewLook } from '../../../../src/theme/previewLook';
-
 // One shared icon set, keyed by the standardized category vocabulary — every
 // game now draws from the same category ids (see content/categories/*.json),
 // so a single map keeps icons consistent instead of six near-duplicate ones.
@@ -150,7 +148,6 @@ export default function CategoriesScreen() {
       title={t('setup.categoriesTitle')}
       subtitle={t('setup.categoriesSubtitle')}
       accent={accent}
-      quiet={usesPreviewLook(gameId)}
       primaryLabel={t('setup.done')}
       primaryDisabled={!validation.categoriesOk}
       footerNote={!validation.categoriesOk ? t('setup.selectCategory') : undefined}

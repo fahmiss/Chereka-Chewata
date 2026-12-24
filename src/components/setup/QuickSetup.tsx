@@ -4,16 +4,14 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { GameExample, type ExampleGame } from './GameExample';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { StyleSheet, Text, View } from 'react-native';
-import { alpha, color, radius, space } from '../../theme/tokens';
+import { color, space } from '../../theme/tokens';
 import { type } from '../../theme/typography';
 import { Dialog } from '../ui/Dialog';
 import { Icon, type IconName } from '../ui/Icon';
 import { PressableScale } from '../ui/PressableScale';
 import { SetupScreen } from '../ui/SetupScreen';
-import { Surface } from '../ui/Surface';
 import { useT } from '../../i18n';
 import { useOfflinePlay } from '../../offline/useOfflinePlay';
-import { usesPreviewLook } from '../../theme/previewLook';
 
 export type QuickLink = {
   icon: IconName;
@@ -65,7 +63,6 @@ export function QuickSetup({
 }: Props) {
   const { t } = useT();
   const { gameId } = useLocalSearchParams<{ gameId: string }>();
-  const quiet = usesPreviewLook(String(gameId ?? ''));
   const { blocked, setBlocked, guard } = useOfflinePlay(String(gameId ?? ''));
   const [seenExample, setSeenExample] = useState(false);
   const [exampleOpen, setExampleOpen] = useState(false);
@@ -93,27 +90,15 @@ export function QuickSetup({
       primaryDisabled={!canStart}
       footerNote={footerNote}
       onPrimary={start}
-      quiet={quiet}
     >
-      {quiet ? (
-        <View style={styles.quietLinks}>
-          {links.map((link, index) => (
-            <View key={link.title}>
-              {index > 0 ? <QuickDivider quiet /> : null}
-              <QuickLinkRow link={link} accent={accent} quiet />
-            </View>
-          ))}
-        </View>
-      ) : (
-        <Surface contentStyle={styles.links}>
-          {links.map((link, index) => (
-            <View key={link.title}>
-              {index > 0 ? <QuickDivider /> : null}
-              <QuickLinkRow link={link} accent={accent} />
-            </View>
-          ))}
-        </Surface>
-      )}
+      <View style={styles.quietLinks}>
+        {links.map((link, index) => (
+          <View key={link.title}>
+            {index > 0 ? <QuickDivider /> : null}
+            <QuickLinkRow link={link} accent={accent} />
+          </View>
+        ))}
+      </View>
 
       {controls}
       {example ? <SecondaryButton label={t('setup.practice')} icon="book" onPress={() => { setStartAfterExample(false); setExampleOpen(true); }} /> : null}
@@ -125,15 +110,9 @@ export function QuickSetup({
       }} /> : null}
 
       {more ? (
-        quiet ? (
-          <View style={styles.quietLinks}>
-            <QuickLinkRow link={more} accent={accent} quiet />
-          </View>
-        ) : (
-          <Surface contentStyle={styles.links}>
-            <QuickLinkRow link={more} accent={accent} />
-          </Surface>
-        )
+        <View style={styles.quietLinks}>
+          <QuickLinkRow link={more} accent={accent} />
+        </View>
       ) : null}
 
       <Dialog
@@ -159,15 +138,7 @@ export function QuickSetup({
   );
 }
 
-function QuickLinkRow({
-  link,
-  accent,
-  quiet = false,
-}: {
-  link: QuickLink;
-  accent: string;
-  quiet?: boolean;
-}) {
+function QuickLinkRow({ link }: { link: QuickLink; accent: string }) {
   return (
     <PressableScale
       accessibilityRole="button"
@@ -175,15 +146,9 @@ function QuickLinkRow({
       onPress={() => router.push(link.href)}
       haptic="selection"
       scaleTo={0.985}
-      style={quiet ? styles.quietLink : styles.link}
+      style={styles.quietLink}
     >
-      {quiet ? (
-        <Icon name={link.icon} size={20} color={color.textPrimary} />
-      ) : (
-        <View style={[styles.linkIcon, { backgroundColor: alpha(accent, 0.12) }]}>
-          <Icon name={link.icon} size={20} color={accent} />
-        </View>
-      )}
+      <Icon name={link.icon} size={20} color={color.textPrimary} />
       <View style={styles.linkCopy}>
         <Text style={[type.bodyStrong, styles.linkTitle]}>{link.title}</Text>
         <Text style={[type.body, styles.linkValue]} numberOfLines={1}>
@@ -200,10 +165,7 @@ function QuickLinkRow({
 
 /** Card wrapping the inline controls for a game. */
 export function QuickControls({ children }: { children: ReactNode }) {
-  const { gameId } = useLocalSearchParams<{ gameId: string }>();
-  const quiet = usesPreviewLook(String(gameId ?? ''));
-  if (quiet) return <View style={styles.quietControls}>{children}</View>;
-  return <Surface contentStyle={styles.controls}>{children}</Surface>;
+  return <View style={styles.quietControls}>{children}</View>;
 }
 
 /** A labelled control (heading + hint) sitting above its input. */
@@ -234,29 +196,16 @@ export function QuickControlBlock({
   );
 }
 
-export function QuickDivider({ quiet }: { quiet?: boolean }) {
-  const { gameId } = useLocalSearchParams<{ gameId: string }>();
-  const preview = quiet ?? usesPreviewLook(String(gameId ?? ''));
-  return <View style={preview ? styles.quietDivider : styles.divider} />;
+export function QuickDivider() {
+  return <View style={styles.quietDivider} />;
 }
 
 const styles = StyleSheet.create({
-  links: {
-    paddingVertical: space[1],
-  },
   quietLinks: {
     paddingVertical: space[1],
     borderTopWidth: 1,
     borderBottomWidth: 1,
     borderColor: color.borderSubtle,
-  },
-  link: {
-    minHeight: 76,
-    paddingHorizontal: space[4],
-    paddingVertical: space[3],
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: space[3],
   },
   quietLink: {
     minHeight: 76,
@@ -264,13 +213,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: space[3],
-  },
-  linkIcon: {
-    width: 40,
-    height: 40,
-    borderRadius: radius.small,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   linkCopy: {
     flex: 1,
@@ -285,18 +227,9 @@ const styles = StyleSheet.create({
   linkDetail: {
     color: color.textMuted,
   },
-  divider: {
-    height: 1,
-    marginHorizontal: space[4],
-    backgroundColor: color.borderSubtle,
-  },
   quietDivider: {
     height: 1,
     backgroundColor: color.borderSubtle,
-  },
-  controls: {
-    padding: space[4],
-    gap: space[4],
   },
   quietControls: {
     paddingVertical: space[2],

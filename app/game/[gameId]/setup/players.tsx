@@ -16,8 +16,6 @@ import { useEnterAnimation } from '../../../../src/theme/motion';
 import { alpha, color, overlay, radius, space } from '../../../../src/theme/tokens';
 import { seatColor } from '../../../../src/theme/seats';
 import { family, type } from '../../../../src/theme/typography';
-import { usesPreviewLook } from '../../../../src/theme/previewLook';
-
 type RowProps = {
   index: number;
   name: string;
@@ -166,13 +164,11 @@ export default function PlayerSetupScreen() {
     (name, index) => name.length > 0 && names.indexOf(name) !== index,
   );
   const atLimit = setup.players.length >= MAX;
-  const quiet = usesPreviewLook(gameId);
 
   return (
     <SetupScreen
       stepLabel={t('setup.players')}
       title={t('setup.playersTitle')}
-      quiet={quiet}
       subtitle={
         isQuiz
           ? t('setup.quizPlayers')
@@ -214,9 +210,7 @@ export default function PlayerSetupScreen() {
       </View>
 
       <View style={styles.countRow}>
-        <Text style={quiet ? styles.quietCountLabel : [type.eyebrow, styles.countLabel]}>
-          {t('setup.atTableLabel')}
-        </Text>
+        <Text style={styles.quietCountLabel}>{t('setup.atTableLabel')}</Text>
         <Text style={[type.numeric, { color: accent }]}>
           {setup.players.length}/{MAX}
         </Text>
@@ -257,9 +251,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     marginTop: space[2],
-  },
-  countLabel: {
-    color: color.textMuted,
   },
   quietCountLabel: {
     color: color.textSecondary,

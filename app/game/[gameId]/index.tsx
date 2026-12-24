@@ -21,7 +21,7 @@ import { useT } from '../../../src/i18n';
 import { localizedGame } from '../../../src/i18n/gameCatalog';
 import { useAppLayout } from '../../../src/theme/layout';
 import { useEnterAnimation } from '../../../src/theme/motion';
-import { alpha, color, mix, radius, space } from '../../../src/theme/tokens';
+import { alpha, color, radius, space } from '../../../src/theme/tokens';
 import { family, type } from '../../../src/theme/typography';
 import { GlyphDisk } from '../../../src/components/ui/GlyphDisk';
 import { Icon } from '../../../src/components/ui/Icon';
@@ -29,7 +29,6 @@ import { Dialog } from '../../../src/components/ui/Dialog';
 import { FallbackImage } from '../../../src/components/ui/FallbackImage';
 import { useOfflinePlay } from '../../../src/offline/useOfflinePlay';
 import { markSetupStart, track } from '../../../src/analytics/client';
-import { usesPreviewLook } from '../../../src/theme/previewLook';
 
 /** Tall enough that the scene reads as a place, not a thumbnail. */
 const HERO_HEIGHT = 340;
@@ -73,8 +72,7 @@ export default function GameDetailsScreen() {
     playerCountLabel,
     sessionLengthLabel,
   } = localizedGame(game, t);
-  const preview = usesPreviewLook(game.id);
-  const ground = preview ? color.background : mix(color.background, game.accent, 0.14);
+  const ground = color.background;
   const returnToGames = () => {
     if (router.canGoBack()) {
       router.back();
@@ -120,57 +118,23 @@ export default function GameDetailsScreen() {
         </Animated.View>
 
         <View style={styles.steps}>
-          <Text
-            style={[
-              preview ? styles.howTo : type.eyebrow,
-              preview ? null : { color: game.accent },
-              uiFont ? { fontFamily: uiFont } : null,
-            ]}
-          >
+          <Text style={[styles.howTo, uiFont ? { fontFamily: uiFont } : null]}>
             {t('game.howToPlay')}
           </Text>
           {steps ? (
-            steps.map((step, index) =>
-              preview ? (
-                <View
-                  key={`${index}-${step.slice(0, 24)}`}
-                  style={[styles.previewStep, index === steps.length - 1 ? styles.previewStepLast : null]}
-                >
-                  <Text style={[styles.previewStepNumber, uiFont ? { fontFamily: uiFont } : null]}>
-                    {index + 1}
-                  </Text>
-                  <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
-                    {step}
-                  </Text>
-                </View>
-              ) : (
-                <View
-                  key={`${index}-${step.slice(0, 24)}`}
-                  style={[
-                    styles.step,
-                    {
-                      borderColor: alpha(game.accent, 0.16),
-                      backgroundColor: alpha(game.accent, 0.06),
-                    },
-                  ]}
-                >
-                  <View
-                    style={[
-                      styles.stepNumber,
-                      {
-                        backgroundColor: alpha(game.accent, 0.18),
-                        borderColor: alpha(game.accent, 0.5),
-                      },
-                    ]}
-                  >
-                    <Text style={[styles.stepNumberText, { color: game.accent }]}>{index + 1}</Text>
-                  </View>
-                  <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
-                    {step}
-                  </Text>
-                </View>
-              ),
-            )
+            steps.map((step, index) => (
+              <View
+                key={`${index}-${step.slice(0, 24)}`}
+                style={[styles.previewStep, index === steps.length - 1 ? styles.previewStepLast : null]}
+              >
+                <Text style={[styles.previewStepNumber, uiFont ? { fontFamily: uiFont } : null]}>
+                  {index + 1}
+                </Text>
+                <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
+                  {step}
+                </Text>
+              </View>
+            ))
           ) : (
             <Text style={[type.body, styles.stepText, uiFont ? { fontFamily: uiFont } : null]}>
               {t('game.rulesLater')}
@@ -354,27 +318,6 @@ const styles = StyleSheet.create({
   },
   previewStepLast: {
     borderBottomWidth: 0,
-  },
-  step: {
-    flexDirection: 'row',
-    gap: space[3],
-    alignItems: 'flex-start',
-    padding: space[4],
-    borderRadius: radius.medium,
-    borderWidth: 1,
-  },
-  stepNumber: {
-    width: 30,
-    height: 30,
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  stepNumberText: {
-    fontFamily: family.grotesque.bold,
-    fontSize: 15,
-    lineHeight: 18,
   },
   stepText: {
     color: color.textPrimary,
