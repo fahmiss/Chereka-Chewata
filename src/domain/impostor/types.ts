@@ -87,6 +87,8 @@ export type ImpostorSession = {
   eliminatedImpostorIds: string[];
   winner: 'crew' | 'impostor' | null;
   excludedWordIds: string[];
+  /** First-round starter, used so a rematch can avoid an immediate repeat. */
+  openingStarterId: string;
 };
 
 export const IMPOSTOR_MIN_PLAYERS = 3;

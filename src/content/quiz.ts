@@ -8,6 +8,7 @@ import type {
 } from '../domain/quiz/types';
 import { prioritizeFresh, reportedIds } from '../storage/contentHistory';
 import { matchesContentLanguage } from './localize';
+import { migrateCategoryIds } from './categoryMigration';
 
 const categories = categoriesJson as QuizCategory[];
 const questions = questionsJson as QuizQuestion[];
@@ -21,7 +22,13 @@ export function getQuizQuestions(options: {
   difficulty: QuizDifficultyFilter;
   contentLanguage?: ContentLanguage;
 }): QuizQuestion[] {
-  const selected = new Set(options.categoryIds);
+  const selected = new Set(
+    migrateCategoryIds(
+      'quiz',
+      options.categoryIds,
+      getQuizCategories().map((category) => category.id),
+    ),
+  );
   const language = options.contentLanguage ?? 'en';
   const hidden = reportedIds('quiz');
 

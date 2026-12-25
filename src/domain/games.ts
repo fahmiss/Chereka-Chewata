@@ -99,7 +99,7 @@ export const GAMES: GameCatalogEntry[] = [
   {
     id: 'gimbar',
     name: 'Gembar',
-    tagline: 'Hold the phone to your forehead while friends act, hum and describe.',
+    tagline: 'Hold the phone to your forehead while friends act in silence.',
     hook: 'Guess your forehead.',
     playerCountLabel: '2–20 players',
     sessionLengthLabel: '~10 min',

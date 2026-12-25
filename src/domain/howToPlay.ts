@@ -70,7 +70,7 @@ export const GAME_HOW_TO_PLAY: Record<GameId, string[]> = {
   ],
   gimbar: [
     'The guesser holds the phone sideways on their forehead, screen facing the room.',
-    'Everyone else acts, hums, and describes — never say the word.',
+    'Everyone else acts in silence. Never say the word.',
     'Tap the right half when you get it, left to pass. Most cards wins.',
   ],
   mesob: [

@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from 'react';
 import { getQuizCategories } from '../../content/quiz';
+import { migrateCategoryIds } from '../../content/categoryMigration';
 import { loadLastPlayerGroup, saveLastPlayerGroup } from '../../storage/players';
 import {
   createId,
@@ -55,6 +56,14 @@ export function QuizSetupProvider({ children }: { children: ReactNode }) {
   const [setup, setSetup] = useState<QuizSetup>(initialSetup);
   const [hydrated, setHydrated] = useState(false);
   const [lastGroup, setLastGroup] = useState<QuizPlayer[] | null>(null);
+
+  useEffect(() => {
+    const visible = getQuizCategories().map((category) => category.id);
+    setSetup((value) => ({
+      ...value,
+      categoryIds: migrateCategoryIds('quiz', value.categoryIds, visible),
+    }));
+  }, []);
 
   useEffect(() => {
     let active = true;

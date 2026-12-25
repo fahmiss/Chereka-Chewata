@@ -5764,7 +5764,7 @@
       "ባህላዊ",
       "መሣሪያ"
     ],
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "difficulty": "hard",
     "active": true
@@ -5787,7 +5787,7 @@
       "መንቀጥቀጥ",
       "መሣሪያ"
     ],
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "difficulty": "hard",
     "active": false
@@ -5810,7 +5810,7 @@
       "ባህላዊ",
       "ነፋስ"
     ],
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "difficulty": "hard",
     "active": true
@@ -5833,7 +5833,7 @@
       "ቤተ ክርስቲያን",
       "እጅ"
     ],
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "difficulty": "hard",
     "active": true
@@ -8611,7 +8611,7 @@
       "የእንጨት",
       "መጫወት"
     ],
-    "category_id": "ethiopia_and_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "difficulty": "medium",
     "active": true
@@ -8823,7 +8823,7 @@
       "Legend"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -8930,7 +8930,7 @@
       "song"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9106,7 +9106,7 @@
       "Addis"
     ],
     "difficulty": "hard",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopia_and_culture",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9124,7 +9124,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9143,7 +9143,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9162,7 +9162,7 @@
       "Esatu Se"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9181,7 +9181,7 @@
       "1888"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9200,7 +9200,7 @@
       "Stage"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9219,7 +9219,7 @@
       "Song"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9238,7 +9238,7 @@
       "Song"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9257,7 +9257,7 @@
       "Song"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9276,7 +9276,7 @@
       "Humanitarian"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9295,7 +9295,7 @@
       "Ethiopian-Irish"
     ],
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_movies_tv",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9314,7 +9314,7 @@
       "Dance"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9333,7 +9333,7 @@
       "Love Me JeJe"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9352,7 +9352,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9371,7 +9371,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9390,7 +9390,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9409,7 +9409,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9428,7 +9428,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9447,7 +9447,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9466,7 +9466,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9485,7 +9485,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9504,7 +9504,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9523,7 +9523,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9542,7 +9542,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9561,7 +9561,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9580,7 +9580,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9599,7 +9599,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9618,7 +9618,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9637,7 +9637,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9656,7 +9656,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9675,7 +9675,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -9694,7 +9694,7 @@
       "Ethiopian"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [

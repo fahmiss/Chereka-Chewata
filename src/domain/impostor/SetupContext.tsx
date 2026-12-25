@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from 'react';
 import { getImpostorCategories } from '../../content/impostor';
+import { migrateCategoryIds } from '../../content/categoryMigration';
 import { loadLastPlayerGroup, saveLastPlayerGroup } from '../../storage/players';
 import {
   createId,
@@ -57,6 +58,14 @@ export function SetupProvider({ children }: { children: ReactNode }) {
   });
   const [hydrated, setHydrated] = useState(false);
   const [lastGroup, setLastGroup] = useState<Player[] | null>(null);
+
+  useEffect(() => {
+    const visible = getImpostorCategories().map((category) => category.id);
+    setSetup((prev) => ({
+      ...prev,
+      categoryIds: migrateCategoryIds('impostor', prev.categoryIds, visible),
+    }));
+  }, []);
 
   useEffect(() => {
     let active = true;

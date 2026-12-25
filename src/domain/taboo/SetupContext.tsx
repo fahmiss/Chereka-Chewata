@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from 'react';
 import { getTabooCategories } from '../../content/taboo';
+import { migrateCategoryIds } from '../../content/categoryMigration';
 import { loadLastPlayerGroup, saveLastPlayerGroup } from '../../storage/players';
 import {
   createId,
@@ -56,6 +57,14 @@ export function TabooSetupProvider({ children }: { children: ReactNode }) {
   });
   const [hydrated, setHydrated] = useState(false);
   const [lastGroup, setLastGroup] = useState<Player[] | null>(null);
+
+  useEffect(() => {
+    const visible = getTabooCategories().map((category) => category.id);
+    setSetup((prev) => ({
+      ...prev,
+      categoryIds: migrateCategoryIds('taboo', prev.categoryIds, visible),
+    }));
+  }, []);
 
   useEffect(() => {
     let active = true;

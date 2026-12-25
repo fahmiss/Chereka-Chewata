@@ -46,6 +46,8 @@ type Config<TSetup extends BasePlayerSetup> = {
   /** Fresh defaults, categories included. */
   defaults: () => TSetup;
   allCategoryIds: () => string[];
+  /** Rewrite stale in-memory category ids after a taxonomy change. */
+  migrateCategoryIds?: (categoryIds: string[]) => string[];
   /** Games without a category step always validate categories. */
   usesCategories: boolean;
 };
@@ -62,6 +64,14 @@ export function createPlayerSetup<TSetup extends BasePlayerSetup>(config: Config
     const [setup, setSetup] = useState<TSetup>(config.defaults);
     const [hydrated, setHydrated] = useState(false);
     const [lastGroup, setLastGroup] = useState<Player[] | null>(null);
+
+    useEffect(() => {
+      if (!config.migrateCategoryIds) return;
+      setSetup((prev) => ({
+        ...prev,
+        categoryIds: config.migrateCategoryIds!(prev.categoryIds),
+      }));
+    }, []);
 
     useEffect(() => {
       let active = true;

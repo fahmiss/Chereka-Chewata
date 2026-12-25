@@ -222,6 +222,8 @@ The app randomly selects a starting player after all roles are viewed.
 
 The Impostor may be selected first. Do not protect the Impostor from this; the risk is part of the familiar game.
 
+When Random starting player is on, a rematch must not pick the previous game’s starter if another player is available. Role assignment stays independent of who starts. When Random starting player is off, Player 1 starts every game.
+
 After the last secret is hidden, show **one shared clue screen**: who starts, the speaking order, and the clue rules. Do not step the phone through each player with “Next player.”
 
 ### Step 5: Give clues
@@ -335,7 +337,7 @@ For MVP, use a simple shared-team rule:
 - They are not told the other Impostor’s identity.
 - If the group accuses a regular player, both Impostors win.
 - If the group catches one Impostor, that player attempts the final word guess.
-- If the guess is wrong, the group must complete a second clue-and-vote cycle to catch the remaining Impostor.
+- If the guess is wrong, the group must complete a second clue-and-vote cycle to catch the remaining Impostor. The second cycle picks a new random starter among remaining players. Impostors are not blocked from starting.
 - The regular players win only after both Impostors are caught and neither successfully steals the round by guessing the word.
 
 Because this mode adds complexity, it may be deferred until after the one-Impostor MVP is stable.
@@ -2856,8 +2858,11 @@ session state and never route parameters.
 
 ## 23.4 Usability and shared session behavior (2026-10-31)
 
-- Private identity review requires a fresh handoff and hold-to-reveal. It never
-  shows the viewer's assignment or consumes a question or chance.
+- Private identity review starts by choosing who is reviewing, including solved
+  and out players. It then requires a fresh handoff and hold-to-reveal. It never
+  shows the selected reviewer's assignment or changes the current turn, guesses,
+  statuses, or Yes-count. Two-player games use the same picker so the wrong
+  player cannot be assumed.
 - Approved gameplay layout (2026-11-01): compact player and remaining-guesses
   context above a large purple brush “Who am I?” focal point. Keep instructions
   concise, Yes/No guidance next to the controls, and the existing button styles.

@@ -1,4 +1,5 @@
 import { getImpostorCategories } from '../../content/impostor';
+import { migrateCategoryIds } from '../../content/categoryMigration';
 import { createGameSession } from '../shared/createGameSession';
 import { createPlayerSetup } from '../shared/createPlayerSetup';
 import { defaultPlayers } from '../shared/utils';
@@ -27,6 +28,8 @@ const setup = createPlayerSetup<InsiderSetup>({
   maxPlayers: INSIDER_MAX_PLAYERS,
   defaults: defaultInsiderSetup,
   allCategoryIds: () => getImpostorCategories().map((category) => category.id),
+  migrateCategoryIds: (categoryIds) =>
+    migrateCategoryIds('insider', categoryIds, getImpostorCategories().map((category) => category.id)),
   usesCategories: true,
 });
 

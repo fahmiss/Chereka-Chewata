@@ -9,6 +9,7 @@ import type { ContentLanguage } from '../domain/settings/types';
 import { isContentLevelAvailable } from '../config/features';
 import { prioritizeFresh, reportedIds } from '../storage/contentHistory';
 import { matchesContentLanguage } from './localize';
+import { migrateCategoryIds } from './categoryMigration';
 
 const categories = categoriesJson as BombCategory[];
 const cards = cardsJson as BombCard[];
@@ -24,7 +25,13 @@ export function getBombCards(options: {
   contentLevels: ContentLevel[];
   contentLanguage?: ContentLanguage;
 }): BombCard[] {
-  const selectedCategories = new Set(options.categoryIds);
+  const selectedCategories = new Set(
+    migrateCategoryIds(
+      'bomb',
+      options.categoryIds,
+      getBombCategories().map((category) => category.id),
+    ),
+  );
   const selectedLevels = new Set(options.contentLevels.filter(isContentLevelAvailable));
   const language = options.contentLanguage ?? 'en';
 

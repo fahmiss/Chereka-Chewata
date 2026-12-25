@@ -18,6 +18,7 @@ export function createManNegnSession(setup: ManNegnSetup, contentLanguage: Conte
     revealIndex: 0, activePlayerId: ids[0]!, turnQuestions: 0, lives: Object.fromEntries(ids.map((id) => [id, 2])),
     statuses: Object.fromEntries(ids.map((id) => [id, 'playing'])), finishOrder: [], lastGuess: null,
     excludedIdentityIds: [...excludedIdentityIds, ...deck.map((item) => item.id)],
+    reviewerId: null,
   };
 }
 
@@ -58,13 +59,24 @@ export function answerNo(session: ManNegnSession): ManNegnSession {
 export function startGuess(session: ManNegnSession): ManNegnSession { return session.phase === 'play' ? { ...session, phase: 'guess' } : session; }
 export function cancelGuess(session: ManNegnSession): ManNegnSession { return session.phase === 'guess' ? { ...session, phase: 'play' } : session; }
 export function startReview(session: ManNegnSession): ManNegnSession {
-  return session.phase === 'play' ? { ...session, phase: 'review_handoff' } : session;
+  return session.phase === 'play' ? { ...session, phase: 'review_pick', reviewerId: null } : session;
+}
+export function cancelReview(session: ManNegnSession): ManNegnSession {
+  return session.phase === 'review_pick' ? { ...session, phase: 'play', reviewerId: null } : session;
+}
+export function chooseReviewer(session: ManNegnSession, playerId: string): ManNegnSession {
+  if (session.phase !== 'review_pick') return session;
+  if (!session.setup.players.some((player) => player.id === playerId)) return session;
+  return { ...session, reviewerId: playerId, phase: 'review_handoff' };
 }
 export function revealReview(session: ManNegnSession): ManNegnSession {
-  return session.phase === 'review_handoff' ? { ...session, phase: 'review' } : session;
+  return session.phase === 'review_handoff' && session.reviewerId ? { ...session, phase: 'review' } : session;
 }
 export function finishReview(session: ManNegnSession): ManNegnSession {
-  return session.phase === 'review' ? { ...session, phase: 'play' } : session;
+  return session.phase === 'review' ? { ...session, phase: 'play', reviewerId: null } : session;
+}
+export function currentReviewer(session: ManNegnSession) {
+  return session.setup.players.find((player) => player.id === session.reviewerId) ?? null;
 }
 
 export function resolveGuess(session: ManNegnSession, correct: boolean): ManNegnSession {

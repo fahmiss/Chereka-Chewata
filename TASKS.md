@@ -4,11 +4,25 @@ Working tracker for what's shipped and what's next. Check items off as they land
 and add new ones at the top of **Open** as they come up. Keep entries specific
 enough to act on (file/area + why), not vague.
 
-_Last updated: 2026-12-24._
+_Last updated: 2026-12-25._
 
 ---
 
 ## Open
+
+### Entertainment category split (2026-12-25)
+
+- [x] Separate Ethiopian and international entertainment in Impostor, Taboo, Quiz, Man Negn, and Bomb
+- [x] Hide categories that still have too few cards, keep leftover generic entertainment where it fits
+- [x] Preserve card IDs and migrate stale category selections
+- [ ] Expand hidden decks later: Impostor/Taboo global and Ethiopian movies, Quiz/Man Negn/Bomb celebrity categories
+
+### Playtest fixes (2026-12-25)
+
+- [x] Replace Gembar’s automatic Impostor/Taboo inheritance with a curated silent-acting library
+- [x] Avoid repeating the previous Impostor starter on Random Start rematches
+- [x] Pick a new random starter for Two-Impostor round two
+- [x] Let any Man Negn player, including solved or out, privately review others
 
 ### Pre-launch legal checklist (2026-12-24)
 

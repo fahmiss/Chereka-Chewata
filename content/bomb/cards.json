@@ -19,7 +19,7 @@
     "id": "bomb_eth_003",
     "prompt_en": "Ethiopian musicians",
     "prompt_am": "የኢትዮጵያ ሙዚቀኞች",
-    "category_id": "ethiopia_and_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true
   },
@@ -125,7 +125,7 @@
     "id": "bomb_eth_015",
     "prompt_en": "Ethiopian love songs",
     "prompt_am": "የኢትዮጵያ የፍቅር ዘፈኖች",
-    "category_id": "ethiopia_and_culture",
+    "category_id": "ethiopian_music",
     "content_level": "spicy",
     "tags": [
       "Dating"
@@ -425,7 +425,7 @@
     "id": "bomb_ent_001",
     "prompt_en": "Movie characters",
     "prompt_am": "የፊልም ገጸ ባሕርያት",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -433,7 +433,7 @@
     "id": "bomb_ent_002",
     "prompt_en": "Singers",
     "prompt_am": "ዘፋኞች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true
   },
@@ -441,7 +441,7 @@
     "id": "bomb_ent_003",
     "prompt_en": "TV shows",
     "prompt_am": "የቴሌቪዥን ፕሮግራሞች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -449,7 +449,7 @@
     "id": "bomb_ent_004",
     "prompt_en": "Superheroes",
     "prompt_am": "ልዕለ ኃያላን",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -457,7 +457,7 @@
     "id": "bomb_ent_005",
     "prompt_en": "Songs everyone knows",
     "prompt_am": "ሁሉም የሚያውቃቸው ዘፈኖች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "friends",
     "active": true
   },
@@ -465,7 +465,7 @@
     "id": "bomb_ent_006",
     "prompt_en": "Celebrities you would invite to dinner",
     "prompt_am": "ለእራት የምትጋብዟቸው ታዋቂ ሰዎች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_celebrities",
     "content_level": "friends",
     "active": true
   },
@@ -473,7 +473,7 @@
     "id": "bomb_ent_007",
     "prompt_en": "Cartoon characters",
     "prompt_am": "የካርቱን ገጸ ባሕርያት",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -481,7 +481,7 @@
     "id": "bomb_ent_008",
     "prompt_en": "Disney movies",
     "prompt_am": "የዲዝኒ ፊልሞች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -489,7 +489,7 @@
     "id": "bomb_ent_009",
     "prompt_en": "Musical instruments",
     "prompt_am": "የሙዚቃ መሣሪያዎች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true
   },
@@ -505,7 +505,7 @@
     "id": "bomb_ent_011",
     "prompt_en": "TV shows worth binge-watching",
     "prompt_am": "በተከታታይ ሊታዩ የሚገባቸው የቴሌቪዥን ፕሮግራሞች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "friends",
     "active": true
   },
@@ -513,7 +513,7 @@
     "id": "bomb_ent_012",
     "prompt_en": "Songs that fill the dance floor",
     "prompt_am": "የዳንስ መድረኩን የሚሞሉ ዘፈኖች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "friends",
     "active": true
   },
@@ -521,7 +521,7 @@
     "id": "bomb_ent_013",
     "prompt_en": "Famous movie quotes",
     "prompt_am": "ታዋቂ የፊልም ንግግሮች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "friends",
     "active": true
   },
@@ -529,7 +529,7 @@
     "id": "bomb_ent_014",
     "prompt_en": "Love songs",
     "prompt_am": "የፍቅር ዘፈኖች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "spicy",
     "tags": [
       "Dating"
@@ -540,7 +540,7 @@
     "id": "bomb_ent_015",
     "prompt_en": "Romantic movies",
     "prompt_am": "የፍቅር ፊልሞች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "spicy",
     "tags": [
       "Dating"
@@ -551,7 +551,7 @@
     "id": "bomb_ent_016",
     "prompt_en": "Celebrity couples",
     "prompt_am": "ታዋቂ ጥንዶች",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_celebrities",
     "content_level": "spicy",
     "tags": [
       "Couples"
@@ -1248,14 +1248,14 @@
   {
     "id": "bomb_cur_009",
     "prompt_en": "Famous movies",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
   {
     "id": "bomb_cur_010",
     "prompt_en": "Songs people dance to at parties",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "friends",
     "active": true
   },
@@ -1272,7 +1272,7 @@
   {
     "id": "bomb_ethx_002",
     "prompt_en": "Traditional Ethiopian musical instruments",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -1314,7 +1314,7 @@
   {
     "id": "bomb_ethx_006",
     "prompt_en": "Things you might hear in an Ethiopian song",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "friends",
     "active": true,
     "tags": [
@@ -1325,7 +1325,7 @@
   {
     "id": "bomb_now_001",
     "prompt_en": "Current Ethiopian singers",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -1337,7 +1337,7 @@
   {
     "id": "bomb_now_002",
     "prompt_en": "African artists with international hits",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -1349,7 +1349,7 @@
   {
     "id": "bomb_now_003",
     "prompt_en": "Celebrities with one-word stage names",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -1360,7 +1360,7 @@
   {
     "id": "bomb_now_004",
     "prompt_en": "Things fans do at a concert",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "friends",
     "active": true,
     "tags": [
@@ -1372,7 +1372,7 @@
   {
     "id": "bomb_now_005",
     "prompt_en": "Ethiopian TikTokers",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [

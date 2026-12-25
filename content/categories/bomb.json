@@ -7,58 +7,93 @@
     "name_am": "ኢትዮጵያ እና ባህል"
   },
   {
+    "id": "ethiopian_music",
+    "name_en": "Ethiopian Music",
+    "sort_order": 20,
+    "active": true,
+    "name_am": "የኢትዮጵያ ሙዚቃ"
+  },
+  {
+    "id": "ethiopian_celebrities",
+    "name_en": "Ethiopian Celebrities & Influencers",
+    "sort_order": 30,
+    "active": false,
+    "name_am": "የኢትዮጵያ ታዋቂዎች እና ተጽዕኖ ፈጣሪዎች"
+  },
+  {
+    "id": "global_music",
+    "name_en": "Global Music",
+    "sort_order": 40,
+    "active": true,
+    "name_am": "ዓለም አቀፍ ሙዚቃ"
+  },
+  {
+    "id": "global_movies_tv",
+    "name_en": "Global Movies & TV",
+    "sort_order": 50,
+    "active": true,
+    "name_am": "ዓለም አቀፍ ፊልም እና ቲቪ"
+  },
+  {
+    "id": "global_celebrities",
+    "name_en": "Global Celebrities & Influencers",
+    "sort_order": 60,
+    "active": false,
+    "name_am": "ዓለም አቀፍ ታዋቂዎች እና ተጽዕኖ ፈጣሪዎች"
+  },
+  {
+    "id": "entertainment_pop_culture",
+    "name_en": "Entertainment & Pop Culture",
+    "sort_order": 70,
+    "active": false,
+    "name_am": "መዝናኛ"
+  },
+  {
     "id": "food_and_drink",
     "name_en": "Food & Drink",
-    "sort_order": 20,
+    "sort_order": 80,
     "active": true,
     "name_am": "ምግብ እና መጠጥ"
   },
   {
     "id": "places_and_travel",
     "name_en": "Places & Travel",
-    "sort_order": 30,
+    "sort_order": 90,
     "active": true,
     "name_am": "ቦታዎች እና ጉዞ"
   },
   {
-    "id": "entertainment_pop_culture",
-    "name_en": "Entertainment & Pop Culture",
-    "sort_order": 40,
-    "active": true,
-    "name_am": "መዝናኛ"
-  },
-  {
     "id": "football",
     "name_en": "Football",
-    "sort_order": 50,
+    "sort_order": 100,
     "active": true,
     "name_am": "እግር ኳስ"
   },
   {
     "id": "sports",
     "name_en": "Sports",
-    "sort_order": 60,
+    "sort_order": 110,
     "active": true,
     "name_am": "ስፖርት"
   },
   {
     "id": "everyday_life",
     "name_en": "Everyday Life",
-    "sort_order": 70,
+    "sort_order": 120,
     "active": true,
     "name_am": "የዕለት ተዕለት ኑሮ"
   },
   {
     "id": "animals_and_nature",
     "name_en": "Animals & Nature",
-    "sort_order": 80,
+    "sort_order": 130,
     "active": true,
     "name_am": "እንስሳት እና ተፈጥሮ"
   },
   {
     "id": "school_and_work",
     "name_en": "School & Work",
-    "sort_order": 90,
+    "sort_order": 140,
     "active": true,
     "name_am": "ትምህርት እና ሥራ"
   }

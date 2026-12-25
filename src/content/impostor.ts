@@ -4,6 +4,7 @@ import { isContentLevelAvailable } from '../config/features';
 import categoriesJson from '../../content/categories/impostor.json';
 import wordsJson from '../../content/impostor/words.en.json';
 import { prioritizeFresh, recentIds, recordPlayed, reportedIds } from '../storage/contentHistory';
+import { migrateCategoryIds } from './categoryMigration';
 
 const categories = categoriesJson as ImpostorCategory[];
 const words = wordsJson as ImpostorWord[];
@@ -12,6 +13,14 @@ export function getImpostorCategories(): ImpostorCategory[] {
   return categories
     .filter((category) => category.active)
     .sort((a, b) => a.sort_order - b.sort_order);
+}
+
+export function resolveImpostorCategoryIds(categoryIds: string[]): string[] {
+  return migrateCategoryIds(
+    'impostor',
+    categoryIds,
+    getImpostorCategories().map((category) => category.id),
+  );
 }
 
 function matchesContentLanguage(word: ImpostorWord, language: ContentLanguage): boolean {
@@ -28,7 +37,7 @@ export function getImpostorWords(options: {
 }): ImpostorWord[] {
   const exclude = new Set(options.excludeIds ?? []);
   const levels = new Set(options.contentLevels.filter(isContentLevelAvailable));
-  const cats = new Set(options.categoryIds);
+  const cats = new Set(resolveImpostorCategoryIds(options.categoryIds));
   const language = options.contentLanguage ?? 'en';
 
   return words.filter(

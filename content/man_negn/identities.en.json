@@ -54,7 +54,7 @@
   {
     "id": "mn_mulatu",
     "name_en": "Mulatu Astatke",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian musician",
@@ -67,7 +67,7 @@
   {
     "id": "mn_aster",
     "name_en": "Aster Aweke",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -80,7 +80,7 @@
   {
     "id": "mn_liya",
     "name_en": "Liya Kebede",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_celebrities",
     "facts_en": [
       "Real person",
       "Ethiopian model and actor",
@@ -197,7 +197,7 @@
   {
     "id": "mn_chaplin",
     "name_en": "Charlie Chaplin",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "Silent-film comedian",
@@ -1016,7 +1016,7 @@
   {
     "id": "mn_marley",
     "name_en": "Bob Marley",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "Jamaican musician",
@@ -1042,7 +1042,7 @@
   {
     "id": "mn_tilahun",
     "name_en": "Tilahun Gessesse",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1055,7 +1055,7 @@
   {
     "id": "mn_mahmoud",
     "name_en": "Mahmoud Ahmed",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1068,7 +1068,7 @@
   {
     "id": "mn_alemayehu_eshete",
     "name_en": "Alemayehu Eshete",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1081,7 +1081,7 @@
   {
     "id": "mn_gigi",
     "name_en": "Gigi",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1094,7 +1094,7 @@
   {
     "id": "mn_teddy",
     "name_en": "Teddy Afro",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer-songwriter",
@@ -1107,7 +1107,7 @@
   {
     "id": "mn_rophnan",
     "name_en": "Rophnan",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian DJ and producer",
@@ -1120,7 +1120,7 @@
   {
     "id": "mn_betty_g",
     "name_en": "Betty G",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1133,7 +1133,7 @@
   {
     "id": "mn_ali_birra",
     "name_en": "Ali Birra",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1146,7 +1146,7 @@
   {
     "id": "mn_neway",
     "name_en": "Neway Debebe",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1159,7 +1159,7 @@
   {
     "id": "mn_ephrem",
     "name_en": "Ephrem Tamiru",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1172,7 +1172,7 @@
   {
     "id": "mn_gossaye",
     "name_en": "Gossaye Tesfaye",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1185,7 +1185,7 @@
   {
     "id": "mn_tsehaye",
     "name_en": "Tsehaye Yohannes",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1198,7 +1198,7 @@
   {
     "id": "mn_hamelmal",
     "name_en": "Hamelmal Abate",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_music",
     "facts_en": [
       "Real person",
       "Ethiopian singer",
@@ -1302,7 +1302,7 @@
   {
     "id": "mn_mahder",
     "name_en": "Mahder Assefa",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1315,7 +1315,7 @@
   {
     "id": "mn_selam_tesfaye",
     "name_en": "Selam Tesfaye",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1328,7 +1328,7 @@
   {
     "id": "mn_sayat",
     "name_en": "Sayat Demissie",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress and singer",
@@ -1341,7 +1341,7 @@
   {
     "id": "mn_mulualem",
     "name_en": "Mulualem Tadesse",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1354,7 +1354,7 @@
   {
     "id": "mn_girum",
     "name_en": "Girum Ermias",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actor",
@@ -1367,7 +1367,7 @@
   {
     "id": "mn_kalkidan",
     "name_en": "Kalkidan Tibebu",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1380,7 +1380,7 @@
   {
     "id": "mn_meseret_mebrate",
     "name_en": "Meseret Mebrate",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1393,7 +1393,7 @@
   {
     "id": "mn_amleset",
     "name_en": "Amleset Muchie",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1406,7 +1406,7 @@
   {
     "id": "mn_solomon_bogale",
     "name_en": "Solomon Bogale",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actor",
@@ -1419,7 +1419,7 @@
   {
     "id": "mn_abebe_balcha",
     "name_en": "Abebe Balcha",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actor",
@@ -1432,7 +1432,7 @@
   {
     "id": "mn_theodros",
     "name_en": "Theodros Teshome",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian filmmaker",
@@ -1445,7 +1445,7 @@
   {
     "id": "mn_etsehiwot",
     "name_en": "Etsehiwot Abebe",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actress",
@@ -1458,7 +1458,7 @@
   {
     "id": "mn_alemayehu_tadesse",
     "name_en": "Alemayehu Tadesse",
-    "category_id": "ethiopian_icons",
+    "category_id": "ethiopian_movies_tv",
     "facts_en": [
       "Real person",
       "Ethiopian actor",
@@ -1471,7 +1471,7 @@
   {
     "id": "mn_mj",
     "name_en": "Michael Jackson",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "American singer",
@@ -1484,7 +1484,7 @@
   {
     "id": "mn_beyonce",
     "name_en": "Beyoncé",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "American singer",
@@ -1497,7 +1497,7 @@
   {
     "id": "mn_taylor",
     "name_en": "Taylor Swift",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "American singer-songwriter",
@@ -1510,7 +1510,7 @@
   {
     "id": "mn_rihanna",
     "name_en": "Rihanna",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "Singer from Barbados",
@@ -1523,7 +1523,7 @@
   {
     "id": "mn_adele",
     "name_en": "Adele",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "British singer",
@@ -1536,7 +1536,7 @@
   {
     "id": "mn_drake",
     "name_en": "Drake",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "Canadian rapper and singer",
@@ -1549,7 +1549,7 @@
   {
     "id": "mn_eminem",
     "name_en": "Eminem",
-    "category_id": "world_famous",
+    "category_id": "global_music",
     "facts_en": [
       "Real person",
       "American rapper",
@@ -1666,7 +1666,7 @@
   {
     "id": "mn_jackie",
     "name_en": "Jackie Chan",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "Martial artist and actor",
@@ -1679,7 +1679,7 @@
   {
     "id": "mn_the_rock",
     "name_en": "Dwayne Johnson",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "Actor and former wrestler",
@@ -1692,7 +1692,7 @@
   {
     "id": "mn_cruise",
     "name_en": "Tom Cruise",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "American actor",
@@ -1705,7 +1705,7 @@
   {
     "id": "mn_dicaprio",
     "name_en": "Leonardo DiCaprio",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "American actor",
@@ -1718,7 +1718,7 @@
   {
     "id": "mn_jolie",
     "name_en": "Angelina Jolie",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "American actor",
@@ -1731,7 +1731,7 @@
   {
     "id": "mn_will_smith",
     "name_en": "Will Smith",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "American actor and rapper",
@@ -1744,7 +1744,7 @@
   {
     "id": "mn_srk",
     "name_en": "Shah Rukh Khan",
-    "category_id": "world_famous",
+    "category_id": "global_movies_tv",
     "facts_en": [
       "Real person",
       "Indian actor",

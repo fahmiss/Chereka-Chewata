@@ -16,6 +16,7 @@ export type ManNegnPhase =
   | 'handoff'
   | 'reveal'
   | 'play'
+  | 'review_pick'
   | 'review_handoff'
   | 'review'
   | 'guess'
@@ -37,6 +38,8 @@ export type ManNegnSession = {
   statuses: Record<string, ManNegnStatus>;
   finishOrder: string[];
   excludedIdentityIds: string[];
+  /** Who is privately reviewing. Independent of the active turn. */
+  reviewerId: string | null;
 };
 
 export const MAN_NEGN_MIN_PLAYERS = 2;

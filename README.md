@@ -61,7 +61,7 @@ so offline web play is helpful rather than permanent.
 | **Tikus Dinich** | Give category answers while passing a hidden fuse | 2–15 | Yes |
 | **Would You Rather** | Choose between two difficult options and debate | 2+ | No |
 | **Quiz** | Four-choice trivia in casual Pass & Play or scored Compete mode | 2+ | Compete only |
-| **Gembar** | Heads-up charades: phone on the forehead, tilt or tap to score | 2–20 | Yes |
+| **Gembar** | Silent heads-up charades: phone on the forehead, tilt or tap to score | 2–20 | Yes |
 | **Mesob** | Three-round Fishbowl with slips the players write | 4–20 | Teams |
 | **Mizan** | Spectrum guessing: one clue, one hidden point on a dial | 2–20 | Yes |
 | **Wink Killer** | The phone deals a secret Killer who strikes with a wink | 4–30 | Yes |
@@ -102,13 +102,13 @@ build remains English-only.
 | Would You Rather | 257 dilemmas |
 | Tikus Dinich | 205 categories |
 | Quiz | 992 questions |
-| Gembar | 120 act-it-out cards + Taboo and Impostor words, minus excluded names (730 unique) |
+| Gembar | 313 silent-acting cards in a dedicated library |
 | Mesob | Player-written slips; optional top-up from the Gembar deck |
 | Mizan | 77 spectrum cards |
 | Wink Killer | No cards — roles only |
 | Insider | Impostor word deck |
 | Ewnet weys Saks | 80 sourced fact questions; unique within a match |
-| Man Negn? | 224 identities across Ethiopian icons, people, characters, animals, things, and places |
+| Man Negn? | 224 identities across Ethiopian and world personalities, characters, animals, things, and places |
 
 Decks live under `content/` and are validated before release. See
 [`CONTENT.md`](CONTENT.md) before adding or editing cards.

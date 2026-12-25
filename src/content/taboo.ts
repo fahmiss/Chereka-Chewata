@@ -5,6 +5,7 @@ import categoriesJson from '../../content/categories/taboo.json';
 import cardsJson from '../../content/taboo/cards.en.json';
 import { prioritizeFresh, recentIds, recordPlayed, reportedIds } from '../storage/contentHistory';
 import { matchesContentLanguage } from './localize';
+import { migrateCategoryIds } from './categoryMigration';
 
 const categories = categoriesJson as TabooCategory[];
 const cards = cardsJson as TabooCard[];
@@ -23,7 +24,13 @@ export function getTabooCards(options: {
 }): TabooCard[] {
   const exclude = new Set(options.excludeIds ?? []);
   const levels = new Set(options.contentLevels.filter(isContentLevelAvailable));
-  const cats = new Set(options.categoryIds);
+  const cats = new Set(
+    migrateCategoryIds(
+      'taboo',
+      options.categoryIds,
+      getTabooCategories().map((category) => category.id),
+    ),
+  );
   const language = options.contentLanguage ?? 'en';
 
   return cards.filter(

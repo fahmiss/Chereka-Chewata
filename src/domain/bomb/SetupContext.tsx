@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from 'react';
 import { getBombCategories } from '../../content/bomb';
+import { migrateCategoryIds } from '../../content/categoryMigration';
 import { loadLastPlayerGroup, saveLastPlayerGroup } from '../../storage/players';
 import {
   BOMB_MAX_PLAYERS,
@@ -56,6 +57,14 @@ export function BombSetupProvider({ children }: { children: ReactNode }) {
   }));
   const [hydrated, setHydrated] = useState(false);
   const [lastGroup, setLastGroup] = useState<Player[] | null>(null);
+
+  useEffect(() => {
+    const visible = getBombCategories().map((category) => category.id);
+    setSetup((prev) => ({
+      ...prev,
+      categoryIds: migrateCategoryIds('bomb', prev.categoryIds, visible),
+    }));
+  }, []);
 
   useEffect(() => {
     let active = true;

@@ -65,8 +65,16 @@ const first = man.activePlayerId;
 const identity = man.assignments[first].id;
 man = mn.answerYes(man);
 assert.equal(man.turnQuestions, 1);
-man = mn.startReview(man); man = mn.revealReview(man); man = mn.finishReview(man);
+man = mn.startReview(man);
+assert.equal(man.phase, 'review_pick');
+man = mn.chooseReviewer(man, first);
+man = mn.revealReview(man);
+assert.equal(man.reviewerId, first);
 assert.equal(man.turnQuestions, 1);
+man = mn.finishReview(man);
+assert.equal(man.turnQuestions, 1);
+assert.equal(man.activePlayerId, first);
+assert.equal(man.reviewerId, null);
 man = mn.startGuess(man); man = mn.resolveGuess(man, false);
 assert.equal(man.phase, 'guess_result');
 assert.equal(man.statuses[first], 'playing');
@@ -84,8 +92,47 @@ assert.equal(man.phase, 'result');
 assert.equal(man.finishOrder.length, 1);
 console.log('PASS Man Negn: chances, review, terminal reveal stages and elimination');
 
+let reviewGame = mn.createManNegnSession({ ...base, categoryIds: ['animals'], contentLevels: ['family'] });
+assert.ok(!('error' in reviewGame));
+for (let i = 0; i < 2; i += 1) { reviewGame = mn.revealOthers(reviewGame); reviewGame = mn.hideAndContinue(reviewGame); }
+const solver = reviewGame.activePlayerId;
+const other = reviewGame.setup.players.find((player) => player.id !== solver).id;
+reviewGame = mn.startGuess(reviewGame);
+reviewGame = mn.resolveGuess(reviewGame, true);
+reviewGame = mn.continueAfterGuess(reviewGame);
+assert.equal(reviewGame.activePlayerId, other);
+assert.equal(reviewGame.statuses[solver], 'solved');
+const snapshot = {
+  activePlayerId: reviewGame.activePlayerId,
+  lives: { ...reviewGame.lives },
+  statuses: { ...reviewGame.statuses },
+  turnQuestions: reviewGame.turnQuestions,
+};
+reviewGame = mn.startReview(reviewGame);
+reviewGame = mn.chooseReviewer(reviewGame, solver);
+reviewGame = mn.revealReview(reviewGame);
+assert.equal(reviewGame.reviewerId, solver);
+assert.equal(reviewGame.activePlayerId, snapshot.activePlayerId);
+assert.deepEqual(reviewGame.lives, snapshot.lives);
+assert.deepEqual(reviewGame.statuses, snapshot.statuses);
+assert.equal(reviewGame.turnQuestions, snapshot.turnQuestions);
+const shownToSolved = reviewGame.setup.players.filter((player) => player.id !== reviewGame.reviewerId).map((player) => player.id);
+assert.deepEqual(shownToSolved, [other]);
+assert.ok(!shownToSolved.includes(solver));
+reviewGame = mn.finishReview(reviewGame);
+reviewGame = mn.startReview(reviewGame);
+reviewGame = mn.chooseReviewer(reviewGame, other);
+reviewGame = mn.revealReview(reviewGame);
+const shownToActive = reviewGame.setup.players.filter((player) => player.id !== reviewGame.reviewerId).map((player) => player.id);
+assert.deepEqual(shownToActive, [solver]);
+assert.ok(!shownToActive.includes(other), 'Active reviewer must not see their own identity');
+reviewGame = mn.finishReview(reviewGame);
+assert.equal(reviewGame.phase, 'play');
+assert.equal(reviewGame.activePlayerId, other);
+console.log('PASS Man Negn: solved and active players can review without seeing their own identity');
+
 const quiz = domain('quiz');
-const quizCategories = JSON.parse(readFileSync(resolve(root, 'content/categories/quiz.json'), 'utf8')).map((c) => c.id);
+const quizCategories = JSON.parse(readFileSync(resolve(root, 'content/categories/quiz.json'), 'utf8')).filter((c) => c.active).map((c) => c.id);
 for (const count of [2, 3, 5, 12]) {
   let session = quiz.createQuizSession({ ...base, players: players(count), categoryIds: quizCategories, playMode: 'compete', questionCount: 10, roundsPerPlayer: 3, difficulty: 'mixed' });
   assert.ok(!('error' in session));
@@ -141,10 +188,10 @@ history.reportCard('man_negn', hiddenIdentity);
 assert.ok(!manContent.getManNegnIdentities({ ...base, contentLanguage: 'en' }).some((q) => q.id === hiddenIdentity));
 console.log('PASS Content: reported facts and identities stay hidden');
 
-const impostorCats = JSON.parse(readFileSync(resolve(root, 'content/categories/impostor.json'), 'utf8')).map((c) => c.id);
-const tabooCats = JSON.parse(readFileSync(resolve(root, 'content/categories/taboo.json'), 'utf8')).map((c) => c.id);
-const gimbarCats = JSON.parse(readFileSync(resolve(root, 'content/categories/gimbar.json'), 'utf8')).map((c) => c.id);
-const manCats = JSON.parse(readFileSync(resolve(root, 'content/categories/man_negn.json'), 'utf8')).map((c) => c.id);
+const impostorCats = JSON.parse(readFileSync(resolve(root, 'content/categories/impostor.json'), 'utf8')).filter((c) => c.active).map((c) => c.id);
+const tabooCats = JSON.parse(readFileSync(resolve(root, 'content/categories/taboo.json'), 'utf8')).filter((c) => c.active).map((c) => c.id);
+const gimbarCats = JSON.parse(readFileSync(resolve(root, 'content/categories/gimbar.json'), 'utf8')).filter((c) => c.active).map((c) => c.id);
+const manCats = JSON.parse(readFileSync(resolve(root, 'content/categories/man_negn.json'), 'utf8')).filter((c) => c.active).map((c) => c.id);
 
 function revealAllImpostor(session, machine) {
   let next = session;
@@ -228,6 +275,19 @@ assert.notEqual(rematch.word.id, crewWin.word.id);
 assert.equal(rematch.setup.players.length, 5);
 console.log('PASS Impostor: one-Impostor accusation, final guess and rematch');
 
+for (let i = 0; i < 40; i += 1) {
+  const firstGame = startImpostor(5, { randomStartPlayer: true });
+  const nextGame = impostor.rematchSession({ ...firstGame, phase: 'result', winner: 'crew' });
+  assert.ok(!('error' in nextGame));
+  assert.notEqual(nextGame.clueOrder[0], firstGame.openingStarterId);
+  assert.equal(nextGame.openingStarterId, nextGame.clueOrder[0]);
+}
+const fixedStart = startImpostor(4, { randomStartPlayer: false });
+assert.equal(fixedStart.clueOrder[0], fixedStart.setup.players[0].id);
+const fixedRematch = impostor.rematchSession({ ...fixedStart, phase: 'result', winner: 'crew' });
+assert.equal(fixedRematch.clueOrder[0], fixedRematch.setup.players[0].id);
+console.log('PASS Impostor: random rematch avoids the previous starter; fixed start stays Player 1');
+
 let two = revealAllImpostor(startImpostor(4, { impostorCount: 2, votingMode: 'group' }), impostor);
 assert.equal(two.setup.impostorCount, 2);
 two = impostor.nextClueOrDiscuss(two);
@@ -239,6 +299,9 @@ two = impostor.resolveFinalGuess(two, false);
 assert.equal(two.phase, 'clues');
 assert.deepEqual(two.eliminatedImpostorIds, [firstSpy]);
 assert.ok(!two.clueOrder.includes(firstSpy));
+assert.equal(two.clueOrder.length, 3);
+assert.ok(two.clueOrder.includes(two.clueOrder[0]));
+assert.equal(new Set(two.clueOrder).size, 3);
 two = impostor.nextClueOrDiscuss(two);
 two = impostor.startVoting(two);
 assert.equal(impostor.accusePlayer(two, firstSpy).accusedPlayerId, null);
@@ -414,7 +477,9 @@ assert.equal(Object.values(gimSession.scores).reduce((sum, score) => sum + score
 console.log('PASS Gimbar: summary corrections update the scored total');
 
 const identities = JSON.parse(readFileSync(resolve(root, 'content/man_negn/identities.en.json'), 'utf8'));
-assert.ok(identities.filter((item) => item.category_id === 'ethiopian_icons').length >= 30);
+assert.ok(identities.filter((item) => item.category_id === 'ethiopian_icons').length >= 10);
+assert.ok(identities.filter((item) => item.category_id === 'ethiopian_music').length >= 10);
+assert.ok(identities.filter((item) => item.category_id === 'ethiopian_movies_tv').length >= 10);
 assert.ok(identities.filter((item) => item.category_id === 'world_famous').length >= 30);
 assert.ok(identities.filter((item) => item.category_id === 'characters').length >= 30);
 assert.equal(new Set(identities.map((item) => item.name_en.toLowerCase())).size, identities.length);
@@ -427,27 +492,91 @@ const gimbarOwn = JSON.parse(readFileSync(resolve(root, 'content/gimbar/cards.en
 const tabooCards = JSON.parse(readFileSync(resolve(root, 'content/taboo/cards.en.json'), 'utf8'));
 const impostorWords = JSON.parse(readFileSync(resolve(root, 'content/impostor/words.en.json'), 'utf8'));
 const gimbarContent = load(resolve(root, 'src/content/gimbar.ts'));
-const playable = new Set();
-for (const text of [...gimbarOwn.map((c) => c.text_en), ...tabooCards.map((c) => c.target_en), ...impostorWords.map((c) => c.word_en)]) {
-  const key = text.trim().toLowerCase();
-  if (!gimbarContent.GIMBAR_EXCLUDED_TEXTS.has(key)) playable.add(key);
-}
+const gimbarCategories = JSON.parse(readFileSync(resolve(root, 'content/categories/gimbar.json'), 'utf8'));
+assert.ok(!gimbarCategories.some((category) => category.id === 'places_and_travel'));
+assert.equal(gimbarCategories.find((category) => category.id === 'random')?.name_en, 'Actions & Funny Moments');
+assert.equal(new Set(gimbarOwn.map((card) => card.text_en.toLowerCase())).size, gimbarOwn.length);
 assert.ok(gimbarOwn.some((card) => card.text_en === 'Drinking buna'));
-assert.ok(!gimbarOwn.some((card) => card.text_en === 'Doctor'));
-assert.ok(playable.has('doctor'));
+assert.ok(gimbarOwn.some((card) => card.text_en === 'Doctor'));
+assert.ok(gimbarOwn.some((card) => card.text_en === 'Siuuu celebration'));
+assert.ok(!gimbarOwn.some((card) => ['WhatsApp', 'Eskista', 'Meskel', 'Injera', 'Football', 'Jebena'].includes(card.text_en)));
+assert.equal(gimbarOwn.find((card) => card.text_en === 'Penalty kick')?.category_id, 'football');
 const excludedCelebs = ['Liya Kebede', 'Ruth Negga', 'Haile Selassie', 'Kalu Putic', 'Anna Bella', 'Nahom Fonti', 'Teddy Afro'];
 const gimbarPlayable = gimbarContent.getGimbarCards({
   categoryIds: gimbarCats,
   contentLevels: ['family', 'friends', 'spicy'],
   contentLanguage: 'en',
 });
-assert.ok(excludedCelebs.every((name) => !gimbarOwn.some((card) => card.text_en === name)));
-assert.ok(excludedCelebs.every((name) => !playable.has(name.toLowerCase())));
+assert.equal(gimbarPlayable.length, gimbarOwn.filter((card) => card.active).length);
 assert.ok(excludedCelebs.every((name) => !gimbarPlayable.some((card) => card.text_en === name)));
 assert.ok(excludedCelebs.every((name) => impostorWords.some((word) => word.word_en === name)));
 assert.ok(['Haile Selassie', 'Teddy Afro', 'Liya Kebede', 'Ruth Negga'].every((name) => tabooCards.some((card) => card.target_en === name)));
 assert.ok(impostorWords.some((word) => word.word_en === 'Thierry Henry' && word.active));
 assert.ok(tabooCards.some((card) => card.target_en === 'Thierry Henry' && card.forbidden_en.length === 5));
 assert.ok(!gimbarPlayable.some((card) => card.text_en === 'Thierry Henry'));
-assert.ok(gimbarOwn.some((card) => card.text_en === 'Siuuu celebration'));
-console.log('PASS Content: expanded Man Negn categories and Gimbar playable-pool uniqueness');
+assert.ok(!gimbarPlayable.some((card) => card.text_en === 'Addis Ababa'));
+assert.ok(!gimbarPlayable.some((card) => card.text_en === 'Nostalgia'));
+assert.ok(!gimbarPlayable.some((card) => card.id.startsWith('taboo:') || card.id.startsWith('impostor:')));
+const mesob = domain('mesob');
+let mesobSession = mesob.createMesobSession({
+  players: players(4),
+  categoryIds: gimbarCats,
+  contentLevels: ['family', 'friends'],
+  spicyAcknowledged: false,
+  turnSeconds: 45,
+  wordsPerPlayer: 1,
+  deckTopUp: true,
+});
+assert.ok(!('error' in mesobSession), mesobSession.error);
+for (let i = 0; i < 4; i += 1) {
+  mesobSession = mesob.beginEntry(mesobSession);
+  mesobSession = mesob.submitSlips(mesobSession, [`Custom slip ${i + 1}`]);
+}
+assert.equal(mesobSession.slips.length, 12);
+const mesobTopUp = mesobSession.slips.filter((slip) => slip.authorId === null);
+assert.equal(mesobTopUp.length, 8);
+const gimbarTexts = new Set(gimbarPlayable.map((card) => card.text_en.trim().toLowerCase()));
+assert.ok(mesobTopUp.every((slip) => gimbarTexts.has(slip.text.trim().toLowerCase())));
+assert.ok(mesobSession.slips.every((slip) => slip.text.trim().length > 0));
+console.log('PASS Content: curated Gembar library, no inherited ids, and Mesob deck top-up');
+
+const migration = load(resolve(root, 'src/content/categoryMigration.ts'));
+const quizContent = load(resolve(root, 'src/content/quiz.ts'));
+const impostorContent = load(resolve(root, 'src/content/impostor.ts'));
+const manNegnContent = load(resolve(root, 'src/content/manNegn.ts'));
+const visibleQuiz = quizContent.getQuizCategories().map((category) => category.id);
+assert.ok(!visibleQuiz.includes('music'));
+assert.ok(!visibleQuiz.includes('ethiopian_celebrities'));
+assert.ok(!visibleQuiz.includes('global_celebrities'));
+assert.deepEqual(
+  migration.migrateCategoryIds('quiz', ['music'], visibleQuiz).sort(),
+  ['ethiopian_music', 'global_music'],
+);
+assert.deepEqual(
+  migration.migrateCategoryIds('quiz', ['movies_entertainment'], visibleQuiz),
+  ['movies_entertainment'],
+);
+assert.ok(quizContent.countQuizQuestions({ categoryIds: ['music'], difficulty: 'mixed', contentLanguage: 'en' }) > 50);
+assert.ok(quizContent.countQuizQuestions({ categoryIds: ['movies_entertainment'], difficulty: 'mixed', contentLanguage: 'en' }) >= 50);
+const visibleImpostor = impostorContent.getImpostorCategories().map((category) => category.id);
+assert.equal(visibleImpostor[0], 'ethiopia_and_culture');
+assert.ok(visibleImpostor.includes('ethiopian_celebrities'));
+assert.ok(!visibleImpostor.includes('global_music'));
+assert.deepEqual(
+  migration.migrateCategoryIds(
+    'impostor',
+    ['everyday_life', 'food_and_drink', 'places_and_travel', 'entertainment_pop_culture', 'school_and_work', 'people_and_relationships', 'football', 'sports', 'ethiopia_and_culture'],
+    visibleImpostor,
+  ).sort(),
+  [...visibleImpostor].sort(),
+);
+assert.deepEqual(
+  migration.migrateCategoryIds('impostor', ['entertainment_pop_culture'], visibleImpostor),
+  ['entertainment_pop_culture'],
+);
+assert.ok(impostorContent.countImpostorWords({ categoryIds: ['entertainment_pop_culture'], contentLevels: ['family', 'friends'], contentLanguage: 'en' }) >= 20);
+const visibleManNegn = manNegnContent.getManNegnCategories().map((category) => category.id);
+assert.deepEqual(visibleManNegn.slice(0, 3), ['ethiopian_icons', 'ethiopian_music', 'ethiopian_movies_tv']);
+assert.ok(!visibleManNegn.includes('ethiopian_celebrities'));
+assert.ok(manNegnContent.countManNegnIdentities({ categoryIds: ['ethiopian_icons'], contentLevels: ['family'], contentLanguage: 'en' }) >= 5);
+console.log('PASS Content: entertainment category split, hidden thin decks, and saved-selection migration');

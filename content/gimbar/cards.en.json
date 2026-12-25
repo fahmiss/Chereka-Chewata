@@ -262,7 +262,7 @@
   {
     "id": "gimbar_act_027",
     "text_en": "Football goal celebration",
-    "category_id": "sports",
+    "category_id": "football",
     "tags": [
       "Act it out"
     ],
@@ -272,7 +272,7 @@
   {
     "id": "gimbar_act_028",
     "text_en": "Penalty kick",
-    "category_id": "sports",
+    "category_id": "football",
     "tags": [
       "Act it out"
     ],
@@ -282,7 +282,7 @@
   {
     "id": "gimbar_act_029",
     "text_en": "Goalkeeper diving",
-    "category_id": "sports",
+    "category_id": "football",
     "tags": [
       "Act it out"
     ],
@@ -546,48 +546,6 @@
     "tags": [
       "Act it out"
     ],
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_eth_new_001",
-    "text_en": "Jebena",
-    "category_id": "ethiopia_and_culture",
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_eth_new_002",
-    "text_en": "Eskista",
-    "category_id": "ethiopia_and_culture",
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_eth_new_003",
-    "text_en": "Injera",
-    "category_id": "food_and_drink",
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_eth_new_005",
-    "text_en": "Meskel",
-    "category_id": "ethiopia_and_culture",
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_new_002",
-    "text_en": "Football",
-    "category_id": "sports",
-    "content_level": "family",
-    "active": true
-  },
-  {
-    "id": "gimbar_new_003",
-    "text_en": "WhatsApp",
-    "category_id": "everyday_life",
     "content_level": "family",
     "active": true
   },
@@ -1175,6 +1133,2173 @@
     "id": "gimbar_act_115",
     "text_en": "Henry knee slide",
     "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_001",
+    "text_en": "Ant",
+    "text_am": "ጉንዳን",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_002",
+    "text_en": "Baboon",
+    "text_am": "ጦጣ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_003",
+    "text_en": "Bee",
+    "text_am": "ንብ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_004",
+    "text_en": "Butterfly",
+    "text_am": "ቢራቢሮ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_005",
+    "text_en": "Camel",
+    "text_am": "ግመል",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_006",
+    "text_en": "Cat",
+    "text_am": "ድመት",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_007",
+    "text_en": "Chicken",
+    "text_am": "ዶሮ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_008",
+    "text_en": "Cow",
+    "text_am": "ላም",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_009",
+    "text_en": "Crocodile",
+    "text_am": "አዞ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_010",
+    "text_en": "Dog",
+    "text_am": "ውሻ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_011",
+    "text_en": "Donkey",
+    "text_am": "አህያ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_012",
+    "text_en": "Eagle",
+    "text_am": "ንስር",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_013",
+    "text_en": "Elephant",
+    "text_am": "ዝሆን",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_014",
+    "text_en": "Fish",
+    "text_am": "ዓሳ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_015",
+    "text_en": "Frog",
+    "text_am": "እንቁራሪት",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_016",
+    "text_en": "Giraffe",
+    "text_am": "ቀጭኔ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_017",
+    "text_en": "Goat",
+    "text_am": "ፍየል",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_018",
+    "text_en": "Hippo",
+    "text_am": "ጉማሬ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_019",
+    "text_en": "Horse",
+    "text_am": "ፈረስ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_020",
+    "text_en": "Hyena",
+    "text_am": "ጅብ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_021",
+    "text_en": "Leopard",
+    "text_am": "ነብር",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_022",
+    "text_en": "Lion",
+    "text_am": "አንበሳ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_023",
+    "text_en": "Monkey",
+    "text_am": "ዝንጀሮ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_024",
+    "text_en": "Mosquito",
+    "text_am": "ትንኝ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_025",
+    "text_en": "Ostrich",
+    "text_am": "ሰጎን",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_026",
+    "text_en": "Owl",
+    "text_am": "ጉጉት",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_027",
+    "text_en": "Parrot",
+    "text_am": "ቆቅ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_028",
+    "text_en": "Rooster",
+    "text_am": "ደቦል",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_029",
+    "text_en": "Sheep",
+    "text_am": "በግ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_030",
+    "text_en": "Snake",
+    "text_am": "እባብ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_031",
+    "text_en": "Spider",
+    "text_am": "ሸረሪት",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_032",
+    "text_en": "Tortoise",
+    "text_am": "ኤሊ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_033",
+    "text_en": "Zebra",
+    "text_am": "ዜብራ",
+    "category_id": "animals_and_nature",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_034",
+    "text_en": "Umbrella",
+    "text_am": "ጃንጥላ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_035",
+    "text_en": "Phone",
+    "text_am": "ስልክ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_036",
+    "text_en": "Mirror",
+    "text_am": "መስታወት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_037",
+    "text_en": "Candle",
+    "text_am": "ሻማ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_038",
+    "text_en": "Soap",
+    "text_am": "ሳሙና",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_039",
+    "text_en": "Pillow",
+    "text_am": "ትራስ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_040",
+    "text_en": "Clock",
+    "text_am": "ሰዓት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_041",
+    "text_en": "Wallet",
+    "text_am": "የገንዘብ ቦርሳ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_042",
+    "text_en": "Suitcase",
+    "text_am": "ሻንጣ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_043",
+    "text_en": "Scissors",
+    "text_am": "መቀስ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_044",
+    "text_en": "Toothbrush",
+    "text_am": "የጥርስ ብሩሽ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_045",
+    "text_en": "Remote",
+    "text_am": "ሪሞት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_046",
+    "text_en": "Laundry",
+    "text_am": "ልብስ ማጠብ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_047",
+    "text_en": "Queue",
+    "text_am": "ረድፍ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_048",
+    "text_en": "Broom",
+    "text_am": "መጥረጊያ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_049",
+    "text_en": "Bucket",
+    "text_am": "ባልዲ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_050",
+    "text_en": "Fridge",
+    "text_am": "ፍሪጅ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_051",
+    "text_en": "Blanket",
+    "text_am": "ብርድ ልብስ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_052",
+    "text_en": "Towel",
+    "text_am": "ፎጣ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_053",
+    "text_en": "Kettle",
+    "text_am": "ብቅሎ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_054",
+    "text_en": "Ladder",
+    "text_am": "መሰላል",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_055",
+    "text_en": "Shoelace",
+    "text_am": "የጫማ ገመድ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_056",
+    "text_en": "Bicycle",
+    "text_am": "ብስክሌት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_057",
+    "text_en": "Camera",
+    "text_am": "ካሜራ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_058",
+    "text_en": "Headphones",
+    "text_am": "የጆሮ ማዳመጫ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_059",
+    "text_en": "Sunglasses",
+    "text_am": "የፀሐይ መነጽር",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_060",
+    "text_en": "Water bottle",
+    "text_am": "የውሃ ጠርሙስ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_061",
+    "text_en": "Alarm clock",
+    "text_am": "ማንቂያ ሰዓት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_062",
+    "text_en": "Socks",
+    "text_am": "ካልሲ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_063",
+    "text_en": "Jacket",
+    "text_am": "ጃኬት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_064",
+    "text_en": "Flashlight",
+    "text_am": "ባትሪ ብርሃን",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_065",
+    "text_en": "Laptop",
+    "text_am": "ላፕቶፕ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_066",
+    "text_en": "Keyboard",
+    "text_am": "ኪቦርድ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_067",
+    "text_en": "Tissue",
+    "text_am": "ቲሹ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_068",
+    "text_en": "Bajaj",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_069",
+    "text_en": "Blue-and-White Taxi",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_070",
+    "text_en": "Addis Light Rail",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_071",
+    "text_en": "Power Cut (Mebrat)",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_072",
+    "text_en": "Elevator",
+    "text_am": "ሊፍት",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_073",
+    "text_en": "Doorbell",
+    "text_am": "የበር ደውል",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_074",
+    "text_en": "Electric fan",
+    "text_am": "ኤሌክትሪክ ፋን",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_075",
+    "text_en": "Picnic",
+    "text_am": "ፒክኒክ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_076",
+    "text_en": "Camping",
+    "text_am": "ካምፒንግ",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_077",
+    "text_en": "Barbershop",
+    "category_id": "everyday_life",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_078",
+    "text_en": "Coffee",
+    "text_am": "ቡና",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_079",
+    "text_en": "Tea",
+    "text_am": "ሻይ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_080",
+    "text_en": "Pizza",
+    "text_am": "ፒዛ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_081",
+    "text_en": "Burger",
+    "text_am": "በርገር",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_082",
+    "text_en": "Ice Cream",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_083",
+    "text_en": "Popcorn",
+    "text_am": "ፖፕኮርን",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_084",
+    "text_en": "Pasta",
+    "text_am": "ፓስታ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_085",
+    "text_en": "Sushi",
+    "text_am": "ሱሺ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_086",
+    "text_en": "Juice",
+    "text_am": "ጭማቂ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_087",
+    "text_en": "Lemonade",
+    "text_am": "ሎሚ ጭማቂ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_088",
+    "text_en": "Chocolate",
+    "text_am": "ቸኮሌት",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_089",
+    "text_en": "Honey",
+    "text_am": "ማር",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_090",
+    "text_en": "Garlic",
+    "text_am": "ነጭ ሽንኩርት",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_091",
+    "text_en": "Avocado",
+    "text_am": "አቮካዶ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_092",
+    "text_en": "Mango",
+    "text_am": "ማንጎ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_093",
+    "text_en": "Croissant",
+    "text_am": "ክሮዋሳን",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_094",
+    "text_en": "Waffle",
+    "text_am": "ዋፍል",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_095",
+    "text_en": "Chapati",
+    "text_am": "ቻፓቲ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_096",
+    "text_en": "Smoothie",
+    "text_am": "ስሙዚ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_097",
+    "text_en": "Milkshake",
+    "text_am": "ሚልክሼክ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_098",
+    "text_en": "Barbecue",
+    "text_am": "ባርቤኪው",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_099",
+    "text_en": "Birthday Cake",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_100",
+    "text_en": "Sambusa",
+    "text_am": "ሳምቡሳ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_101",
+    "text_en": "Doro Wat",
+    "text_am": "ዶሮ ወጥ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_102",
+    "text_en": "Tibs",
+    "text_am": "ጥብስ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_103",
+    "text_en": "Shiro",
+    "text_am": "ሽሮ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_104",
+    "text_en": "Kitfo",
+    "text_am": "ክትፎ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_105",
+    "text_en": "Macchiato",
+    "text_am": "ማኪያቶ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_106",
+    "text_en": "Tej",
+    "text_am": "ጠጅ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_107",
+    "text_en": "Hot sauce",
+    "text_am": "በርበሬ ሶስ",
+    "category_id": "food_and_drink",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_108",
+    "text_en": "Doctor",
+    "text_am": "ሐኪም",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_109",
+    "text_en": "Teacher",
+    "text_am": "መምህር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_110",
+    "text_en": "Pilot",
+    "text_am": "አብራሪ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_111",
+    "text_en": "Chef",
+    "text_am": "ሼፍ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_112",
+    "text_en": "Driver",
+    "text_am": "ሹፌር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_113",
+    "text_en": "Nurse",
+    "text_am": "ነርስ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_114",
+    "text_en": "Farmer",
+    "text_am": "ገበሬ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_115",
+    "text_en": "Firefighter",
+    "text_am": "የእሳት አደጋ ሰራተኛ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_116",
+    "text_en": "Dentist",
+    "text_am": "የጥርስ ሐኪም",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_117",
+    "text_en": "Barber",
+    "text_am": "ፀጉር አስተካካይ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_118",
+    "text_en": "Waiter",
+    "text_am": "ዌተር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_119",
+    "text_en": "Mechanic",
+    "text_am": "መካኒክ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_120",
+    "text_en": "Tailor",
+    "text_am": "ስፌት",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_121",
+    "text_en": "Plumber",
+    "text_am": "ፕለምበር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_122",
+    "text_en": "Electrician",
+    "text_am": "ኤሌክትሪሺያን",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_123",
+    "text_en": "Carpenter",
+    "text_am": "አናጺ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_124",
+    "text_en": "Photographer",
+    "text_am": "ፎቶግራፍ አንሺ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_125",
+    "text_en": "Soldier",
+    "text_am": "ወታደር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_126",
+    "text_en": "Cleaner",
+    "text_am": "አጽዳጅ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_127",
+    "text_en": "Security guard",
+    "text_am": "ደህንነት ጠባቂ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_128",
+    "text_en": "Cashier",
+    "text_am": "ካሺየር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_129",
+    "text_en": "Barista",
+    "text_am": "ባሪስታ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_130",
+    "text_en": "Shopkeeper",
+    "text_am": "ሱቅ ባለቤት",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_131",
+    "text_en": "Vet",
+    "text_am": "የእንስሳት ሐኪም",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_132",
+    "text_en": "Backpack",
+    "text_am": "የጀርባ ቦርሳ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_133",
+    "text_en": "Notebook",
+    "text_am": "ማስታወሻ ደብተር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_134",
+    "text_en": "Calculator",
+    "text_am": "ካልኩሌተር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_135",
+    "text_en": "Pen",
+    "text_am": "እስክሪብቶ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_136",
+    "text_en": "Ruler",
+    "text_am": "መለኪያ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_137",
+    "text_en": "Eraser",
+    "text_am": "መደምሰሻ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_138",
+    "text_en": "Whiteboard",
+    "text_am": "ነጭ ሰሌዳ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_139",
+    "text_en": "Textbook",
+    "text_am": "የመማሪያ መጽሐፍ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_140",
+    "text_en": "Chalkboard",
+    "text_am": "ሰሌዳ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_141",
+    "text_en": "School bell",
+    "text_am": "የትምህርት ቤት ደውል",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_142",
+    "text_en": "School Uniform",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_143",
+    "text_en": "Locker",
+    "text_am": "ሎከር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_144",
+    "text_en": "Clipboard",
+    "text_am": "ክሊፕቦርድ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_145",
+    "text_en": "Printer",
+    "text_am": "አታሚ",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_146",
+    "text_en": "Stapler",
+    "text_am": "ስቴፕለር",
+    "category_id": "school_and_work",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_147",
+    "text_en": "Guitar",
+    "text_am": "ጊታር",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_148",
+    "text_en": "Drum",
+    "text_am": "ከበሮ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_149",
+    "text_en": "Piano",
+    "text_am": "ፒያኖ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_150",
+    "text_en": "Karaoke",
+    "text_am": "ካራኦኬ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_151",
+    "text_en": "Microphone",
+    "text_am": "ማይክሮፎን",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_152",
+    "text_en": "DJ",
+    "text_am": "ዲጄ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_153",
+    "text_en": "Magic trick",
+    "text_am": "የአስማት ብልሃት",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_154",
+    "text_en": "Ghost",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_155",
+    "text_en": "Spider-Man",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_156",
+    "text_en": "Circus",
+    "text_am": "ሰርከስ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_157",
+    "text_en": "Bowling",
+    "text_am": "ቦውሊንግ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_158",
+    "text_en": "Dance",
+    "text_am": "ዳንስ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_159",
+    "text_en": "Masinko",
+    "text_am": "ማሲንቆ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_160",
+    "text_en": "Washint",
+    "text_am": "ዋሽንት",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_161",
+    "text_en": "Kebero",
+    "text_am": "ከበሮ",
+    "category_id": "entertainment_pop_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_162",
+    "text_en": "Basketball",
+    "text_am": "ቅርጫት ኳስ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_163",
+    "text_en": "Running",
+    "text_am": "ሩጫ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_164",
+    "text_en": "Swimming",
+    "text_am": "ዋና",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_165",
+    "text_en": "Tennis",
+    "text_am": "ቴኒስ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_166",
+    "text_en": "Cycling",
+    "text_am": "ብስክሌት ማሽከርከር",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_167",
+    "text_en": "Boxing",
+    "text_am": "ቦክስ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_168",
+    "text_en": "Volleyball",
+    "text_am": "ቮሊቦል",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_169",
+    "text_en": "Badminton",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_170",
+    "text_en": "High jump",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_171",
+    "text_en": "Diving",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_172",
+    "text_en": "Gymnastics",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_173",
+    "text_en": "Surfing",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_174",
+    "text_en": "Skateboard",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_175",
+    "text_en": "Wrestling",
+    "text_am": "ትግል",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_176",
+    "text_en": "Karate",
+    "text_am": "ካራቴ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_177",
+    "text_en": "Golf",
+    "text_am": "ጎልፍ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_178",
+    "text_en": "Cricket",
+    "text_am": "ክሪኬት",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_179",
+    "text_en": "Rugby",
+    "text_am": "ራግቢ",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_180",
+    "text_en": "Skiing",
+    "text_am": "በበረዶ መንሸራተት",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_181",
+    "text_en": "Weightlifting",
+    "text_am": "ክብደት ማንሳት",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_182",
+    "text_en": "Long jump",
+    "text_am": "ረጅም ዝላት",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_183",
+    "text_en": "Relay race",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_184",
+    "text_en": "Marathon",
+    "text_am": "ማራቶን",
+    "category_id": "sports",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_185",
+    "text_en": "Goal",
+    "text_am": "ግብ",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_186",
+    "text_en": "Corner Kick",
+    "text_am": "ኮርነር ምት",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_187",
+    "text_en": "Yellow Card",
+    "text_am": "ቢጫ ካርድ",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_188",
+    "text_en": "Red Card",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_189",
+    "text_en": "Free Kick",
+    "text_am": "ነፃ ምት",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_190",
+    "text_en": "Header",
+    "text_am": "ራስ ምት",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_191",
+    "text_en": "Penalty Shootout",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_192",
+    "text_en": "Fans",
+    "text_am": "ደጋፊዎች",
+    "category_id": "football",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_193",
+    "text_en": "Buna",
+    "text_am": "ቡና",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_194",
+    "text_en": "Gursha",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_195",
+    "text_en": "Habesha Kemis",
+    "text_am": "የሐበሻ ቀሚስ",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_196",
+    "text_en": "Netela",
+    "text_am": "ነጠላ",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "friends",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_197",
+    "text_en": "Shamma",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_198",
+    "text_en": "Mesob",
+    "text_am": "መሶብ",
+    "category_id": "ethiopia_and_culture",
+    "tags": [
+      "Act it out"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "gimbar_keep_199",
+    "text_en": "Walia ibex",
+    "category_id": "animals_and_nature",
     "tags": [
       "Act it out"
     ],

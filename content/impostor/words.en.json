@@ -178,7 +178,7 @@
   {
     "id": "imp_ent_002",
     "word_en": "Football",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "football",
     "hint_en": "Popular sport",
     "difficulty": "easy",
     "content_level": "family",
@@ -1421,7 +1421,7 @@
   {
     "id": "imp_ent_024",
     "word_en": "Soccer match",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "football",
     "hint_en": "Stadium game",
     "difficulty": "easy",
     "content_level": "family",
@@ -1432,7 +1432,7 @@
   {
     "id": "imp_ent_025",
     "word_en": "Basketball",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "sports",
     "hint_en": "Hoop sport",
     "difficulty": "easy",
     "content_level": "family",
@@ -1443,7 +1443,7 @@
   {
     "id": "imp_ent_026",
     "word_en": "Tennis",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "sports",
     "hint_en": "Racket sport",
     "difficulty": "easy",
     "content_level": "family",
@@ -1454,7 +1454,7 @@
   {
     "id": "imp_ent_027",
     "word_en": "Swimming",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "sports",
     "hint_en": "In the water",
     "difficulty": "easy",
     "content_level": "family",
@@ -3137,7 +3137,7 @@
   {
     "id": "imp_ethiopia_014",
     "word_en": "Krar",
-    "category_id": "ethiopia_and_culture",
+    "category_id": "ethiopian_music",
     "hint_en": "Stringed instrument",
     "difficulty": "medium",
     "content_level": "family",
@@ -3148,7 +3148,7 @@
   {
     "id": "imp_ethiopia_015",
     "word_en": "Masinko",
-    "category_id": "ethiopia_and_culture",
+    "category_id": "ethiopian_music",
     "hint_en": "One-string fiddle",
     "difficulty": "hard",
     "content_level": "family",
@@ -3333,7 +3333,7 @@
     "word_en": "Teddy Afro",
     "hint_en": "Musician",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3345,7 +3345,7 @@
     "word_en": "Aster Aweke",
     "hint_en": "Musician",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3357,7 +3357,7 @@
     "word_en": "Titanic",
     "hint_en": "Movie",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -3556,7 +3556,7 @@
     "word_en": "Fendika",
     "hint_en": "Music and dance venue",
     "difficulty": "medium",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopia_and_culture",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3569,7 +3569,7 @@
     "word_en": "Rophnan",
     "hint_en": "Music producer and performer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3583,7 +3583,7 @@
     "word_en": "Betty G",
     "hint_en": "Singer and songwriter",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3597,7 +3597,7 @@
     "word_en": "Jemberu Demeke",
     "hint_en": "Rapper and producer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3611,7 +3611,7 @@
     "word_en": "Kassmasse",
     "hint_en": "Rapper and musician",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3625,7 +3625,7 @@
     "word_en": "Hana Girma",
     "hint_en": "Singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3639,7 +3639,7 @@
     "word_en": "Veronica Adane",
     "hint_en": "Singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3653,7 +3653,7 @@
     "word_en": "Yared Negu",
     "hint_en": "Singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3667,7 +3667,7 @@
     "word_en": "Abdu Kiar",
     "hint_en": "Singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3681,7 +3681,7 @@
     "word_en": "Liya Kebede",
     "hint_en": "Model and humanitarian",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3695,7 +3695,7 @@
     "word_en": "Ruth Negga",
     "hint_en": "Actor",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_movies_tv",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3709,7 +3709,7 @@
     "word_en": "Tyla",
     "hint_en": "South African singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3723,7 +3723,7 @@
     "word_en": "Tems",
     "hint_en": "Nigerian singer",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_music",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3737,7 +3737,7 @@
     "word_en": "Eshetu Melese",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3751,7 +3751,7 @@
     "word_en": "Yuti Nass",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3765,7 +3765,7 @@
     "word_en": "Master Abinet",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3779,7 +3779,7 @@
     "word_en": "Adonay",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3793,7 +3793,7 @@
     "word_en": "Comedian Yasino",
     "hint_en": "TikTok comedian",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3807,7 +3807,7 @@
     "word_en": "Lij Dawud",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3821,7 +3821,7 @@
     "word_en": "Tonkosu",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3835,7 +3835,7 @@
     "word_en": "Bertemios",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3849,7 +3849,7 @@
     "word_en": "Napi",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3863,7 +3863,7 @@
     "word_en": "Rache Tesfaye",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3877,7 +3877,7 @@
     "word_en": "Takur",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3891,7 +3891,7 @@
     "word_en": "Musse Solomon",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3905,7 +3905,7 @@
     "word_en": "Jon Daniel",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3919,7 +3919,7 @@
     "word_en": "Janiy Gebru",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3933,7 +3933,7 @@
     "word_en": "Kalu Putic",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3947,7 +3947,7 @@
     "word_en": "Dani Royal",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3961,7 +3961,7 @@
     "word_en": "Mensur",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3975,7 +3975,7 @@
     "word_en": "Anna Bella",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -3989,7 +3989,7 @@
     "word_en": "Mercury Habtamu",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4003,7 +4003,7 @@
     "word_en": "YonZima",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4017,7 +4017,7 @@
     "word_en": "Beki4Kilo",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4031,7 +4031,7 @@
     "word_en": "Nebil Nur",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4045,7 +4045,7 @@
     "word_en": "Lual",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4059,7 +4059,7 @@
     "word_en": "Exodus",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4073,7 +4073,7 @@
     "word_en": "Abekal",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4087,7 +4087,7 @@
     "word_en": "Nayo",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4101,7 +4101,7 @@
     "word_en": "Miss Leyu",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4115,7 +4115,7 @@
     "word_en": "Fiyona",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4129,7 +4129,7 @@
     "word_en": "Ghost",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4143,7 +4143,7 @@
     "word_en": "Abi Eyuel",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4157,7 +4157,7 @@
     "word_en": "Mekdiye",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4171,7 +4171,7 @@
     "word_en": "Nahom Fonti",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4185,7 +4185,7 @@
     "word_en": "Getachew Sweatbox",
     "hint_en": "TikTok creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4199,7 +4199,7 @@
     "word_en": "Sedo Martial",
     "hint_en": "Martial arts creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [
@@ -4213,7 +4213,7 @@
     "word_en": "Johnny Jiujitsu",
     "hint_en": "Martial arts creator",
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "ethiopian_celebrities",
     "content_level": "family",
     "active": true,
     "tags": [

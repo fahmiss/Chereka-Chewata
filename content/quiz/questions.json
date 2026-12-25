@@ -1181,7 +1181,7 @@
     ],
     "explanation_en": "Simba is the young lion who grows to reclaim Pride Rock.",
     "explanation_am": "ሲምባ አድጎ ፕራይድ ሮክን የሚመልሰው ወጣት አንበሳ ነው።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true
   },
@@ -1203,7 +1203,7 @@
     ],
     "explanation_en": "T'Challa becomes Black Panther and rules the fictional nation of Wakanda.",
     "explanation_am": "ቲቻላ ብላክ ፓንተር ሆኖ ልብ ወለዷን ዋካንዳ ይገዛል።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true
   },
@@ -1225,7 +1225,7 @@
     ],
     "explanation_en": "The Beatles formed in Liverpool, England, in 1960.",
     "explanation_am": "The Beatles በ1960 በእንግሊዝ ሊቨርፑል ተመሠረቱ።",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "active": true
   },
@@ -1247,7 +1247,7 @@
     ],
     "explanation_en": "Tilahun Gessesse is one of Ethiopia's most celebrated twentieth-century singers.",
     "explanation_am": "ጥላሁን ገሠሠ ከኢትዮጵያ ታላላቅ የ20ኛው ክፍለ ዘመን ድምፃውያን አንዱ ነው።",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -1273,7 +1273,7 @@
     ],
     "explanation_en": "Hayao Miyazaki directed Spirited Away for Studio Ghibli.",
     "explanation_am": "ሃያኦ ሚያዛኪ Spirited Awayን ለስቱዲዮ ጊብሊ መርቶታል።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true
   },
@@ -1295,7 +1295,7 @@
     ],
     "explanation_en": "CGI means computer-generated imagery used to create or alter visuals.",
     "explanation_am": "CGI ምስሎችን ለመፍጠር ወይም ለመቀየር በኮምፒውተር የሚሠራ ቴክኖሎጂ ነው።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true
   },
@@ -1317,7 +1317,7 @@
     ],
     "explanation_en": "Olaf appears in Disney's Frozen (2013).",
     "explanation_am": "ኦላፍ በዲዝኒ ፍሮዘን (2013) ፊልም ውስጥ ይገኛል።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -1346,7 +1346,7 @@
     ],
     "explanation_en": "SpongeBob is a yellow sea sponge who lives in a pineapple.",
     "explanation_am": "ስፖንጅቦብ በአናናስ ውስጥ የሚኖር ቢጫ የባሕር ስፖንጅ ነው።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -1404,7 +1404,7 @@
     ],
     "explanation_en": "Nemo and his father Marlin are orange-and-white clownfish.",
     "explanation_am": "ኒሞ እና አባቱ ማርሊን ብርቱካናማ እና ነጭ ክላውን ዓሣዎች ናቸው።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -1433,7 +1433,7 @@
     ],
     "explanation_en": "Minnie first appeared alongside Mickey in 1928.",
     "explanation_am": "ሚኒ ከሚኪ ጋር ለመጀመሪያ ጊዜ በ1928 ታየች።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -1462,7 +1462,7 @@
     ],
     "explanation_en": "Mulatu blended Ethiopian scales with jazz and Latin rhythms.",
     "explanation_am": "ሙላቱ የኢትዮጵያ ቅኝቶችን ከጃዝ እና ከላቲን ምቶች ጋር አዋሐደ።",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -1492,7 +1492,7 @@
     ],
     "explanation_en": "Thriller (1982) is widely cited as the best-selling album of all time.",
     "explanation_am": "ትሪለር (1982) በታሪክ በብዛት የተሸጠ አልበም ተብሎ በሰፊው ይጠቀሳል።",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -1521,7 +1521,7 @@
     ],
     "explanation_en": "Abel Makkonen Tesfaye was born in Toronto to Ethiopian parents.",
     "explanation_am": "አቤል መኮንን ተስፋዬ በቶሮንቶ ከኢትዮጵያውያን ወላጆች ተወለደ።",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "easy",
     "tags": [
       "Ethiopian",
@@ -1551,7 +1551,7 @@
     ],
     "explanation_en": "Ratatouille (2007) stars Remy, a rat with a gift for cooking.",
     "explanation_am": "ራታቱይ (2007) የምግብ ማብሰል ተሰጥኦ ያለውን ሬሚ የተባለ አይጥ ያሳያል።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -1580,7 +1580,7 @@
     ],
     "explanation_en": "Teddy Afro's full name is Tewodros Kassahun.",
     "explanation_am": "የቴዲ አፍሮ ሙሉ ስም ቴዎድሮስ ካሣሁን ነው።",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "easy",
     "tags": [
       "Ethiopian",
@@ -1610,7 +1610,7 @@
     ],
     "explanation_en": "Spielberg directed Jaws (1975) and Jurassic Park (1993).",
     "explanation_am": "ስፒልበርግ ጃውስን (1975) እና ጁራሲክ ፓርክን (1993) አዘጋጀ።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -1639,7 +1639,7 @@
     ],
     "explanation_en": "Teza won prizes at the Venice Film Festival and FESPACO.",
     "explanation_am": "ጤዛ በቬኒስ የፊልም ፌስቲቫል እና በፌስፓኮ ሽልማቶችን አሸንፏል።",
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "difficulty": "hard",
     "tags": [
       "Ethiopian",
@@ -1669,7 +1669,7 @@
     ],
     "explanation_en": "Star Wars, later subtitled A New Hope, premiered in May 1977.",
     "explanation_am": "ስታር ዋርስ (በኋላ «ኤ ኒው ሆፕ» ተብሏል) በሜይ 1977 ታየ።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -1698,7 +1698,7 @@
     ],
     "explanation_en": "Mozart's The Magic Flute premiered in Vienna in 1791.",
     "explanation_am": "የሞዛርት «ዘ ማጂክ ፍሉት» በ1791 በቪየና ታየ።",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "tags": [
       "music"
@@ -1727,7 +1727,7 @@
     ],
     "explanation_en": "Game of Thrones adapts George R. R. Martin's A Song of Ice and Fire.",
     "explanation_am": "ጌም ኦፍ ትሮንስ የጆርጅ አር. አር. ማርቲንን «ኤ ሶንግ ኦፍ አይስ ኤንድ ፋየር» መጻሕፍት መሠረት ያደረገ ነው።",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "hard",
     "tags": [
       "tv"
@@ -5730,7 +5730,7 @@
       "Peter Jackson"
     ],
     "explanation_en": "James Cameron directed the 1997 movie Titanic.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "source_name": "Academy of Motion Picture Arts and Sciences",
     "source_url": "https://www.oscars.org/collection-highlights/titanic",
@@ -5852,7 +5852,7 @@
       "Nor"
     ],
     "explanation_en": "Rophnan’s debut album Reflection, also known as Netsabraq, introduced his Ethiopian electronic sound to a wider audience.",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -5876,7 +5876,7 @@
       "Azmari pop"
     ],
     "explanation_en": "Jemberu Demeke describes his genre-bending approach as tonic fusion.",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "hard",
     "tags": [
       "Ethiopian",
@@ -5900,7 +5900,7 @@
       "Bruktawit Kebede"
     ],
     "explanation_en": "Betty G was born Bruktawit Getahun.",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -5924,7 +5924,7 @@
       "WHO"
     ],
     "explanation_en": "Betty G was appointed a UNHCR Goodwill Ambassador for Ethiopia in 2020.",
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -5947,7 +5947,7 @@
       "Warcraft"
     ],
     "explanation_en": "Ruth Negga was nominated for Best Actress for her performance in Loving.",
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_celebrities",
     "difficulty": "medium",
     "tags": [
       "Ethiopian",
@@ -5970,7 +5970,7 @@
       "Digital education"
     ],
     "explanation_en": "WHO appointed Liya Kebede as a Goodwill Ambassador for Maternal, Newborn and Child Health.",
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_celebrities",
     "difficulty": "hard",
     "tags": [
       "Ethiopian",
@@ -5993,7 +5993,7 @@
       "Push 2 Start"
     ],
     "explanation_en": "Tyla won the inaugural Best African Music Performance Grammy with Water in 2024.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6017,7 +6017,7 @@
       "Essence"
     ],
     "explanation_en": "Tems won the 2025 Grammy for Best African Music Performance with Love Me JeJe.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6041,7 +6041,7 @@
       "I Told Them..."
     ],
     "explanation_en": "Burna Boy won his first Grammy with Twice as Tall.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "tags": [
       "music",
@@ -6064,7 +6064,7 @@
       "Lexi"
     ],
     "explanation_en": "Zendaya plays Rue Bennett in Euphoria, a role that earned her two Lead Actress Emmys.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_celebrities",
     "difficulty": "easy",
     "tags": [
       "television",
@@ -6087,7 +6087,7 @@
       "5"
     ],
     "explanation_en": "Taylor Swift is the first artist to win Album of the Year four times.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6115,7 +6115,7 @@
       "Star Wars: The Force Awakens"
     ],
     "explanation_en": "James Cameron’s Avatar (2009) remains the top earner worldwide when totals are not adjusted for inflation, helped by later re-releases.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -6136,7 +6136,7 @@
       "Mad Men"
     ],
     "explanation_en": "Walter White is the chemistry-teacher-turned-meth-cook at the centre of Breaking Bad.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -6157,7 +6157,7 @@
       "Kate Winslet"
     ],
     "explanation_en": "Leonardo DiCaprio starred opposite Kate Winslet in James Cameron’s Titanic.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -6178,7 +6178,7 @@
       "The Rolling Stones"
     ],
     "explanation_en": "Queen released Bohemian Rhapsody in 1975; Freddie Mercury wrote it.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -6199,7 +6199,7 @@
       "SpongeBob SquarePants"
     ],
     "explanation_en": "The Simpsons premiered in 1989 and remains the longest-running U.S. animated series.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -6262,7 +6262,7 @@
       "Marlon Brando"
     ],
     "explanation_en": "Daniel Day-Lewis has three Best Actor Oscars — for My Left Foot, There Will Be Blood, and Lincoln.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -6283,7 +6283,7 @@
       "Luke’s Diner"
     ],
     "explanation_en": "The Friends gang regularly hangs out at Central Perk in New York City.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -6304,7 +6304,7 @@
       "Amazon Prime Video"
     ],
     "explanation_en": "Stranger Things is a Netflix original series created by the Duffer Brothers.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -6325,7 +6325,7 @@
       "Flute"
     ],
     "explanation_en": "A pianist is a musician who plays the piano.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -6346,7 +6346,7 @@
       "Alison Krauss"
     ],
     "explanation_en": "Beyoncé overtook previous record holders and currently holds the most Grammy wins of any artist.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6368,7 +6368,7 @@
       "Love Me Tender"
     ],
     "explanation_en": "Heartbreak Hotel topped the U.S. charts in 1956 and was Elvis’s first No. 1.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "hard",
     "tags": [
       "music"
@@ -6389,7 +6389,7 @@
       "Genesis"
     ],
     "explanation_en": "Both landmark albums were recorded by Pink Floyd.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -6410,7 +6410,7 @@
       "Canada"
     ],
     "explanation_en": "Adele Adkins was born in Tottenham, London, England.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6432,7 +6432,7 @@
       "12"
     ],
     "explanation_en": "A standard major or minor scale spans an octave of eight named notes, counting the repeated tonic.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "tags": [
       "music"
@@ -6453,7 +6453,7 @@
       "Isle of Wight"
     ],
     "explanation_en": "Woodstock was held in August 1969 near Bethel, New York.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -6474,7 +6474,7 @@
       "Jay-Z"
     ],
     "explanation_en": "Eminem’s full name is Marshall Bruce Mathers III.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6496,7 +6496,7 @@
       "Harpsichord"
     ],
     "explanation_en": "A modern concert pedal harp typically has 47 strings and 7 pedals.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "hard",
     "tags": [
       "music"
@@ -6517,7 +6517,7 @@
       "Franz Schubert"
     ],
     "explanation_en": "Beethoven gradually lost his hearing and still wrote major late works, including the Ninth Symphony.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -7649,7 +7649,7 @@
       "Queen"
     ],
     "explanation_en": "The Beatles released Hey Jude in 1968.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music"
@@ -7670,7 +7670,7 @@
       "Katy Perry"
     ],
     "explanation_en": "Lady Gaga released Bad Romance in 2009.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -7692,7 +7692,7 @@
       "Billie Eilish"
     ],
     "explanation_en": "Taylor Swift’s Eras Tour celebrated her albums across her career eras.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -7715,7 +7715,7 @@
       "Solange"
     ],
     "explanation_en": "Beyoncé released Lemonade as a visual album in 2016.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -7758,7 +7758,7 @@
       "Supernatural"
     ],
     "explanation_en": "Stranger Things follows kids in Hawkins, including Eleven.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -7779,7 +7779,7 @@
       "Amazon Prime Video"
     ],
     "explanation_en": "Squid Game is a Netflix original series from South Korea.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -7800,7 +7800,7 @@
       "Bob’s Burgers"
     ],
     "explanation_en": "The Simpsons premiered as a full series on Fox in 1989.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "tv"
@@ -7821,7 +7821,7 @@
       "Shrek"
     ],
     "explanation_en": "Woody is the cowboy doll in Pixar’s Toy Story.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7842,7 +7842,7 @@
       "Tony Stark"
     ],
     "explanation_en": "Spider-Man’s secret identity is Peter Parker.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7863,7 +7863,7 @@
       "Belle"
     ],
     "explanation_en": "Snow White lives with the seven dwarfs in the classic fairy tale and Disney film.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7884,7 +7884,7 @@
       "The Matrix"
     ],
     "explanation_en": "Jedi and Sith wield lightsabers in Star Wars.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7926,7 +7926,7 @@
       "Captain Phillips"
     ],
     "explanation_en": "Jack and Rose’s “I’m flying” scene is on the bow of the Titanic.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7947,7 +7947,7 @@
       "Blue Sky Studios"
     ],
     "explanation_en": "Toy Story (1995) was Pixar’s first feature film.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7968,7 +7968,7 @@
       "Han Solo"
     ],
     "explanation_en": "Luke’s father is Anakin Skywalker, later known as Darth Vader.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -7989,7 +7989,7 @@
       "Mark Ruffalo"
     ],
     "explanation_en": "Robert Downey Jr. portrayed Tony Stark / Iron Man in the MCU.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film",
@@ -8011,7 +8011,7 @@
       "Aliens"
     ],
     "explanation_en": "Avatar (2009) is set on Pandora among the Na’vi.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -8032,7 +8032,7 @@
       "Cast Away"
     ],
     "explanation_en": "In Forrest Gump, Forrest goes on a long cross-country run.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -8053,7 +8053,7 @@
       "Thailand"
     ],
     "explanation_en": "Bong Joon-ho’s Parasite is set in South Korea.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "film"
@@ -8074,7 +8074,7 @@
       "Pocahontas"
     ],
     "explanation_en": "Princess Jasmine’s tiger companion in Aladdin is named Rajah.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "tags": [
       "film"
@@ -9696,7 +9696,7 @@
       "Six"
     ],
     "explanation_en": "A standard violin has four strings tuned to G, D, A, and E.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9717,7 +9717,7 @@
       "Queen"
     ],
     "explanation_en": "The Beatles became widely known by the nickname \"The Fab Four.\"",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9738,7 +9738,7 @@
       "Justin Timberlake"
     ],
     "explanation_en": "Michael Jackson earned the nickname \"King of Pop\" through his enormous influence on popular music.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9759,7 +9759,7 @@
       "Five"
     ],
     "explanation_en": "A quartet is an ensemble of four musicians.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9780,7 +9780,7 @@
       "Alto"
     ],
     "explanation_en": "Soprano is the highest standard female vocal range.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9801,7 +9801,7 @@
       "Johann Sebastian Bach"
     ],
     "explanation_en": "Beethoven composed the famous piano piece commonly known as \"Für Elise.\"",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9822,7 +9822,7 @@
       "Percussion"
     ],
     "explanation_en": "Trumpets and trombones belong to the brass family because players produce sound by buzzing their lips.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9843,7 +9843,7 @@
       "Lady Gaga"
     ],
     "explanation_en": "Madonna is widely called the \"Queen of Pop\" for her long and influential career.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9864,7 +9864,7 @@
       "Slow"
     ],
     "explanation_en": "The Italian musical direction \"forte\" tells performers to play loudly.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9885,7 +9885,7 @@
       "Seven"
     ],
     "explanation_en": "A standard musical staff consists of five horizontal lines.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9906,7 +9906,7 @@
       "The clarinet"
     ],
     "explanation_en": "Louis Armstrong became famous for his virtuosic trumpet playing as well as his singing.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9927,7 +9927,7 @@
       "A quintet"
     ],
     "explanation_en": "An ensemble of three musicians is called a trio.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9948,7 +9948,7 @@
       "Bluegrass"
     ],
     "explanation_en": "Jazz developed in New Orleans from African American musical traditions in the late 19th and early 20th centuries.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9969,7 +9969,7 @@
       "The pattern of accents"
     ],
     "explanation_en": "Tempo describes how fast or slowly a piece of music is performed.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -9990,7 +9990,7 @@
       "Led Zeppelin"
     ],
     "explanation_en": "The Beatles released \"Abbey Road\" in 1969.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10011,7 +10011,7 @@
       "Countertenor"
     ],
     "explanation_en": "Bass is the lowest standard male singing range.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10032,7 +10032,7 @@
       "The saxophone"
     ],
     "explanation_en": "Bagpipes use air stored in a bag to sound their pipes and are strongly associated with Scotland.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10053,7 +10053,7 @@
       "Humming only the chorus"
     ],
     "explanation_en": "A cappella means voices perform without instrumental accompaniment.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "hard",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10074,7 +10074,7 @@
       "Wolfgang Amadeus Mozart"
     ],
     "explanation_en": "Antonio Vivaldi composed the four violin concertos known as \"The Four Seasons.\"",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10095,7 +10095,7 @@
       "The bar line"
     ],
     "explanation_en": "A clef assigns pitches to the lines and spaces of a musical staff.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10116,7 +10116,7 @@
       "Rihanna"
     ],
     "explanation_en": "Adele released \"Rolling in the Deep\" as a single from her album \"21.\"",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10137,7 +10137,7 @@
       "The crash cymbal"
     ],
     "explanation_en": "A drummer operates the bass drum with a foot pedal to provide the kit's low, driving beat.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10158,7 +10158,7 @@
       "Hip-hop"
     ],
     "explanation_en": "Bob Marley brought Jamaican reggae music to a worldwide audience.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10179,7 +10179,7 @@
       "The guitar"
     ],
     "explanation_en": "The violin is a wooden string instrument played with a bow while resting beneath the chin.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10200,7 +10200,7 @@
       "Gradually getting faster"
     ],
     "explanation_en": "A crescendo directs musicians to increase the volume gradually.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10221,7 +10221,7 @@
       "Johann Sebastian Bach"
     ],
     "explanation_en": "Mozart was a celebrated 18th-century child prodigy who composed more than 40 symphonies.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "hard",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10242,7 +10242,7 @@
       "Guardians of the Galaxy"
     ],
     "explanation_en": "The \"Star Wars\" films open with the words \"A long time ago in a galaxy far, far away.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10264,7 +10264,7 @@
       "A dinosaur"
     ],
     "explanation_en": "Woody is a pull-string cowboy doll in \"Toy Story.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10286,7 +10286,7 @@
       "Iron Man"
     ],
     "explanation_en": "Batman is commonly known as Gotham City's \"Caped Crusader.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10308,7 +10308,7 @@
       "The Big Bang Theory"
     ],
     "explanation_en": "\"Friends\" follows Ross, Rachel, Monica, Chandler, Joey, and Phoebe in New York City.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10330,7 +10330,7 @@
       "Back to the Future"
     ],
     "explanation_en": "\"May the Force be with you\" is an iconic phrase from the \"Star Wars\" films.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10352,7 +10352,7 @@
       "Latveria"
     ],
     "explanation_en": "Wakanda is the fictional African homeland of Black Panther.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10374,7 +10374,7 @@
       "Her gloves"
     ],
     "explanation_en": "Dorothy clicks the heels of her ruby slippers together to return home in the film.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10396,7 +10396,7 @@
       "Gill"
     ],
     "explanation_en": "Dory is the friendly blue tang whose short-term memory loss makes her forgetful.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10418,7 +10418,7 @@
       "Saving Private Ryan"
     ],
     "explanation_en": "Tom Hanks plays the title character who delivers the famous line in \"Forrest Gump.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10440,7 +10440,7 @@
       "Discovery One"
     ],
     "explanation_en": "The Nostromo is the commercial spacecraft whose crew encounters the alien in the first film.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10462,7 +10462,7 @@
       "Aliens"
     ],
     "explanation_en": "\"Jurassic Park\" uses genetic engineering to bring dinosaurs back to life.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10484,7 +10484,7 @@
       "Matt Damon"
     ],
     "explanation_en": "Leonardo DiCaprio plays Jack Dawson in \"Titanic.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10506,7 +10506,7 @@
       "Hamm"
     ],
     "explanation_en": "Buzz Lightyear is the space ranger toy who becomes Woody's close friend.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10528,7 +10528,7 @@
       "Pirates of the Caribbean"
     ],
     "explanation_en": "\"The Lord of the Rings\" follows a quest to destroy the One Ring in Mount Doom.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10550,7 +10550,7 @@
       "Orange"
     ],
     "explanation_en": "Shrek is a large green ogre.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10572,7 +10572,7 @@
       "Neither pill"
     ],
     "explanation_en": "Neo chooses the red pill and learns the truth about the Matrix.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10594,7 +10594,7 @@
       "The Big Bang Theory"
     ],
     "explanation_en": "Central Perk is the coffee shop where the main characters of \"Friends\" often gather.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10616,7 +10616,7 @@
       "Robin"
     ],
     "explanation_en": "Alfred Pennyworth is Bruce Wayne's trusted butler and confidant.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10638,7 +10638,7 @@
       "Finding Nemo"
     ],
     "explanation_en": "Simba sings \"Hakuna Matata\" with Timon the meerkat and Pumbaa the warthog in \"The Lion King.\"",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10660,7 +10660,7 @@
       "Allan Quatermain"
     ],
     "explanation_en": "Indiana Jones is the fedora-wearing archaeologist and adventurer created for the Spielberg film series.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -10682,7 +10682,7 @@
       "Han Solo"
     ],
     "explanation_en": "Captain Jack Sparrow is the eccentric pirate played by Johnny Depp in the film series.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14637,7 +14637,7 @@
       "Triller"
     ],
     "explanation_en": "TikTok became globally known for short videos, music clips, and viral dance challenges.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14658,7 +14658,7 @@
       "The X-Men"
     ],
     "explanation_en": "Iron Man, Captain America, and Thor are core members of Marvel's Avengers.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14679,7 +14679,7 @@
       "The Flintstones"
     ],
     "explanation_en": "Homer, Marge, Bart, Lisa, and Maggie Simpson live in Springfield.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14700,7 +14700,7 @@
       "Newt Scamander"
     ],
     "explanation_en": "Harry Potter is the young wizard at the center of the film series alongside Ron and Hermione.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14721,7 +14721,7 @@
       "Adele"
     ],
     "explanation_en": "Beyoncé is widely nicknamed Queen Bey by fans and the media.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14763,7 +14763,7 @@
       "The Wheel of Time"
     ],
     "explanation_en": "Game of Thrones adapts George R.R. Martin's A Song of Ice and Fire novels.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14784,7 +14784,7 @@
       "Jonas Brothers"
     ],
     "explanation_en": "Harry Styles and Zayn Malik were both members of One Direction.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14826,7 +14826,7 @@
       "Need for Speed"
     ],
     "explanation_en": "Fast & Furious combines high-speed cars with a recurring theme of loyalty to family.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14847,7 +14847,7 @@
       "Despacito"
     ],
     "explanation_en": "Psy's 2012 hit Gangnam Style became famous for its horse-riding dance.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14868,7 +14868,7 @@
       "The X Factor"
     ],
     "explanation_en": "America's Got Talent features a panel of judges who can send an act ahead with the Golden Buzzer.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14889,7 +14889,7 @@
       "The X-Men film series"
     ],
     "explanation_en": "The Marvel Cinematic Universe is Marvel Studios' interconnected superhero film and television franchise.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14910,7 +14910,7 @@
       "Mandopop"
     ],
     "explanation_en": "K-pop is the common name for South Korean popular music.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14931,7 +14931,7 @@
       "Stray Kids"
     ],
     "explanation_en": "RM, Jin, and Jungkook are three of the seven members of BTS.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14952,7 +14952,7 @@
       "The Real Housewives of Beverly Hills"
     ],
     "explanation_en": "Keeping Up with the Kardashians followed the personal and business lives of the Kardashian-Jenner family.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_celebrities",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14973,7 +14973,7 @@
       "Mickey Mouse"
     ],
     "explanation_en": "SpongeBob SquarePants is the talking sea sponge whose home is a pineapple in Bikini Bottom.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14994,7 +14994,7 @@
       "Billie Eilish"
     ],
     "explanation_en": "Taylor Swift released 1989 in 2014 and Midnights in 2022.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "easy",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15036,7 +15036,7 @@
       "Elemental"
     ],
     "explanation_en": "Greta Gerwig's Barbie film became a major worldwide cultural event in 2023.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15057,7 +15057,7 @@
       "Sonic the Hedgehog"
     ],
     "explanation_en": "Pikachu is one of the best-known creatures in the Pokémon game, television, and film franchise.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15078,7 +15078,7 @@
       "The Grammy Awards"
     ],
     "explanation_en": "The Academy Awards honor films, and their winners receive statuettes commonly called Oscars.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15099,7 +15099,7 @@
       "Supernatural"
     ],
     "explanation_en": "Stranger Things follows supernatural events around Hawkins, Indiana, during the 1980s.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15120,7 +15120,7 @@
       "Audio-only podcasts"
     ],
     "explanation_en": "TikTok's main format is short-form video, often paired with music, effects, or challenges.",
-    "category_id": "music",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15141,7 +15141,7 @@
       "Nas"
     ],
     "explanation_en": "Rapper and entrepreneur Jay-Z married Beyoncé in 2008.",
-    "category_id": "music",
+    "category_id": "global_celebrities",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15183,7 +15183,7 @@
       "Encanto"
     ],
     "explanation_en": "Elsa performs Let It Go in Disney's Frozen.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15204,7 +15204,7 @@
       "Digimon Card Game"
     ],
     "explanation_en": "The Pokémon Trading Card Game centers on collecting and battling with cards based on Pokémon.",
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -16936,7 +16936,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -16958,7 +16958,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -16980,7 +16980,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17002,7 +17002,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17024,7 +17024,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17046,7 +17046,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17068,7 +17068,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17090,7 +17090,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17112,7 +17112,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17134,7 +17134,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17156,7 +17156,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17178,7 +17178,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17200,7 +17200,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17222,7 +17222,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17244,7 +17244,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17266,7 +17266,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17288,7 +17288,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17310,7 +17310,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17332,7 +17332,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17354,7 +17354,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17376,7 +17376,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17398,7 +17398,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17420,7 +17420,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17442,7 +17442,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17464,7 +17464,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17486,7 +17486,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17508,7 +17508,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17530,7 +17530,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17552,7 +17552,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17574,7 +17574,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17596,7 +17596,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17618,7 +17618,7 @@
       "music",
       "ethiopian"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17640,7 +17640,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17662,7 +17662,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17684,7 +17684,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17706,7 +17706,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17728,7 +17728,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17750,7 +17750,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17772,7 +17772,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17794,7 +17794,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17816,7 +17816,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17838,7 +17838,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17860,7 +17860,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17882,7 +17882,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17904,7 +17904,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17926,7 +17926,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17948,7 +17948,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17970,7 +17970,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -17992,7 +17992,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18014,7 +18014,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18036,7 +18036,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18058,7 +18058,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18080,7 +18080,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18102,7 +18102,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18124,7 +18124,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18146,7 +18146,7 @@
       "music",
       "international"
     ],
-    "category_id": "music",
+    "category_id": "global_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18169,7 +18169,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18192,7 +18192,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18215,7 +18215,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18238,7 +18238,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18261,7 +18261,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18284,7 +18284,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18307,7 +18307,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18330,7 +18330,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18353,7 +18353,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18376,7 +18376,7 @@
       "ethiopian",
       "modern"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18399,7 +18399,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18422,7 +18422,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18445,7 +18445,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18468,7 +18468,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18491,7 +18491,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18514,7 +18514,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18537,7 +18537,7 @@
       "ethiopian",
       "oromo"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18560,7 +18560,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18583,7 +18583,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18606,7 +18606,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18629,7 +18629,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18652,7 +18652,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18675,7 +18675,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18698,7 +18698,7 @@
       "ethiopian",
       "tigrigna"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18721,7 +18721,7 @@
       "ethiopian",
       "culture"
     ],
-    "category_id": "music",
+    "category_id": "ethiopia_and_culture",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18744,7 +18744,7 @@
       "ethiopian",
       "culture"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18767,7 +18767,7 @@
       "ethiopian",
       "culture"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18790,7 +18790,7 @@
       "ethiopian",
       "culture"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18813,7 +18813,7 @@
       "ethiopian",
       "wedding"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18836,7 +18836,7 @@
       "ethiopian",
       "wedding"
     ],
-    "category_id": "music",
+    "category_id": "ethiopian_music",
     "active": true,
     "source_name": "Artist catalogues / chart records / party quiz refs",
     "source_url": null,
@@ -18859,7 +18859,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18882,7 +18882,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18905,7 +18905,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18928,7 +18928,7 @@
       "tv",
       "streaming"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18951,7 +18951,7 @@
       "tv",
       "streaming"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18974,7 +18974,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -18997,7 +18997,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19020,7 +19020,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": false,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19043,7 +19043,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19066,7 +19066,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19089,7 +19089,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19112,7 +19112,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19135,7 +19135,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_celebrities",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19158,7 +19158,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19181,7 +19181,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19204,7 +19204,7 @@
       "ethiopian",
       "comedy"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_celebrities",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19227,7 +19227,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19250,7 +19250,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19273,7 +19273,7 @@
       "tv",
       "streaming"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19296,7 +19296,7 @@
       "tv",
       "streaming"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19319,7 +19319,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19342,7 +19342,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19365,7 +19365,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19388,7 +19388,7 @@
       "ethiopian",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19411,7 +19411,7 @@
       "ethiopian",
       "tv"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "ethiopian_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19434,7 +19434,7 @@
       "tv",
       "international"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19457,7 +19457,7 @@
       "international",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19480,7 +19480,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19503,7 +19503,7 @@
       "tv",
       "international"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19526,7 +19526,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
@@ -19549,7 +19549,7 @@
       "hollywood",
       "film"
     ],
-    "category_id": "movies_entertainment",
+    "category_id": "global_movies_tv",
     "active": true,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,

@@ -418,18 +418,18 @@ Used across many games (`SessionShell`, `SessionMenu`, pass/hold/result helpers,
 
 ### How to play
 1. The guesser holds the phone sideways on their forehead, screen facing the room.
-2. Everyone else acts, hums, and describes — never say the word.
+2. Everyone else acts in silence. Never say the word.
 3. Tap the right half when you get it, left to pass. Most cards wins.
 
 ### Catalog
 - Gimbar
-- Hold the phone to your forehead while friends act, hum and describe.
+- Hold the phone to your forehead while friends act in silence.
 - 2–20 players
 - ~10 min
 
 ### Gameplay UI
 - {name} guesses
-- Screen facing the room. Everyone else acts, hums and describes.
+- Screen facing the room. Everyone else acts in silence.
 - PHONE TO FOREHEAD
 - Controls
 - Tilt screen down: got it

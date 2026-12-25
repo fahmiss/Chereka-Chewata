@@ -33,6 +33,13 @@ const CATEGORY_ICONS: Record<string, IconName> = {
   everyday_life: 'home',
   food_and_drink: 'utensils',
   entertainment_pop_culture: 'film',
+  ethiopian_celebrities: 'users',
+  ethiopian_music: 'volume',
+  ethiopian_movies_tv: 'film',
+  global_celebrities: 'globe',
+  global_music: 'volume',
+  global_movies_tv: 'film',
+  movies_entertainment: 'film',
   football: 'target',
   sports: 'trophy',
   places_and_travel: 'mapPin',
@@ -45,6 +52,12 @@ const CATEGORY_ICONS: Record<string, IconName> = {
   geography_places: 'mapPin',
   history: 'book',
   science_technology: 'question',
+  ethiopian_icons: 'users',
+  world_famous: 'globe',
+  characters: 'mask',
+  animals: 'smile',
+  things: 'box',
+  places: 'mapPin',
 };
 
 export default function CategoriesScreen() {
@@ -243,7 +256,7 @@ function CategoryCard({
             ) : null}
           </View>
         </View>
-        <Text style={[type.titleMd, styles.cardName]} numberOfLines={2}>
+        <Text style={[type.titleMd, styles.cardName]} numberOfLines={3}>
           {name}
         </Text>
         <Text style={[type.mono, styles.cardMeta]}>{t('setup.cardCount', { count })}</Text>
@@ -287,7 +300,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     padding: space[4],
     gap: space[2],
-    minHeight: 124,
+    minHeight: 136,
   },
   cardTop: {
     flexDirection: 'row',

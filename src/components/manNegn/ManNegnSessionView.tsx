@@ -5,8 +5,11 @@ import {
   answerNo,
   answerYes,
   cancelGuess,
+  cancelReview,
+  chooseReviewer,
   continueAfterGuess,
   currentRevealPlayer,
+  currentReviewer,
   finishReview,
   hideAndContinue,
   playerName,
@@ -29,6 +32,7 @@ import { PrimaryButton } from '../ui/PrimaryButton';
 import { SecondaryButton } from '../ui/SecondaryButton';
 import { Surface } from '../ui/Surface';
 import { ReportCardButton } from '../session/ReportCardButton';
+import { PlayerPicker } from '../session/PlayerPicker';
 import { useT } from '../../i18n';
 
 const ACCENT = color.gameManNegn;
@@ -142,12 +146,44 @@ function Play({ session }: { session: ManNegnSession }) {
   );
 }
 
+function ReviewPick({ session }: { session: ManNegnSession }) {
+  const { t } = useT();
+  const { apply, clearSession } = useManNegnSession();
+  const twoPlayer = session.setup.players.length === 2;
+  return (
+    <SessionShell
+      eyebrow={t('manNegn.privateReview')}
+      title={t(twoPlayer ? 'manNegn.whoReviewsTwo' : 'manNegn.whoReviews')}
+      subtitle={t('manNegn.reviewPickHint')}
+      stage="see"
+      stages={STAGES}
+      accent={ACCENT}
+      onEndGame={() => endGame(clearSession)}
+      footer={<SecondaryButton label={t('manNegn.backToTurn')} quiet onPress={() => apply(cancelReview)} />}
+    >
+      <PlayerPicker
+        players={session.setup.players}
+        selectedId={session.reviewerId}
+        onSelect={(playerId) => apply((current) => chooseReviewer(current, playerId))}
+        accent={ACCENT}
+        noteFor={(playerId) => {
+          const status = session.statuses[playerId];
+          if (status === 'solved') return t('manNegn.solved');
+          if (status === 'out') return t('manNegn.out');
+          return undefined;
+        }}
+      />
+    </SessionShell>
+  );
+}
+
 function ReviewHandoff({ session }: { session: ManNegnSession }) {
   const { t } = useT();
   const { apply, clearSession } = useManNegnSession();
+  const reviewer = currentReviewer(session);
   return (
     <PassPhoneHandoff
-      name={playerName(session, session.activePlayerId)}
+      name={reviewer?.displayName ?? t('manNegn.player')}
       index={1}
       total={1}
       eyebrow={t('manNegn.privateReview')}
@@ -165,11 +201,12 @@ function ReviewHandoff({ session }: { session: ManNegnSession }) {
 function Review({ session }: { session: ManNegnSession }) {
   const { t } = useT();
   const { apply, clearSession } = useManNegnSession();
-  const { unlocked, unlock } = useHoldReveal(`review-${session.activePlayerId}`);
+  const reviewerId = session.reviewerId ?? '';
+  const { unlocked, unlock } = useHoldReveal(`review-${reviewerId}`);
   return (
     <SessionShell
       eyebrow={t('manNegn.privateReview')}
-      title={playerName(session, session.activePlayerId)}
+      title={playerName(session, reviewerId)}
       subtitle={t('manNegn.refresh')}
       stage="see"
       stages={STAGES}
@@ -177,8 +214,8 @@ function Review({ session }: { session: ManNegnSession }) {
       onEndGame={() => endGame(clearSession)}
       footer={unlocked ? <PrimaryButton label={t('manNegn.hideReturn')} icon="checkCircle" onPress={() => apply(finishReview)} /> : <HoldHint text={t('manNegn.holdPrivate')} />}
     >
-      <HoldToReveal accent={ACCENT} unlocked={unlocked} onUnlock={unlock} resetKey={`review-${session.activePlayerId}`}>
-        <OthersList session={session} viewerId={session.activePlayerId} />
+      <HoldToReveal accent={ACCENT} unlocked={unlocked} onUnlock={unlock} resetKey={`review-${reviewerId}`}>
+        <OthersList session={session} viewerId={reviewerId} />
       </HoldToReveal>
     </SessionShell>
   );
@@ -237,6 +274,7 @@ export function ManNegnSessionView({ session }: { session: ManNegnSession }) {
   if (session.phase === 'handoff') return <Handoff session={session} />;
   if (session.phase === 'reveal') return <Reveal session={session} />;
   if (session.phase === 'play') return <Play session={session} />;
+  if (session.phase === 'review_pick') return <ReviewPick session={session} />;
   if (session.phase === 'review_handoff') return <ReviewHandoff session={session} />;
   if (session.phase === 'review') return <Review session={session} />;
   if (session.phase === 'guess') return <Guess session={session} />;

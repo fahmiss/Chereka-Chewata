@@ -6,21 +6,21 @@ Bundled decks live under [`content/`](content/). Loaders in [`src/content/`](src
 
 | Game | Path | Status |
 |---|---|---|
-| Impostor categories | `content/categories/impostor.json` | 9 categories with `name_am` |
+| Impostor categories | `content/categories/impostor.json` | Visible entertainment split; thin decks stay inactive |
 | Impostor words | `content/impostor/words.en.json` | 422 |
 | Who’s the Liar categories | `content/categories/whos_the_liar.json` | 9 with `name_am` |
 | Who’s the Liar pairs | `content/whos_the_liar/pairs.en.json` | 231 |
-| Taboo categories | `content/categories/taboo.json` | 10 with `name_am` |
+| Taboo categories | `content/categories/taboo.json` | Visible entertainment split; thin decks stay inactive |
 | Taboo cards | `content/taboo/cards.en.json` | 489 |
 | Most Likely categories | `content/categories/most_likely.json` | 7 with `name_am` |
 | Most Likely prompts | `content/most_likely/prompts.en.json` | 266 |
 | Would You Rather categories | `content/categories/would_you_rather.json` | 10 with `name_am` |
 | Would You Rather dilemmas | `content/would_you_rather/dilemmas.en.json` | 257 |
-| Bomb categories | `content/categories/bomb.json` | 9 with `name_am` |
+| Bomb categories | `content/categories/bomb.json` | Ethiopian/global music and movies; thin decks stay inactive |
 | Bomb category prompts | `content/bomb/cards.json` | 205 |
-| Quiz categories | `content/categories/quiz.json` | 10 knowledge categories with `name_am` |
+| Quiz categories | `content/categories/quiz.json` | Knowledge subjects plus Ethiopian/global music and movies |
 | Quiz questions | `content/quiz/questions.json` | 992 |
-| Gimbar own cards | `content/gimbar/cards.en.json` | 120 act-it-out cards; playable pool also inherits Taboo and Impostor, minus names listed in `GIMBAR_EXCLUDED_TEXTS` |
+| Gimbar own cards | `content/gimbar/cards.en.json` | 313 silent-acting cards. Gembar no longer inherits Impostor or Taboo automatically. |
 | Man Negn identities | `content/man_negn/identities.en.json` | 224 |
 
 ## Category taxonomy
@@ -37,6 +37,12 @@ scaffolding for future content.
 | `everyday_life` | Everyday Life |
 | `food_and_drink` | Food & Drink |
 | `entertainment_pop_culture` | Entertainment & Pop Culture |
+| `ethiopian_celebrities` | Ethiopian Celebrities & Influencers |
+| `ethiopian_music` | Ethiopian Music |
+| `ethiopian_movies_tv` | Ethiopian Movies & TV |
+| `global_celebrities` | Global Celebrities & Influencers |
+| `global_music` | Global Music |
+| `global_movies_tv` | Global Movies & TV |
 | `football` | Football |
 | `sports` | Sports |
 | `places_and_travel` | Places & Travel |
@@ -46,13 +52,20 @@ scaffolding for future content.
 | `animals_and_nature` | Animals & Nature |
 | `random` | Random |
 
-Ethiopian content is not confined to `ethiopia_and_culture` — Ethiopian foods,
-artists, cities, and football clubs live inside the normal topic categories
-alongside their international counterparts (e.g. Tibs sits in `food_and_drink`
-next to Pizza). `ethiopia_and_culture` is reserved for content that's
-specifically and only Ethiopian (Addis-specific local life, diaspora
-experience, national culture) rather than a topic that merely has Ethiopian
-examples.
+Ethiopian foods, cities, and football clubs still live inside the normal topic
+categories alongside their international counterparts (e.g. Tibs sits in
+`food_and_drink` next to Pizza). Entertainment is the exception: Impostor,
+Taboo, Quiz, Bomb, and Man Negn split Ethiopian and international celebrities,
+music, and movies/TV when a game has enough cards to show that deck.
+`ethiopia_and_culture` stays reserved for traditions, holidays, landmarks,
+history, and cultural experiences. Generic leftover entertainment — karaoke,
+board games, video games, art, and apps — stays in `entertainment_pop_culture`
+or Quiz `movies_entertainment` when those buckets still have a usable deck.
+
+A category with `active: false` remains in the JSON so existing card IDs stay
+valid, but it is hidden from setup until the deck is large enough to play.
+Keep card IDs stable when remapping `category_id`; player history is keyed by
+those IDs.
 
 ### Tags
 
@@ -78,8 +91,10 @@ the chosen category: Easy is common knowledge for a casual fan of that subject,
 Medium needs decent knowledge of it, and Hard challenges someone who actively
 follows it. Distractors should stay plausible so a Hard question cannot be
 solved by eliminating obviously unrelated options. Football remains separate
-from Sports. Ethiopian questions can carry an `Ethiopian` tag inside normal
-subjects as well as living in `ethiopia_and_culture`.
+from Sports. Quiz music is split into `ethiopian_music` and `global_music`.
+Quiz movies and TV are split into `ethiopian_movies_tv` and `global_movies_tv`.
+Games, art, and app questions stay in leftover `movies_entertainment`.
+Ethiopian questions can still carry an `Ethiopian` tag.
 
 ## Content language
 

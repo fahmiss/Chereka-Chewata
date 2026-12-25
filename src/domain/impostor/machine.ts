@@ -86,6 +86,7 @@ export function createImpostorSession(
   setup: ImpostorSetup,
   excludedWordIds: string[] = [],
   contentLanguage: ContentLanguage = 'en',
+  previousStarterId: string | null = null,
 ): ImpostorSession | { error: string } {
   if (setup.players.length < 3) {
     return { error: 'Impostor needs at least 3 players.' };
@@ -113,15 +114,17 @@ export function createImpostorSession(
       ? 2
       : 1;
 
-  const revealOrder = shuffle(setup.players.map((player) => player.id));
+  const playerIds = setup.players.map((player) => player.id);
+  const revealOrder = shuffle(playerIds);
   const roles = assignRoles(setup.players, impostorCount);
+  const startPool =
+    setup.randomStartPlayer && previousStarterId && playerIds.length > 1
+      ? playerIds.filter((id) => id !== previousStarterId)
+      : playerIds;
   const startId = setup.randomStartPlayer
-    ? revealOrder[Math.floor(Math.random() * revealOrder.length)]!
+    ? startPool[Math.floor(Math.random() * startPool.length)]!
     : setup.players[0]!.id;
-  const clueOrder = rotatedOrder(
-    setup.players.map((player) => player.id),
-    startId,
-  );
+  const clueOrder = rotatedOrder(playerIds, startId);
 
   return {
     sessionId: createId('sess'),
@@ -144,6 +147,7 @@ export function createImpostorSession(
     eliminatedImpostorIds: [],
     winner: null,
     excludedWordIds: [...excludedWordIds, word.id],
+    openingStarterId: startId,
   };
 }
 
@@ -385,11 +389,15 @@ export function resolveFinalGuess(
 
   // Two-Impostor mode: the caught player is out. Everyone remaining completes
   // a fresh clue, discussion, and vote cycle for the second Impostor.
+  const remainingIds = session.setup.players
+    .map((player) => player.id)
+    .filter((id) => !eliminatedImpostorIds.includes(id));
+  const roundTwoStart = remainingIds[Math.floor(Math.random() * remainingIds.length)]!;
   return {
     ...session,
     phase: 'clues',
     eliminatedImpostorIds,
-    clueOrder: session.clueOrder.filter((id) => !eliminatedImpostorIds.includes(id)),
+    clueOrder: rotatedOrder(remainingIds, roundTwoStart),
     clueIndex: 0,
     voteOrder: [],
     voteIndex: 0,
@@ -407,6 +415,7 @@ export function rematchSession(session: ImpostorSession): ImpostorSession | { er
     session.setup,
     session.excludedWordIds,
     session.contentLanguage,
+    session.openingStarterId,
   );
   if ('error' in created) return created;
   // Keep the route session id stable so rematch does not orphan /session/[id].

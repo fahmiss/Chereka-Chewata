@@ -14,13 +14,6 @@
     "name_am": "ምግብ እና መጠጥ"
   },
   {
-    "id": "places_and_travel",
-    "name_en": "Places & Travel",
-    "sort_order": 30,
-    "active": true,
-    "name_am": "ቦታዎች እና ጉዞ"
-  },
-  {
     "id": "entertainment_pop_culture",
     "name_en": "Entertainment & Pop Culture",
     "sort_order": 40,
@@ -71,9 +64,9 @@
   },
   {
     "id": "random",
-    "name_en": "Random",
+    "name_en": "Actions & Funny Moments",
     "sort_order": 100,
     "active": true,
-    "name_am": "የተለያዩ"
+    "name_am": "ድርጊቶች እና አስቂኝ ጊዜያት"
   }
 ]
