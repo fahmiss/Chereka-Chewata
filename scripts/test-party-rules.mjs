@@ -546,7 +546,7 @@ const impostorContent = load(resolve(root, 'src/content/impostor.ts'));
 const manNegnContent = load(resolve(root, 'src/content/manNegn.ts'));
 const visibleQuiz = quizContent.getQuizCategories().map((category) => category.id);
 assert.ok(!visibleQuiz.includes('music'));
-assert.ok(!visibleQuiz.includes('ethiopian_celebrities'));
+assert.ok(visibleQuiz.includes('ethiopian_celebrities'));
 assert.ok(!visibleQuiz.includes('global_celebrities'));
 assert.deepEqual(
   migration.migrateCategoryIds('quiz', ['music'], visibleQuiz).sort(),
@@ -579,6 +579,6 @@ assert.deepEqual(
 assert.ok(impostorContent.countImpostorWords({ categoryIds: ['entertainment_pop_culture'], contentLevels: ['family', 'friends'], contentLanguage: 'en' }) >= 20);
 const visibleManNegn = manNegnContent.getManNegnCategories().map((category) => category.id);
 assert.deepEqual(visibleManNegn.slice(0, 3), ['ethiopian_icons', 'ethiopian_music', 'ethiopian_movies_tv']);
-assert.ok(!visibleManNegn.includes('ethiopian_celebrities'));
+assert.ok(visibleManNegn.includes('ethiopian_celebrities'));
 assert.ok(manNegnContent.countManNegnIdentities({ categoryIds: ['ethiopian_icons'], contentLevels: ['family'], contentLanguage: 'en' }) >= 5);
 console.log('PASS Content: entertainment category split, hidden thin decks, and saved-selection migration');

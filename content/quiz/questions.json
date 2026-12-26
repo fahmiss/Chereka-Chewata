@@ -22053,5 +22053,269 @@
     "source_url": null,
     "source_license": null,
     "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_001",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "What kind of clip first brought Bayis widespread attention?",
+    "correct_answer_en": "An unscripted exchange with people around him",
+    "incorrect_answers_en": [
+      "A scripted parody of a news broadcast",
+      "A street interview about local food",
+      "A stand-up routine filmed onstage"
+    ],
+    "explanation_en": "The widely shared clip captured Bayis reacting spontaneously to the people around him.",
+    "difficulty": "medium",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Addis Insight",
+    "source_url": "https://addisinsight.net/2024/11/16/from-directions-to-connections-how-kontas-tiktok-fame-is-redefining-ethiopian-marketing/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_002",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which creator is associated with the YouTube name Weyna Lij?",
+    "correct_answer_en": "Abel Birhanu",
+    "incorrect_answers_en": [
+      "Adonay",
+      "Master Abinet",
+      "Napi"
+    ],
+    "explanation_en": "Abel Birhanu uses Weyna Lij as a public nickname.",
+    "difficulty": "easy",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Abel Birhanu’s public channel",
+    "source_url": "https://t.me/s/abe11",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_003",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which creator group is Jahnny associated with?",
+    "correct_answer_en": "Yazew Family",
+    "incorrect_answers_en": [
+      "Kaya Family",
+      "Friday 90s",
+      "Atis Nama"
+    ],
+    "explanation_en": "Jahnny appears with the Yazew Family creator group.",
+    "difficulty": "medium",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "TrekGuider",
+    "source_url": "https://trekguider.com/creator/%40jahnny",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_004",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which Ethiopian creator is known for motivational talks and personal development workshops?",
+    "correct_answer_en": "Dawit Dreams",
+    "incorrect_answers_en": [
+      "Teacher Dani",
+      "Brook Chala",
+      "Dr. Abiy Tadesse"
+    ],
+    "explanation_en": "Dawit Dreams is known for motivational talks and workshops.",
+    "difficulty": "easy",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "SNV conference speaker biography",
+    "source_url": "https://a.storyblok.com/f/191310/fe5f0a57c3/snv-20oye-20international-20conference-20-20speaker-20bios-20-20screen.pdf#page=7",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_005",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which comedian regularly performed sketches with Dereje Haile?",
+    "correct_answer_en": "Habte",
+    "incorrect_answers_en": [
+      "Serawit Fikre",
+      "Eshetu Melese",
+      "Comedian Yasino"
+    ],
+    "explanation_en": "Dereje Haile and Habte performed comedy sketches together.",
+    "difficulty": "medium",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Tewnet",
+    "source_url": "https://tewnet.com/content/watch.php?vid=170a7b121",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_006",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which fashion label was founded by Mahlet Afework?",
+    "correct_answer_en": "Mafi",
+    "incorrect_answers_en": [
+      "SoleRebels",
+      "Lemlem",
+      "ZAAF"
+    ],
+    "explanation_en": "Mahlet Afework founded Mafi, a label known for handwoven textiles.",
+    "difficulty": "hard",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Mahlet Afework profile",
+    "source_url": "https://en.wikipedia.org/wiki/Mahlet_Afework",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_007",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which Ethiopian channel aired The Helen Show?",
+    "correct_answer_en": "EBS",
+    "incorrect_answers_en": [
+      "ARTS TV",
+      "Fana TV",
+      "Kana TV"
+    ],
+    "explanation_en": "Helen Mesfin hosted The Helen Show on EBS.",
+    "difficulty": "easy",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Ethiopia Education Initiatives",
+    "source_url": "https://www.nyalagojo.com/our-blog/helenathma",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_008",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "What is the name Brook Chala uses for his short news videos?",
+    "correct_answer_en": "Brook News",
+    "incorrect_answers_en": [
+      "Weyna Lij",
+      "Dawit Dreams",
+      "Seya Ethiopia"
+    ],
+    "explanation_en": "Brook Chala publishes short news explainers as Brook News.",
+    "difficulty": "easy",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Addis Insight",
+    "source_url": "https://addisinsight.net/2025/11/30/adonai-shines-as-2025-tiktok-creative-awards-celebrate-ethiopias-new-digital-creators/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_009",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which creator is known for teaching science and technology on TikTok?",
+    "correct_answer_en": "Teacher Dani",
+    "incorrect_answers_en": [
+      "Dr. Abiy Tadesse",
+      "Brook Chala",
+      "Dawit Dreams"
+    ],
+    "explanation_en": "Teacher Dani makes educational videos about science and technology.",
+    "difficulty": "medium",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "EthioVibes",
+    "source_url": "https://www.ethiovibes.com/entertainment/ethiopian-tiktok-creative-award-2025-winners",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_010",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which creator is known for cooking videos filmed in the Ethiopian countryside?",
+    "correct_answer_en": "Kaleb Daniel",
+    "incorrect_answers_en": [
+      "Seya Ethiopia",
+      "Jahnny",
+      "Patron"
+    ],
+    "explanation_en": "Kaleb Daniel is known for countryside cooking videos.",
+    "difficulty": "medium",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "EthioVibes",
+    "source_url": "https://www.ethiovibes.com/entertainment/ethiopian-tiktok-creative-award-2025-winners",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_011",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "What did Ababa Tesfaye become known for on Ethiopian television?",
+    "correct_answer_en": "Telling children’s stories",
+    "incorrect_answers_en": [
+      "Performing in a family sitcom",
+      "Hosting a youth talent show",
+      "Presenting educational documentaries"
+    ],
+    "explanation_en": "Ababa Tesfaye told children’s stories on Ethiopian Television.",
+    "difficulty": "easy",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Capital Newspaper",
+    "source_url": "https://capitalethiopia.com/2026/02/01/keepers-of-the-laugh-in-classic-contemporary-architecture-of-ethiopian-comedy/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_eth_celeb_012",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "question_en": "Which Ethiopian comedian is known by the nickname Dokile?",
+    "correct_answer_en": "Wondwosen Berhanu",
+    "incorrect_answers_en": [
+      "Abebe Balcha",
+      "Tilahun Gugsa",
+      "Solomon Bogale"
+    ],
+    "explanation_en": "Dokile was the stage name of comedian Wondwosen Berhanu.",
+    "difficulty": "hard",
+    "tags": [
+      "Ethiopian",
+      "Celebrity"
+    ],
+    "source_name": "Capital Newspaper",
+    "source_url": "https://capitalethiopia.com/2026/02/01/keepers-of-the-laugh-in-classic-contemporary-architecture-of-ethiopian-comedy/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
   }
 ]

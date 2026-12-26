@@ -1849,5 +1849,26 @@
     "category_id": "ethiopian_music",
     "content_level": "family",
     "active": true
+  },
+  {
+    "id": "bomb_eth_celeb_001",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "prompt_en": "Name Ethiopian YouTubers",
+    "content_level": "family"
+  },
+  {
+    "id": "bomb_eth_celeb_002",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "prompt_en": "Name Ethiopian comedians",
+    "content_level": "family"
+  },
+  {
+    "id": "bomb_eth_celeb_003",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "prompt_en": "Name Ethiopian female content creators",
+    "content_level": "family"
   }
 ]

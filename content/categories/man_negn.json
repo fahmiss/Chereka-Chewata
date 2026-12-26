@@ -2,7 +2,7 @@
   { "id": "ethiopian_icons", "name_en": "Ethiopian Icons", "sort_order": 1, "active": true },
   { "id": "ethiopian_music", "name_en": "Ethiopian Music", "sort_order": 2, "active": true },
   { "id": "ethiopian_movies_tv", "name_en": "Ethiopian Movies & TV", "sort_order": 3, "active": true },
-  { "id": "ethiopian_celebrities", "name_en": "Ethiopian Celebrities & Influencers", "sort_order": 4, "active": false },
+  { "id": "ethiopian_celebrities", "name_en": "Ethiopian Celebrities & Influencers", "sort_order": 4, "active": true },
   { "id": "world_famous", "name_en": "World Famous", "sort_order": 5, "active": true },
   { "id": "global_music", "name_en": "Global Music", "sort_order": 6, "active": true },
   { "id": "global_movies_tv", "name_en": "Global Movies & TV", "sort_order": 7, "active": true },

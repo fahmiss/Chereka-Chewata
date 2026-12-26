@@ -17,7 +17,8 @@ _Last updated: 2026-12-26._
 - [x] Preserve card IDs and migrate stale category selections
 - [x] Import the cleaned Ethiopian Movies & TV batch and show those decks once they are large enough
 - [x] Import and validate the Ethiopian Music batch
-- [ ] Expand Ethiopian Celebrities & Influencers, starting with the eight approved personalities
+- [x] Import and validate 60 Ethiopian Celebrities & Influencers cards across five games
+- [ ] Expand Ethiopian Celebrities & Influencers in Bomb before enabling the category
 - [ ] Expand Global Movies & TV, Global Music, and Global Celebrities & Influencers
 - [ ] Deploy and playtest the entertainment expansion
 

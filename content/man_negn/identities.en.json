@@ -3285,5 +3285,185 @@
       "Released Tikur Anbessa",
       "Recorded Yene Mar"
     ]
+  },
+  {
+    "id": "mn_eth_celeb_001",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Patron",
+    "facts_en": [
+      "Digital creator",
+      "short-form comedy",
+      "visual sketches"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_002",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Bayis",
+    "facts_en": [
+      "Ethiopian digital creator",
+      "known for spontaneous comic reactions",
+      "has appeared in online brand promotions"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_003",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Abel Birhanu",
+    "facts_en": [
+      "Ethiopian YouTube creator",
+      "publishes news and commentary",
+      "also known as Weyna Lij"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_004",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Jahnny",
+    "facts_en": [
+      "Travel vlogger",
+      "creates Amharic content",
+      "member of Yazew Family"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_005",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Dawit Dreams",
+    "facts_en": [
+      "Motivational speaker",
+      "coaching",
+      "personal development workshops"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_006",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Dereje Haile",
+    "facts_en": [
+      "Ethiopian comedian",
+      "stage performances",
+      "comedy partnership with Habte"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_007",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Mahlet Afework",
+    "facts_en": [
+      "Fashion designer",
+      "associated with Mafi",
+      "Ethiopian handwoven textiles"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_008",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Helen Mesfin",
+    "facts_en": [
+      "Television presenter",
+      "The Helen Show",
+      "Empower Addis"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_009",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Brook Chala",
+    "facts_en": [
+      "Digital news creator",
+      "Brook News",
+      "short news explainers"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_010",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Teacher Dani",
+    "facts_en": [
+      "Educational creator",
+      "science and technology",
+      "STEM content"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_011",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Dr. Abiy Tadesse",
+    "facts_en": [
+      "Medical professional",
+      "health education",
+      "wellness content"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_012",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Kaleb Daniel",
+    "facts_en": [
+      "Food creator",
+      "countryside cooking",
+      "Kaleb in Geter"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_013",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Seya Ethiopia",
+    "facts_en": [
+      "Travel creator",
+      "tourism",
+      "Ethiopian destinations"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_014",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Ababa Tesfaye",
+    "facts_en": [
+      "Children's television presenter",
+      "storyteller",
+      "Ethiopian national television"
+    ],
+    "content_level": "family"
+  },
+  {
+    "id": "mn_eth_celeb_015",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "name_en": "Dokile",
+    "facts_en": [
+      "Ethiopian comedian",
+      "public name of Wondwosen Berhanu",
+      "veteran entertainer"
+    ],
+    "content_level": "family"
   }
 ]

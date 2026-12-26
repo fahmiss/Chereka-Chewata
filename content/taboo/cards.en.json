@@ -11616,5 +11616,230 @@
       "music"
     ],
     "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_001",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Patron",
+    "forbidden_en": [
+      "TikTok",
+      "comedy",
+      "mime",
+      "memes",
+      "sketches"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_002",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Bayis",
+    "forbidden_en": [
+      "Unscripted",
+      "reactions",
+      "viral",
+      "advertising",
+      "TikTok"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_003",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Abel Birhanu",
+    "forbidden_en": [
+      "YouTube",
+      "news",
+      "Weyna Lij",
+      "Telegram",
+      "commentary"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_004",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Jahnny",
+    "forbidden_en": [
+      "Travel",
+      "vlog",
+      "Yazew",
+      "YouTube",
+      "abroad"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_005",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Dawit Dreams",
+    "forbidden_en": [
+      "Motivation",
+      "coaching",
+      "success",
+      "mindset",
+      "speaker"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_006",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Dereje Haile",
+    "forbidden_en": [
+      "Habte",
+      "comedy",
+      "comedian",
+      "stage",
+      "sketches"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_007",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Mahlet Afework",
+    "forbidden_en": [
+      "Mafi",
+      "fashion",
+      "designer",
+      "fabric",
+      "clothing"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_008",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Helen Mesfin",
+    "forbidden_en": [
+      "Show",
+      "EBS",
+      "host",
+      "Empower Addis",
+      "interview"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_009",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Brook Chala",
+    "forbidden_en": [
+      "News",
+      "headlines",
+      "TikTok",
+      "updates",
+      "information"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_010",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Teacher Dani",
+    "forbidden_en": [
+      "Science",
+      "STEM",
+      "mathematics",
+      "education",
+      "students"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_011",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Dr. Abiy Tadesse",
+    "forbidden_en": [
+      "Doctor",
+      "health",
+      "medicine",
+      "wellness",
+      "TikTok"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_012",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Kaleb Daniel",
+    "forbidden_en": [
+      "Cooking",
+      "countryside",
+      "food",
+      "TikTok",
+      "Geter"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_013",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Seya Ethiopia",
+    "forbidden_en": [
+      "Travel",
+      "tourism",
+      "destinations",
+      "exploring",
+      "vlog"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_014",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Ababa Tesfaye",
+    "forbidden_en": [
+      "Children",
+      "stories",
+      "ETV",
+      "grandfather",
+      "television"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_celeb_015",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "target_en": "Dokile",
+    "forbidden_en": [
+      "Comedy",
+      "comedian",
+      "Wondwosen",
+      "Berhanu",
+      "stage"
+    ],
+    "content_level": "family",
+    "difficulty": "medium"
   }
 ]

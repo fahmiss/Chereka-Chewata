@@ -5497,5 +5497,140 @@
     "active": true,
     "hint_en": "Vintage grooves",
     "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_001",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Patron",
+    "hint_en": "Sketches",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_002",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Bayis",
+    "hint_en": "Reactions",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_003",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Abel Birhanu",
+    "hint_en": "Headlines",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_004",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Jahnny",
+    "hint_en": "Journeys",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_005",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Dawit Dreams",
+    "hint_en": "Mindset",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_006",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Dereje Haile",
+    "hint_en": "Stage",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_007",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Mahlet Afework",
+    "hint_en": "Fabrics",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_008",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Helen Mesfin",
+    "hint_en": "Conversations",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_009",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Brook Chala",
+    "hint_en": "Updates",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_010",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Teacher Dani",
+    "hint_en": "Learning",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_011",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Dr. Abiy Tadesse",
+    "hint_en": "Wellness",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_012",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Kaleb Daniel",
+    "hint_en": "Countryside",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_013",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Seya Ethiopia",
+    "hint_en": "Exploring",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_014",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Ababa Tesfaye",
+    "hint_en": "Childhood",
+    "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_celeb_015",
+    "category_id": "ethiopian_celebrities",
+    "active": true,
+    "word_en": "Dokile",
+    "hint_en": "Laughter",
+    "content_level": "family",
+    "difficulty": "medium"
   }
 ]
