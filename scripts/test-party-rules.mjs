@@ -561,7 +561,9 @@ assert.ok(quizContent.countQuizQuestions({ categoryIds: ['movies_entertainment']
 const visibleImpostor = impostorContent.getImpostorCategories().map((category) => category.id);
 assert.equal(visibleImpostor[0], 'ethiopia_and_culture');
 assert.ok(visibleImpostor.includes('ethiopian_celebrities'));
+assert.ok(visibleImpostor.includes('ethiopian_movies_tv'));
 assert.ok(!visibleImpostor.includes('global_music'));
+assert.ok(impostorContent.countImpostorWords({ categoryIds: ['ethiopian_movies_tv'], contentLevels: ['family', 'friends'], contentLanguage: 'en' }) >= 30);
 assert.deepEqual(
   migration.migrateCategoryIds(
     'impostor',

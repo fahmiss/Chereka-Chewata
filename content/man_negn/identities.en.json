@@ -2910,5 +2910,380 @@
     ],
     "content_level": "family",
     "active": true
+  },
+  {
+    "id": "mn_serawit",
+    "name_en": "Serawit Fikre",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor and filmmaker",
+      "Directed Semayawi Feres",
+      "Also works in advertising"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_meron_getnet",
+    "name_en": "Meron Getnet",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Played Meaza in Difret",
+      "Also a journalist and activist"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_addisalem",
+    "name_en": "Addisalem Getaneh",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "From Woliso",
+      "Won a Leza leading-actress award"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_dirbwork",
+    "name_en": "Dirbwork Seifu",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Has worked in the arts for decades",
+      "Known for the drama Eregnaye"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_haile_gerima",
+    "name_en": "Haile Gerima",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian filmmaker",
+      "Born in Gondar",
+      "Directed Sankofa and Teza"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kidist_yilma",
+    "name_en": "Kidist Yilma",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian director and producer",
+      "Directed Rebuni",
+      "Created the series Eregnaye"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_kassahun_mandela",
+    "name_en": "Kassahun Fiseha (Mandela)",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian comic actor",
+      "Known by the nickname Mandela",
+      "From Addis Ababa"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_fikadu_teklemariam",
+    "name_en": "Fikadu Teklemariam",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "Famous for playing Emperor Tewodros on stage",
+      "Also appeared in the serial Gemena"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_amanuel_habtamu",
+    "name_en": "Amanuel Habtamu",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor",
+      "Starred in Eregnaye",
+      "Won a leading-actor film award"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tilahun_gugsa",
+    "name_en": "Tilahun Gugsa",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actor and producer",
+      "Created the sitcom Betoch",
+      "Plays Zeru"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_seifu_fantahun",
+    "name_en": "Seifu Fantahun",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian comedian and host",
+      "Presents Seifu on EBS",
+      "Started as a radio personality"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_makda_haile",
+    "name_en": "Makda Haile",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Plays Azalech in Betoch",
+      "Works mainly in television"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_tizita_hagere",
+    "name_en": "Tizita Hagere",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian actress",
+      "Played Hirut in Difret",
+      "Made her film debut as a young performer"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_yared_zeleke",
+    "name_en": "Yared Zeleke",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian filmmaker",
+      "Directed Lamb",
+      "Premiered that film at Cannes"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_zeresenay",
+    "name_en": "Zeresenay Berhane Mehari",
+    "category_id": "ethiopian_movies_tv",
+    "facts_en": [
+      "Real person",
+      "Ethiopian filmmaker",
+      "Directed Difret",
+      "Studied film at USC"
+    ],
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "mn_eth_music_001",
+    "name_en": "Dawit Tsige",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Won Balageru Idol",
+      "Performed Gelawa in the competition",
+      "Performs with Yene Zema Band"
+    ]
+  },
+  {
+    "id": "mn_eth_music_002",
+    "name_en": "Eyob Mekonnen",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian reggae vocalist",
+      "Sang Nekchalehu",
+      "Sang Negen Layew"
+    ]
+  },
+  {
+    "id": "mn_eth_music_003",
+    "name_en": "Tsegaye Eshetu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Released the album Nigat",
+      "Recorded Ya Zemen",
+      "Recorded Muna"
+    ]
+  },
+  {
+    "id": "mn_eth_music_004",
+    "name_en": "Zeritu Kebede",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Released Atihidibign",
+      "Performed with Express Band",
+      "Recorded Akal le Akal with Abinet Agonafir"
+    ]
+  },
+  {
+    "id": "mn_eth_music_005",
+    "name_en": "Abinet Agonafir",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Released Wileta",
+      "Recorded Dibik Wubet",
+      "Recorded a duet with Zeritu Kebede"
+    ]
+  },
+  {
+    "id": "mn_eth_music_006",
+    "name_en": "Madingo Afework",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian singer from Azezo",
+      "Released Siyame Atahulat",
+      "Released Swedlat"
+    ]
+  },
+  {
+    "id": "mn_eth_music_007",
+    "name_en": "Jacky Gosee",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian pop performer",
+      "Recorded Sela Bey",
+      "Recorded Chirash"
+    ]
+  },
+  {
+    "id": "mn_eth_music_008",
+    "name_en": "Michael Belayneh",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Performed with Medina Band",
+      "Released Ante Godana",
+      "Released Nafkot Ena Fikir"
+    ]
+  },
+  {
+    "id": "mn_eth_music_009",
+    "name_en": "Rahel Getu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Released Etemete",
+      "Recorded Wede",
+      "Recorded Eregnaye with Girma Tefera"
+    ]
+  },
+  {
+    "id": "mn_eth_music_010",
+    "name_en": "Kuku Sebsibe",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Recorded with Roha Band",
+      "Performed with Wallias Band and Ibex Band",
+      "Recorded an early single with Alemayehu Eshete"
+    ]
+  },
+  {
+    "id": "mn_eth_music_011",
+    "name_en": "Lij Michael",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian hip-hop artist",
+      "Recorded Zemaye",
+      "Released Kemen Lejemer"
+    ]
+  },
+  {
+    "id": "mn_eth_music_012",
+    "name_en": "Nhatty Man",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Fronted Express Band",
+      "Released Man Vol. 2",
+      "Produced Betty G’s debut album"
+    ]
+  },
+  {
+    "id": "mn_eth_music_013",
+    "name_en": "Kassmasse",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Released the EP Maleda",
+      "Released Bahil/Weg",
+      "Collaborated with Julian Marley"
+    ]
+  },
+  {
+    "id": "mn_eth_music_014",
+    "name_en": "Jemberu Demeke",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian rapper and producer",
+      "Released Esatu Se",
+      "Blends Ethiopian scales with hip-hop"
+    ]
+  },
+  {
+    "id": "mn_eth_music_015",
+    "name_en": "Abdu Kiar",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "facts_en": [
+      "Ethiopian vocalist and songwriter",
+      "Released Tikur Anbessa",
+      "Recorded Yene Mar"
+    ]
   }
 ]

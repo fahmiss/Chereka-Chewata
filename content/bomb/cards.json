@@ -1716,5 +1716,138 @@
     "category_id": "football",
     "content_level": "family",
     "active": true
+  },
+  {
+    "id": "bomb_movies_001",
+    "prompt_en": "Name Ethiopian actors",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_002",
+    "prompt_en": "Name Ethiopian actresses",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_003",
+    "prompt_en": "Name Ethiopian movies",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_004",
+    "prompt_en": "Name Ethiopian television dramas",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_005",
+    "prompt_en": "Name Ethiopian comedy movies",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_006",
+    "prompt_en": "Name Ethiopian romantic movies",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_007",
+    "prompt_en": "Name Ethiopian television channels",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_008",
+    "prompt_en": "Name Ethiopian television presenters",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_009",
+    "prompt_en": "Name Ethiopian movie directors",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_010",
+    "prompt_en": "Name Ethiopian comedy actors",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_011",
+    "prompt_en": "Name Ethiopian movies released before 2015",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_movies_012",
+    "prompt_en": "Name locally produced Ethiopian TV shows",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_001",
+    "prompt_en": "Name Ethiopian male singers",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_002",
+    "prompt_en": "Name Ethiopian female singers",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_003",
+    "prompt_en": "Name songs by Teddy Afro",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_004",
+    "prompt_en": "Name Ethiopian rappers",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_005",
+    "prompt_en": "Name Ethiopian wedding songs",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_006",
+    "prompt_en": "Name Ethiopian music albums",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
+  },
+  {
+    "id": "bomb_eth_music_007",
+    "prompt_en": "Name Ethiopian songs released before 2010",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true
   }
 ]

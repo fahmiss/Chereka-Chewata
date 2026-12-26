@@ -24,7 +24,7 @@
     "id": "ethiopian_movies_tv",
     "name_en": "Ethiopian Movies & TV",
     "sort_order": 40,
-    "active": false,
+    "active": true,
     "name_am": "የኢትዮጵያ ፊልም እና ቲቪ"
   },
   {

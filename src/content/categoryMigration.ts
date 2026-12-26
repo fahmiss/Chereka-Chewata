@@ -37,6 +37,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
   ],
   bomb: [
     'ethiopian_music',
+    'ethiopian_movies_tv',
     'ethiopian_celebrities',
     'global_music',
     'global_movies_tv',

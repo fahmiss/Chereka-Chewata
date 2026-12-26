@@ -18960,14 +18960,14 @@
   },
   {
     "id": "quiz_movies_006",
-    "question_en": "Which Ethiopian film tells the true-story-inspired journey of Hirut and lawyer Meaza?",
-    "correct_answer_en": "Difret",
+    "question_en": "At which film festival did Difret win the 2014 World Cinema Dramatic Audience Award?",
+    "correct_answer_en": "Sundance Film Festival",
     "incorrect_answers_en": [
-      "Lambadina",
-      "Teza",
-      "Yewendoch Guday"
+      "Cannes Film Festival",
+      "Venice Film Festival",
+      "Toronto International Film Festival"
     ],
-    "explanation_en": "Difret follows a young girl's fight for justice with lawyer Meaza.",
+    "explanation_en": "The 2014 Sundance audience chose Difret in the World Cinema Dramatic competition.",
     "difficulty": "medium",
     "tags": [
       "entertainment",
@@ -18976,8 +18976,8 @@
     ],
     "category_id": "ethiopian_movies_tv",
     "active": true,
-    "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
-    "source_url": null,
+    "source_name": "Sundance Institute",
+    "source_url": "https://www.sundance.org/blogs/2014-sundance-film-festival-announces-feature-film-awards-3/",
     "source_license": null,
     "verified_at": "2026-11-02"
   },
@@ -18990,7 +18990,7 @@
       "Theodros Teshome",
       "Henok Ayele"
     ],
-    "explanation_en": "Zeresenay Berhane Mehari directed Difret, a 2014 Sundance audience-award winner.",
+    "explanation_en": "Zeresenay Berhane Mehari wrote and directed the film.",
     "difficulty": "medium",
     "tags": [
       "entertainment",
@@ -19075,14 +19075,14 @@
   },
   {
     "id": "quiz_movies_011",
-    "question_en": "Which Ethiopian drama series includes characters Mesfin and Asnake?",
-    "correct_answer_en": "Sew Le Sew",
+    "question_en": "Which pair are characters in Sew Le Sew?",
+    "correct_answer_en": "Mesfin and Asnake",
     "incorrect_answers_en": [
-      "Money Heist",
-      "Eregnaye",
-      "Zemen"
+      "Hirut and Meaza",
+      "Enana and Zeru",
+      "Joseph and Ephraim"
     ],
-    "explanation_en": "Sew Le Sew became a familiar Ethiopian television drama.",
+    "explanation_en": "Mesfin and Asnake are characters in the series.",
     "difficulty": "medium",
     "tags": [
       "entertainment",
@@ -19167,14 +19167,14 @@
   },
   {
     "id": "quiz_movies_015",
-    "question_en": "Which Ethiopian TV series features the character Inspector Frezer?",
-    "correct_answer_en": "Sew Le Sew",
+    "question_en": "Which character in Sew Le Sew is identified as an inspector?",
+    "correct_answer_en": "Frezer",
     "incorrect_answers_en": [
-      "Eregnaye",
-      "Zemen",
-      "Dana"
+      "Asnake",
+      "Amero",
+      "Zeru"
     ],
-    "explanation_en": "Inspector Frezer appears in Sew Le Sew.",
+    "explanation_en": "The character appears as Inspector Frezer.",
     "difficulty": "hard",
     "tags": [
       "entertainment",
@@ -19351,14 +19351,14 @@
   },
   {
     "id": "quiz_movies_023",
-    "question_en": "Which Ethiopian TV series is set around the fictional village of Abnet?",
-    "correct_answer_en": "Eregnaye",
+    "question_en": "What is the name of the fictional village at the center of Eregnaye?",
+    "correct_answer_en": "Abnet",
     "incorrect_answers_en": [
-      "Sew Le Sew",
-      "Zemen",
-      "Dana"
+      "Adama",
+      "Entoto",
+      "Bishoftu"
     ],
-    "explanation_en": "Eregnaye explores village life and relationships in rural Ethiopia.",
+    "explanation_en": "The drama is set in the fictional village of Abnet.",
     "difficulty": "medium",
     "tags": [
       "entertainment",
@@ -21777,5 +21777,281 @@
     "source_url": null,
     "source_license": null,
     "verified_at": "2026-12-23"
+  },
+  {
+    "id": "quiz_movies_033",
+    "question_en": "What type of television show is Betoch?",
+    "correct_answer_en": "Family sitcom",
+    "incorrect_answers_en": [
+      "Music competition",
+      "Crime documentary",
+      "Sports programme"
+    ],
+    "explanation_en": "Betoch is Ethiopia’s first sitcom and follows a middle-class family in Addis Ababa.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "tv"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_034",
+    "question_en": "Who plays Zeru in Betoch?",
+    "correct_answer_en": "Tilahun Gugsa",
+    "incorrect_answers_en": [
+      "Solomon Bogale",
+      "Girum Ermias",
+      "Abebe Balcha"
+    ],
+    "explanation_en": "Tilahun Gugsa created Betoch and stars as the family patriarch Zeru.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "tv"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_035",
+    "question_en": "Which broadcaster originally aired Sew Le Sew?",
+    "correct_answer_en": "Ethiopian Television",
+    "incorrect_answers_en": [
+      "Kana TV",
+      "ARTS TV",
+      "EBS"
+    ],
+    "explanation_en": "The drama originally aired on Ethiopian Television.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "tv"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_036",
+    "question_en": "Which broadcaster premiered Eregnaye in 2021?",
+    "correct_answer_en": "ARTS TV",
+    "incorrect_answers_en": [
+      "EBS",
+      "Kana TV",
+      "Fana TV"
+    ],
+    "explanation_en": "ARTS TV premiered the drama in 2021.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "tv"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_037",
+    "question_en": "Which Ethiopian actress played lawyer Meaza Ashenafi in Difret?",
+    "correct_answer_en": "Meron Getnet",
+    "incorrect_answers_en": [
+      "Sayat Demissie",
+      "Selam Tesfaye",
+      "Mahder Assefa"
+    ],
+    "explanation_en": "Meron Getnet portrays the lawyer Meaza Ashenafi.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_038",
+    "question_en": "Who directed the 2015 film Lamb?",
+    "correct_answer_en": "Yared Zeleke",
+    "incorrect_answers_en": [
+      "Haile Gerima",
+      "Serawit Fikre",
+      "Kidist Yilma"
+    ],
+    "explanation_en": "Lamb was Yared Zeleke’s first feature film.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_039",
+    "question_en": "What animal accompanies the young protagonist in Lamb?",
+    "correct_answer_en": "Sheep",
+    "incorrect_answers_en": [
+      "Donkey",
+      "Goat",
+      "Dog"
+    ],
+    "explanation_en": "In Lamb, Ephraim is sent away from home with the sheep he cares for.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_040",
+    "question_en": "In which Cannes section did Lamb screen in 2015?",
+    "correct_answer_en": "Un Certain Regard",
+    "incorrect_answers_en": [
+      "Main Competition",
+      "Critics’ Week",
+      "Directors’ Fortnight"
+    ],
+    "explanation_en": "Lamb was part of the 2015 Un Certain Regard selection.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Festival de Cannes",
+    "source_url": "https://www.festival-cannes.com/en/f/lamb-2/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_041",
+    "question_en": "In which decade was Harvest: 3000 Years made?",
+    "correct_answer_en": "1970s",
+    "incorrect_answers_en": [
+      "1960s",
+      "1980s",
+      "1990s"
+    ],
+    "explanation_en": "The film was made in 1976.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_042",
+    "question_en": "Which actress gained mainstream recognition through Sost Maezen?",
+    "correct_answer_en": "Selam Tesfaye",
+    "incorrect_answers_en": [
+      "Meseret Mebrate",
+      "Meron Getnet",
+      "Dirbwork Seifu"
+    ],
+    "explanation_en": "Selam Tesfaye became widely known after her role in Sost Maezen.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_043",
+    "question_en": "What is the English title of Sost Maezen?",
+    "correct_answer_en": "Triangle",
+    "incorrect_answers_en": [
+      "The Journey",
+      "The Promise",
+      "The Reunion"
+    ],
+    "explanation_en": "Sost Maezen is also known in English as Triangle.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_movies_044",
+    "question_en": "Which language is primarily spoken in Harvest: 3000 Years?",
+    "correct_answer_en": "Amharic",
+    "incorrect_answers_en": [
+      "French",
+      "English",
+      "Swahili"
+    ],
+    "explanation_en": "Harvest: 3000 Years was filmed in Amharic with local actors.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "ethiopian",
+      "film"
+    ],
+    "category_id": "ethiopian_movies_tv",
+    "active": true,
+    "source_name": "Wikipedia / Cannes / EBS / Ethiopian film & TV listings",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": "2026-12-26"
   }
 ]

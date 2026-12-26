@@ -10683,5 +10683,938 @@
     "content_level": "family",
     "difficulty": "medium",
     "active": true
+  },
+  {
+    "id": "taboo_movies_001",
+    "target_en": "Eregnaye",
+    "forbidden_en": [
+      "Abnet",
+      "Enana",
+      "ARTS",
+      "Kidist",
+      "Rural"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_002",
+    "target_en": "Sew Le Sew",
+    "forbidden_en": [
+      "Biruk",
+      "Mesfin",
+      "Mahlet",
+      "Wednesday",
+      "ETV"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_003",
+    "target_en": "Betoch",
+    "forbidden_en": [
+      "Zeru",
+      "Azalech",
+      "Sitcom",
+      "Saturday",
+      "EBC"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_004",
+    "target_en": "Dana",
+    "forbidden_en": [
+      "Helina",
+      "Reporter",
+      "Meron",
+      "ETV",
+      "Sunday"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_005",
+    "target_en": "Gemena",
+    "forbidden_en": [
+      "Secret",
+      "Serial",
+      "Sunday",
+      "ETV",
+      "Meron"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_006",
+    "target_en": "Chelot",
+    "forbidden_en": [
+      "Court",
+      "Tuesday",
+      "ETV",
+      "Case",
+      "Judge"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_007",
+    "target_en": "Zemen",
+    "forbidden_en": [
+      "EBS",
+      "Migration",
+      "Solomon",
+      "Abebe",
+      "Serial"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_008",
+    "target_en": "Yewendoch Guday",
+    "forbidden_en": [
+      "Amero",
+      "Henok",
+      "Carpenter",
+      "Comedy",
+      "Cinema"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_009",
+    "target_en": "Sost Maezen",
+    "forbidden_en": [
+      "Triangle",
+      "America",
+      "Theodros",
+      "Kaleab",
+      "Immigration"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_010",
+    "target_en": "Semayawi Feres",
+    "forbidden_en": [
+      "Blue Horse",
+      "Serawit",
+      "Abay",
+      "Nile",
+      "Drought"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_011",
+    "target_en": "Difret",
+    "forbidden_en": [
+      "Hirut",
+      "Meaza",
+      "Abduction",
+      "Sundance",
+      "Mehari"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_012",
+    "target_en": "Teza",
+    "forbidden_en": [
+      "Gerima",
+      "Germany",
+      "Doctor",
+      "Return",
+      "History"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_013",
+    "target_en": "Lamb",
+    "forbidden_en": [
+      "Ephraim",
+      "Sheep",
+      "Zeleke",
+      "Cannes",
+      "Highlands"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_014",
+    "target_en": "Mahder Assefa",
+    "forbidden_en": [
+      "Winta",
+      "Medhanit",
+      "Sost Maezen",
+      "Sew Le Sew",
+      "Actress"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_015",
+    "target_en": "Selam Tesfaye",
+    "forbidden_en": [
+      "Triangle",
+      "Crumbs",
+      "Harar",
+      "Gumma",
+      "Elf"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_016",
+    "target_en": "Sayat Demissie",
+    "forbidden_en": [
+      "Enana",
+      "Eregnaye",
+      "Singer",
+      "Sara",
+      "Model"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_017",
+    "target_en": "Girum Ermias",
+    "forbidden_en": [
+      "Hermela",
+      "Lamba",
+      "Yilugnta",
+      "Director",
+      "Comedy"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_018",
+    "target_en": "Solomon Bogale",
+    "forbidden_en": [
+      "Kaleab",
+      "Dawit",
+      "Sost Maezen",
+      "Eregnaye",
+      "Actor"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_019",
+    "target_en": "Mulualem Tadesse",
+    "forbidden_en": [
+      "Wegayehu",
+      "Eregnaye",
+      "Theatre",
+      "Actress",
+      "Drama"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_020",
+    "target_en": "Amleset Muchie",
+    "forbidden_en": [
+      "Teddy Afro",
+      "Wife",
+      "Director",
+      "Filmmaker",
+      "Model"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_021",
+    "target_en": "Meseret Mebrate",
+    "forbidden_en": [
+      "Gudifecha",
+      "Gemena",
+      "Dana",
+      "Actress",
+      "Drama"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_022",
+    "target_en": "Haile Gerima",
+    "forbidden_en": [
+      "Teza",
+      "Sankofa",
+      "Harvest",
+      "Director",
+      "Howard"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_023",
+    "target_en": "Meron Getnet",
+    "forbidden_en": [
+      "Difret",
+      "Dana",
+      "Meaza",
+      "Helina",
+      "Activist"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_024",
+    "target_en": "Kidist Yilma",
+    "forbidden_en": [
+      "Eregnaye",
+      "Rebuni",
+      "Director",
+      "Producer",
+      "Gumma"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_025",
+    "target_en": "Serawit Fikre",
+    "forbidden_en": [
+      "Semayawi Feres",
+      "Hiroshima",
+      "Advertising",
+      "Director",
+      "Actor"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_026",
+    "target_en": "Seifu Fantahun",
+    "forbidden_en": [
+      "EBS",
+      "Host",
+      "Interview",
+      "Sunday",
+      "Comedy"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_027",
+    "target_en": "Kana TV",
+    "forbidden_en": [
+      "Turkish",
+      "Dubbed",
+      "Amharic",
+      "Channel",
+      "Drama"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_028",
+    "target_en": "EBS",
+    "forbidden_en": [
+      "Broadcasting",
+      "Channel",
+      "Talk show",
+      "Private",
+      "Television"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_029",
+    "target_en": "Gumma Awards",
+    "forbidden_en": [
+      "Cinema",
+      "Trophy",
+      "Statue",
+      "Festival",
+      "Winners"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_030",
+    "target_en": "Hiwot Bedereja",
+    "forbidden_en": [
+      "Selam",
+      "School",
+      "Bullying",
+      "Seble",
+      "Student"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_movies_031",
+    "target_en": "Addisalem Getaneh",
+    "forbidden_en": [
+      "Ha ena Le",
+      "Leza",
+      "Woliso",
+      "Actress",
+      "Comedy"
+    ],
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "taboo_eth_music_001",
+    "target_en": "Tilahun Gessesse",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Legend",
+      "singer",
+      "Ethiopia",
+      "voice",
+      "classic"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_002",
+    "target_en": "Mahmoud Ahmed",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Ere Mela Mela",
+      "Ibex Band",
+      "Éthiopiques",
+      "Vocals",
+      "Golden era"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_003",
+    "target_en": "Ali Birra",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Oromo",
+      "language",
+      "guitar",
+      "singer",
+      "Dire Dawa"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_004",
+    "target_en": "Aster Aweke",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Hager",
+      "Ewedihalehu",
+      "Addis Ababa",
+      "Vocals",
+      "Diaspora"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_005",
+    "target_en": "Gigi",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Ejigayehu",
+      "singer",
+      "Ethiopia",
+      "world music",
+      "voice"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_006",
+    "target_en": "Neway Debebe",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Singer",
+      "wedding",
+      "classic",
+      "Ethiopia",
+      "music"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_007",
+    "target_en": "Ephrem Tamiru",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Singer",
+      "classic",
+      "love",
+      "Ethiopia",
+      "music"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_008",
+    "target_en": "Gossaye Tesfaye",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Singer",
+      "love",
+      "voice",
+      "Ethiopia",
+      "concert"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_009",
+    "target_en": "Dawit Tsige",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Balageru",
+      "Idol",
+      "Gelawa",
+      "Yene Zema",
+      "Vocals"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_010",
+    "target_en": "Eyob Mekonnen",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Reggae",
+      "singer",
+      "Ethiopia",
+      "love",
+      "music"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_011",
+    "target_en": "Zeritu Kebede",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Atihidibign",
+      "Express Band",
+      "Endaygelegne",
+      "Akal le Akal",
+      "Vocals"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_012",
+    "target_en": "Madingo Afework",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Azezo",
+      "Gondar",
+      "Siyame Atahulat",
+      "Swedlat",
+      "Vocals"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_013",
+    "target_en": "Jacky Gosee",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Sela Bey",
+      "Chirash",
+      "Fiyatema",
+      "Dance-pop",
+      "Netherlands"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_014",
+    "target_en": "Abinet Agonafir",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Wileta",
+      "Dibik Wubet",
+      "Akal le Akal",
+      "Zeritu Kebede",
+      "Composer"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_015",
+    "target_en": "Rahel Getu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Singer",
+      "woman",
+      "Ethiopia",
+      "music",
+      "voice"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_016",
+    "target_en": "Mikaya Behailu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Shemametew",
+      "singer",
+      "woman",
+      "album",
+      "Ethiopia"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_017",
+    "target_en": "Lij Michael",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Zemaye",
+      "Arada",
+      "Kemen Lejemer",
+      "Hip-hop",
+      "Amharic"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_018",
+    "target_en": "Nhatty Man",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Express Band",
+      "Man Vol. 2",
+      "Yemegemeriyaye",
+      "Betty G",
+      "Producer"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_019",
+    "target_en": "Yohana",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Rapper",
+      "hip-hop",
+      "Ethiopia",
+      "artist",
+      "music"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_020",
+    "target_en": "Kuku Sebsibe",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Roha Band",
+      "Wallias Band",
+      "Ibex Band",
+      "Alemayehu Eshete",
+      "Vocals"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_021",
+    "target_en": "Tikur Sew",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Teddy Afro",
+      "Menelik",
+      "Adwa",
+      "black",
+      "song"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_022",
+    "target_en": "Yasteseryal",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Teddy Afro",
+      "album",
+      "Jah",
+      "song",
+      "Ethiopia"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_023",
+    "target_en": "Abugida",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Teddy Afro",
+      "album",
+      "alphabet",
+      "letters",
+      "song"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_024",
+    "target_en": "Mar Eske Tuwaf",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Teddy Afro",
+      "Novel",
+      "Haddis Alemayehu",
+      "Amleset Muchie",
+      "Music video"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_eth_music_025",
+    "target_en": "Ethio-jazz",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "forbidden_en": [
+      "Mulatu Astatke",
+      "jazz",
+      "Ethiopia",
+      "instruments",
+      "music"
+    ],
+    "difficulty": "medium"
   }
 ]

@@ -4,7 +4,7 @@ Working tracker for what's shipped and what's next. Check items off as they land
 and add new ones at the top of **Open** as they come up. Keep entries specific
 enough to act on (file/area + why), not vague.
 
-_Last updated: 2026-12-25._
+_Last updated: 2026-12-26._
 
 ---
 
@@ -15,7 +15,11 @@ _Last updated: 2026-12-25._
 - [x] Separate Ethiopian and international entertainment in Impostor, Taboo, Quiz, Man Negn, and Bomb
 - [x] Hide categories that still have too few cards, keep leftover generic entertainment where it fits
 - [x] Preserve card IDs and migrate stale category selections
-- [ ] Expand hidden decks later: Impostor/Taboo global and Ethiopian movies, Quiz/Man Negn/Bomb celebrity categories
+- [x] Import the cleaned Ethiopian Movies & TV batch and show those decks once they are large enough
+- [x] Import and validate the Ethiopian Music batch
+- [ ] Expand Ethiopian Celebrities & Influencers, starting with the eight approved personalities
+- [ ] Expand Global Movies & TV, Global Music, and Global Celebrities & Influencers
+- [ ] Deploy and playtest the entertainment expansion
 
 ### Playtest fixes (2026-12-25)
 

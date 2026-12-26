@@ -3693,7 +3693,7 @@
   {
     "id": "imp_now_010",
     "word_en": "Ruth Negga",
-    "hint_en": "Actor",
+    "hint_en": "Cross-border actor",
     "difficulty": "easy",
     "category_id": "ethiopian_movies_tv",
     "content_level": "family",
@@ -4690,5 +4690,812 @@
     "difficulty": "medium",
     "content_level": "family",
     "active": true
+  },
+  {
+    "id": "imp_movies_001",
+    "word_en": "Eregnaye",
+    "hint_en": "Rural drama",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_002",
+    "word_en": "Sew Le Sew",
+    "hint_en": "Ensemble drama",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_003",
+    "word_en": "Betoch",
+    "hint_en": "Saturday comedy",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_004",
+    "word_en": "Dana",
+    "hint_en": "Sunday drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_005",
+    "word_en": "Gemena",
+    "hint_en": "Landmark serial",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_006",
+    "word_en": "Chelot",
+    "hint_en": "Courtroom series",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_007",
+    "word_en": "Zemen",
+    "hint_en": "EBS drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_008",
+    "word_en": "Yewendoch Guday",
+    "hint_en": "Box-office comedy",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_009",
+    "word_en": "Sost Maezen",
+    "hint_en": "Migration thriller",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_010",
+    "word_en": "Semayawi Feres",
+    "hint_en": "Nile film",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_011",
+    "word_en": "Difret",
+    "hint_en": "Landmark drama",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_012",
+    "word_en": "Teza",
+    "hint_en": "Diaspora drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_013",
+    "word_en": "Lamb",
+    "hint_en": "Festival film",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_014",
+    "word_en": "Lambadina",
+    "hint_en": "Emigrant drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_015",
+    "word_en": "Nishan",
+    "hint_en": "Independence story",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_016",
+    "word_en": "Seba Zetegn",
+    "hint_en": "Period romance",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_017",
+    "word_en": "Hiwot Bedereja",
+    "hint_en": "School drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_018",
+    "word_en": "Yimechish Yarada Lij",
+    "hint_en": "City romance",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_019",
+    "word_en": "Yefikir ABCD",
+    "hint_en": "Returnee romance",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_020",
+    "word_en": "Lomi Shita",
+    "hint_en": "1970s drama",
+    "difficulty": "hard",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_021",
+    "word_en": "Yetsehay Mewcha Lijoch",
+    "hint_en": "Road drama",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_022",
+    "word_en": "Mahder Assefa",
+    "hint_en": "Soap and screen",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_023",
+    "word_en": "Selam Tesfaye",
+    "hint_en": "Award-winning lead",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_024",
+    "word_en": "Sayat Demissie",
+    "hint_en": "Screen and songs",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_025",
+    "word_en": "Mulualem Tadesse",
+    "hint_en": "Veteran actress",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_026",
+    "word_en": "Girum Ermias",
+    "hint_en": "Leading man",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_027",
+    "word_en": "Kalkidan Tibebu",
+    "hint_en": "Film actress",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_028",
+    "word_en": "Meseret Mebrate",
+    "hint_en": "Drama actress",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_029",
+    "word_en": "Amleset Muchie",
+    "hint_en": "Actor-director",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_030",
+    "word_en": "Solomon Bogale",
+    "hint_en": "Screen regular",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_031",
+    "word_en": "Abebe Balcha",
+    "hint_en": "Character actor",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_032",
+    "word_en": "Theodros Teshome",
+    "hint_en": "Cinema director",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_033",
+    "word_en": "Serawit Fikre",
+    "hint_en": "Actor-director",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_034",
+    "word_en": "Meron Getnet",
+    "hint_en": "Drama lead",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_035",
+    "word_en": "Addisalem Getaneh",
+    "hint_en": "Popular lead",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_036",
+    "word_en": "Dirbwork Seifu",
+    "hint_en": "Veteran actress",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_037",
+    "word_en": "Haile Gerima",
+    "hint_en": "Cinema pioneer",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_038",
+    "word_en": "Kidist Yilma",
+    "hint_en": "Awarded director",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_039",
+    "word_en": "Kassahun Fiseha (Mandela)",
+    "hint_en": "Comic actor",
+    "difficulty": "easy",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_040",
+    "word_en": "Fikadu Teklemariam",
+    "hint_en": "Stage veteran",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_movies_041",
+    "word_en": "Amanuel Habtamu",
+    "hint_en": "Screen actor",
+    "difficulty": "medium",
+    "category_id": "ethiopian_movies_tv",
+    "content_level": "family",
+    "active": true,
+    "tags": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "imp_eth_music_001",
+    "word_en": "Tilahun Gessesse",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Golden era",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_002",
+    "word_en": "Mahmoud Ahmed",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Dance band",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_003",
+    "word_en": "Mulatu Astatke",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Fusion",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_004",
+    "word_en": "Alemayehu Eshete",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Soul",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_005",
+    "word_en": "Ali Birra",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Guitar",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_006",
+    "word_en": "Gigi",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "World music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_007",
+    "word_en": "Neway Debebe",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Romance",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_008",
+    "word_en": "Ephrem Tamiru",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Nostalgia",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_009",
+    "word_en": "Tsehaye Yohannes",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Melody",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_010",
+    "word_en": "Hamelmal Abate",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Stage",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_011",
+    "word_en": "Kuku Sebsibe",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Classics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_012",
+    "word_en": "Alemayehu Fanta",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Folk vocals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_013",
+    "word_en": "Gossaye Tesfaye",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Emotion",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_014",
+    "word_en": "Dawit Tsige",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Talent show",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_015",
+    "word_en": "Eyob Mekonnen",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Offbeat groove",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_016",
+    "word_en": "Tsegaye Eshetu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Classic vocals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_017",
+    "word_en": "Zeritu Kebede",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Contemporary",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_018",
+    "word_en": "Abinet Agonafir",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Composition",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_019",
+    "word_en": "Madingo Afework",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Vocals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_020",
+    "word_en": "Jacky Gosee",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Dance-pop",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_021",
+    "word_en": "Michael Belayneh",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Amharic pop",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_022",
+    "word_en": "Rahel Getu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Vocals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_023",
+    "word_en": "Abel Mulugeta",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Contemporary",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_024",
+    "word_en": "Mikaya Behailu",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Nostalgia",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_025",
+    "word_en": "Nhatty Man",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Band frontman",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_026",
+    "word_en": "Lij Michael",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Amharic flow",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_027",
+    "word_en": "Skat Nati",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Urban",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_028",
+    "word_en": "Yohana",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Verses",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_029",
+    "word_en": "Tikur Sew",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Historic victory",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_030",
+    "word_en": "Yasteseryal",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Social commentary",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_031",
+    "word_en": "Ethiopia (Teddy Afro)",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Homeland",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_032",
+    "word_en": "Abugida",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Early release",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_033",
+    "word_en": "Mar Eske Tuwaf",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Romance",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_eth_music_034",
+    "word_en": "Ethio-jazz",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Fusion",
+    "difficulty": "easy"
+  },
+  {
+    "id": "imp_eth_music_035",
+    "word_en": "Ere Mela Mela",
+    "category_id": "ethiopian_music",
+    "content_level": "family",
+    "active": true,
+    "hint_en": "Vintage grooves",
+    "difficulty": "medium"
   }
 ]
