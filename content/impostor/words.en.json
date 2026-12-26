@@ -6523,5 +6523,725 @@
     "word_en": "Zendaya",
     "hint_en": "Dual life",
     "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_music_001",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Burna Boy",
+    "hint_en": "Fusion"
+  },
+  {
+    "id": "imp_global_music_002",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Wizkid",
+    "hint_en": "Smooth"
+  },
+  {
+    "id": "imp_global_music_003",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Davido",
+    "hint_en": "Celebration"
+  },
+  {
+    "id": "imp_global_music_004",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Rema",
+    "hint_en": "Melodic"
+  },
+  {
+    "id": "imp_global_music_005",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Ayra Starr",
+    "hint_en": "Confidence"
+  },
+  {
+    "id": "imp_global_music_006",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Asake",
+    "hint_en": "Momentum"
+  },
+  {
+    "id": "imp_global_music_007",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Omah Lay",
+    "hint_en": "Introspective"
+  },
+  {
+    "id": "imp_global_music_008",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Tiwa Savage",
+    "hint_en": "Crossovers"
+  },
+  {
+    "id": "imp_global_music_009",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Yemi Alade",
+    "hint_en": "Colourful"
+  },
+  {
+    "id": "imp_global_music_010",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "CKay",
+    "hint_en": "Romantic"
+  },
+  {
+    "id": "imp_global_music_011",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Kizz Daniel",
+    "hint_en": "Groove"
+  },
+  {
+    "id": "imp_global_music_012",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Tekno",
+    "hint_en": "Dancefloor"
+  },
+  {
+    "id": "imp_global_music_013",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Fela Kuti",
+    "hint_en": "Protest"
+  },
+  {
+    "id": "imp_global_music_014",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Angélique Kidjo",
+    "hint_en": "Versatile"
+  },
+  {
+    "id": "imp_global_music_015",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Youssou N’Dour",
+    "hint_en": "Rhythm"
+  },
+  {
+    "id": "imp_global_music_016",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Miriam Makeba",
+    "hint_en": "Stage"
+  },
+  {
+    "id": "imp_global_music_017",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Hugh Masekela",
+    "hint_en": "Brass"
+  },
+  {
+    "id": "imp_global_music_018",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Salif Keita",
+    "hint_en": "Voice"
+  },
+  {
+    "id": "imp_global_music_019",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Ali Farka Touré",
+    "hint_en": "Strings"
+  },
+  {
+    "id": "imp_global_music_020",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Diamond Platnumz",
+    "hint_en": "Showmanship"
+  },
+  {
+    "id": "imp_global_music_021",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Harmonize",
+    "hint_en": "Melody"
+  },
+  {
+    "id": "imp_global_music_022",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Rayvanny",
+    "hint_en": "Dance"
+  },
+  {
+    "id": "imp_global_music_023",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Sauti Sol",
+    "hint_en": "Harmony"
+  },
+  {
+    "id": "imp_global_music_024",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Bien",
+    "hint_en": "Soulful"
+  },
+  {
+    "id": "imp_global_music_025",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Sarkodie",
+    "hint_en": "Precision"
+  },
+  {
+    "id": "imp_global_music_026",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Black Sherif",
+    "hint_en": "Grit"
+  },
+  {
+    "id": "imp_global_music_027",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Stonebwoy",
+    "hint_en": "Rhythm"
+  },
+  {
+    "id": "imp_global_music_028",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Master KG",
+    "hint_en": "Dancefloor"
+  },
+  {
+    "id": "imp_global_music_029",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Nomcebo Zikode",
+    "hint_en": "Vocals"
+  },
+  {
+    "id": "imp_global_music_030",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Koffi Olomidé",
+    "hint_en": "Showman"
+  },
+  {
+    "id": "imp_global_music_031",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Awilo Longomba",
+    "hint_en": "Dance"
+  },
+  {
+    "id": "imp_global_music_032",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Amadou & Mariam",
+    "hint_en": "Duo"
+  },
+  {
+    "id": "imp_global_music_035",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Michael Jackson",
+    "hint_en": "Precision"
+  },
+  {
+    "id": "imp_global_music_036",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Rihanna",
+    "hint_en": "Edge"
+  },
+  {
+    "id": "imp_global_music_037",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Bruno Mars",
+    "hint_en": "Showmanship"
+  },
+  {
+    "id": "imp_global_music_038",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Beyoncé",
+    "hint_en": "Stagecraft"
+  },
+  {
+    "id": "imp_global_music_039",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Usher",
+    "hint_en": "Footwork"
+  },
+  {
+    "id": "imp_global_music_040",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Chris Brown",
+    "hint_en": "Choreography"
+  },
+  {
+    "id": "imp_global_music_041",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Eminem",
+    "hint_en": "Verses"
+  },
+  {
+    "id": "imp_global_music_042",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Drake",
+    "hint_en": "Crossovers"
+  },
+  {
+    "id": "imp_global_music_043",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Tupac Shakur",
+    "hint_en": "Storytelling"
+  },
+  {
+    "id": "imp_global_music_044",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Kendrick Lamar",
+    "hint_en": "Storytelling"
+  },
+  {
+    "id": "imp_global_music_045",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Nicki Minaj",
+    "hint_en": "Personas"
+  },
+  {
+    "id": "imp_global_music_046",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Snoop Dogg",
+    "hint_en": "Drawl"
+  },
+  {
+    "id": "imp_global_music_047",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Jay-Z",
+    "hint_en": "Business"
+  },
+  {
+    "id": "imp_global_music_048",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Lauryn Hill",
+    "hint_en": "Soulful"
+  },
+  {
+    "id": "imp_global_music_049",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "The Weeknd",
+    "hint_en": "Nightlife"
+  },
+  {
+    "id": "imp_global_music_050",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Adele",
+    "hint_en": "Ballads"
+  },
+  {
+    "id": "imp_global_music_051",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Whitney Houston",
+    "hint_en": "Power"
+  },
+  {
+    "id": "imp_global_music_052",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Mariah Carey",
+    "hint_en": "Range"
+  },
+  {
+    "id": "imp_global_music_053",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Céline Dion",
+    "hint_en": "Ballads"
+  },
+  {
+    "id": "imp_global_music_054",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Alicia Keys",
+    "hint_en": "Keys"
+  },
+  {
+    "id": "imp_global_music_055",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Lady Gaga",
+    "hint_en": "Theatrical"
+  },
+  {
+    "id": "imp_global_music_056",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Shakira",
+    "hint_en": "Movement"
+  },
+  {
+    "id": "imp_global_music_057",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Ed Sheeran",
+    "hint_en": "Acoustic"
+  },
+  {
+    "id": "imp_global_music_058",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Bob Marley",
+    "hint_en": "Roots"
+  },
+  {
+    "id": "imp_global_music_059",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Shaggy",
+    "hint_en": "Playful"
+  },
+  {
+    "id": "imp_global_music_060",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Sean Paul",
+    "hint_en": "Club"
+  },
+  {
+    "id": "imp_global_music_061",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Damian Marley",
+    "hint_en": "Roots"
+  },
+  {
+    "id": "imp_global_music_062",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Queen",
+    "hint_en": "Arena"
+  },
+  {
+    "id": "imp_global_music_063",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "ABBA",
+    "hint_en": "Harmony"
+  },
+  {
+    "id": "imp_global_music_064",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "BTS",
+    "hint_en": "Ensemble"
+  },
+  {
+    "id": "imp_global_music_065",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "One Direction",
+    "hint_en": "Ensemble"
+  },
+  {
+    "id": "imp_global_music_066",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Backstreet Boys",
+    "hint_en": "Harmony"
+  },
+  {
+    "id": "imp_global_music_067",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Spice Girls",
+    "hint_en": "Attitude"
+  },
+  {
+    "id": "imp_global_music_068",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Coldplay",
+    "hint_en": "Anthemic"
+  },
+  {
+    "id": "imp_global_music_069",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Daft Punk",
+    "hint_en": "Electronic"
+  },
+  {
+    "id": "imp_global_music_070",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Bad Bunny",
+    "hint_en": "Rhythm"
+  },
+  {
+    "id": "imp_global_music_071",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Luis Fonsi",
+    "hint_en": "Dance"
+  },
+  {
+    "id": "imp_global_music_072",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Daddy Yankee",
+    "hint_en": "Club"
+  },
+  {
+    "id": "imp_global_music_073",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "PSY",
+    "hint_en": "Comedy"
+  },
+  {
+    "id": "imp_global_music_101",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Waka Waka",
+    "hint_en": "Tournament"
+  },
+  {
+    "id": "imp_global_music_102",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Despacito",
+    "hint_en": "Island"
+  },
+  {
+    "id": "imp_global_music_103",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Shape of You",
+    "hint_en": "Dance-pop"
+  },
+  {
+    "id": "imp_global_music_104",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Jerusalema",
+    "hint_en": "Celebration"
+  },
+  {
+    "id": "imp_global_music_105",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Calm Down",
+    "hint_en": "Remix"
+  },
+  {
+    "id": "imp_global_music_106",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Pata Pata",
+    "hint_en": "Footwork"
+  },
+  {
+    "id": "imp_global_music_110",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Bohemian Rhapsody",
+    "hint_en": "Theatrical"
+  },
+  {
+    "id": "imp_global_music_111",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Dancing Queen",
+    "hint_en": "Dancefloor"
+  },
+  {
+    "id": "imp_global_music_112",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "word_en": "Billie Jean",
+    "hint_en": "Footwork"
   }
 ]

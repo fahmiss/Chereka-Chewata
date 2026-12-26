@@ -1968,5 +1968,110 @@
     "active": true,
     "content_level": "family",
     "prompt_en": "Name television detective or crime series"
+  },
+  {
+    "id": "bomb_global_music_001",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name Nigerian Afrobeats artists"
+  },
+  {
+    "id": "bomb_global_music_002",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name Tanzanian Bongo Flava artists"
+  },
+  {
+    "id": "bomb_global_music_003",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name South African music artists"
+  },
+  {
+    "id": "bomb_global_music_004",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name artists who perform in Swahili"
+  },
+  {
+    "id": "bomb_global_music_005",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name reggae singers"
+  },
+  {
+    "id": "bomb_global_music_006",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name dancehall artists"
+  },
+  {
+    "id": "bomb_global_music_007",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name hip-hop groups"
+  },
+  {
+    "id": "bomb_global_music_008",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name American rappers"
+  },
+  {
+    "id": "bomb_global_music_009",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name R&B vocalists"
+  },
+  {
+    "id": "bomb_global_music_010",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name pop vocal groups"
+  },
+  {
+    "id": "bomb_global_music_011",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name rock bands"
+  },
+  {
+    "id": "bomb_global_music_012",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name Latin pop artists"
+  },
+  {
+    "id": "bomb_global_music_013",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name K-pop groups"
+  },
+  {
+    "id": "bomb_global_music_014",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name women who have released rap albums"
+  },
+  {
+    "id": "bomb_global_music_015",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name international music festivals"
   }
 ]

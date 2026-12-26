@@ -13327,5 +13327,1205 @@
       "Dune"
     ],
     "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_music_001",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Burna Boy",
+    "forbidden_en": [
+      "Nigerian Afro-fusion artist",
+      "African Giant",
+      "Twice as Tall",
+      "Lagos",
+      "City Boys"
+    ]
+  },
+  {
+    "id": "taboo_global_music_002",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Wizkid",
+    "forbidden_en": [
+      "Nigerian Afrobeats artist",
+      "Ojuelegba",
+      "Made in Lagos",
+      "Essence",
+      "Starboy"
+    ]
+  },
+  {
+    "id": "taboo_global_music_003",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Davido",
+    "forbidden_en": [
+      "Nigerian Afrobeats artist",
+      "Timeless",
+      "Dami Duro",
+      "Aye",
+      "Fall"
+    ]
+  },
+  {
+    "id": "taboo_global_music_004",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Rema",
+    "forbidden_en": [
+      "Nigerian pop artist",
+      "Rave & Roses",
+      "Calm Down",
+      "Selena Gomez",
+      "Benin City"
+    ]
+  },
+  {
+    "id": "taboo_global_music_005",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Ayra Starr",
+    "forbidden_en": [
+      "Nigerian pop singer",
+      "19 & Dangerous",
+      "Rush",
+      "Mavin",
+      "Sabi Girl"
+    ]
+  },
+  {
+    "id": "taboo_global_music_006",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Asake",
+    "forbidden_en": [
+      "Nigerian singer",
+      "Work of Art",
+      "Lonely at the Top",
+      "Amapiano",
+      "YBNL"
+    ]
+  },
+  {
+    "id": "taboo_global_music_007",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Omah Lay",
+    "forbidden_en": [
+      "Nigerian singer",
+      "Boy Alone",
+      "Bad Influence",
+      "Port Harcourt",
+      "Soso"
+    ]
+  },
+  {
+    "id": "taboo_global_music_008",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Tiwa Savage",
+    "forbidden_en": [
+      "Nigerian singer",
+      "Once Upon a Time",
+      "Somebody’s Son",
+      "Mavin",
+      "Kele Kele Love"
+    ]
+  },
+  {
+    "id": "taboo_global_music_009",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Yemi Alade",
+    "forbidden_en": [
+      "Nigerian pop singer",
+      "Johnny",
+      "King of Queens",
+      "Mama Africa",
+      "Tangerine"
+    ]
+  },
+  {
+    "id": "taboo_global_music_010",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "CKay",
+    "forbidden_en": [
+      "Nigerian singer and producer",
+      "Love Nwantiti",
+      "Sad Romance",
+      "Chocolate City",
+      "Emo Afrobeats"
+    ]
+  },
+  {
+    "id": "taboo_global_music_011",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Kizz Daniel",
+    "forbidden_en": [
+      "Nigerian singer",
+      "Buga",
+      "New Era",
+      "Woju",
+      "Flyboy"
+    ]
+  },
+  {
+    "id": "taboo_global_music_012",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Tekno",
+    "forbidden_en": [
+      "Nigerian singer and producer",
+      "Pana",
+      "Produced If for Davido",
+      "Buga",
+      "Duro"
+    ]
+  },
+  {
+    "id": "taboo_global_music_013",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Fela Kuti",
+    "forbidden_en": [
+      "Afrobeat",
+      "Saxophone",
+      "Zombie",
+      "Africa 70",
+      "Kalakuta"
+    ]
+  },
+  {
+    "id": "taboo_global_music_014",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Angélique Kidjo",
+    "forbidden_en": [
+      "Beninese singer",
+      "Mother Nature",
+      "Do Yourself",
+      "Agolo",
+      "Celia"
+    ]
+  },
+  {
+    "id": "taboo_global_music_015",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Youssou N’Dour",
+    "forbidden_en": [
+      "Senegalese singer",
+      "mbalax",
+      "7 Seconds",
+      "Super Étoile",
+      "Dakar"
+    ]
+  },
+  {
+    "id": "taboo_global_music_016",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Miriam Makeba",
+    "forbidden_en": [
+      "South African singer",
+      "Mama Africa",
+      "Pata Pata",
+      "Click Song",
+      "Guinea"
+    ]
+  },
+  {
+    "id": "taboo_global_music_017",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Hugh Masekela",
+    "forbidden_en": [
+      "South African trumpeter",
+      "Grazing in the Grass",
+      "Bring Him Back Home",
+      "Jazz",
+      "Soweto Blues"
+    ]
+  },
+  {
+    "id": "taboo_global_music_018",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Salif Keita",
+    "forbidden_en": [
+      "Malian singer",
+      "Soro",
+      "Africa",
+      "Golden Voice",
+      "Bamako"
+    ]
+  },
+  {
+    "id": "taboo_global_music_019",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Ali Farka Touré",
+    "forbidden_en": [
+      "Malian guitarist",
+      "Talking Timbuktu",
+      "Savane",
+      "Desert blues",
+      "Niafunké"
+    ]
+  },
+  {
+    "id": "taboo_global_music_020",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Diamond Platnumz",
+    "forbidden_en": [
+      "Tanzanian singer",
+      "Bongo Flava",
+      "WCB Wasafi",
+      "Jeje",
+      "Number One"
+    ]
+  },
+  {
+    "id": "taboo_global_music_021",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Harmonize",
+    "forbidden_en": [
+      "Tanzanian Bongo Flava singer",
+      "Kwangwaru",
+      "Konde Music Worldwide",
+      "Aiyola",
+      "Uno"
+    ]
+  },
+  {
+    "id": "taboo_global_music_022",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Rayvanny",
+    "forbidden_en": [
+      "Tanzanian singer",
+      "Sound from Africa",
+      "Tetema",
+      "Wasafi",
+      "Chui"
+    ]
+  },
+  {
+    "id": "taboo_global_music_023",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Sauti Sol",
+    "forbidden_en": [
+      "Kenyan group",
+      "Midnight Train",
+      "Sura Yako",
+      "Nairobi",
+      "Bien"
+    ]
+  },
+  {
+    "id": "taboo_global_music_024",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Bien",
+    "forbidden_en": [
+      "Kenyan singer",
+      "Sauti Sol",
+      "Alusa Why Are You Topless?",
+      "Ma Cherie",
+      "Nairobi"
+    ]
+  },
+  {
+    "id": "taboo_global_music_025",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Sarkodie",
+    "forbidden_en": [
+      "Ghanaian rapper",
+      "Sarkology",
+      "Adonai",
+      "Twi",
+      "BET"
+    ]
+  },
+  {
+    "id": "taboo_global_music_026",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Black Sherif",
+    "forbidden_en": [
+      "Ghanaian singer and rapper",
+      "The Villain I Never Was",
+      "Kwaku the Traveller",
+      "Konongo",
+      "Second Sermon"
+    ]
+  },
+  {
+    "id": "taboo_global_music_027",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Stonebwoy",
+    "forbidden_en": [
+      "Ghanaian singer",
+      "dancehall",
+      "5th Dimension",
+      "BHIM",
+      "Nominate"
+    ]
+  },
+  {
+    "id": "taboo_global_music_028",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Master KG",
+    "forbidden_en": [
+      "South African producer",
+      "Jerusalema",
+      "Skeleton Move",
+      "Limpopo",
+      "Wanitwa Mos"
+    ]
+  },
+  {
+    "id": "taboo_global_music_029",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Nomcebo Zikode",
+    "forbidden_en": [
+      "South African singer",
+      "Master KG’s Jerusalema",
+      "Xola Moya Wam",
+      "Bayethe",
+      "Zakes Bantwini"
+    ]
+  },
+  {
+    "id": "taboo_global_music_030",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Koffi Olomidé",
+    "forbidden_en": [
+      "Congolese singer",
+      "Quartier Latin International",
+      "soukous and rumba",
+      "Effrakata",
+      "Mopao"
+    ]
+  },
+  {
+    "id": "taboo_global_music_031",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Awilo Longomba",
+    "forbidden_en": [
+      "Congolese musician",
+      "Coupé Bibamba",
+      "Techno Soukous",
+      "Drums",
+      "Karolina"
+    ]
+  },
+  {
+    "id": "taboo_global_music_032",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Amadou & Mariam",
+    "forbidden_en": [
+      "Malian musical duo",
+      "Dimanche à Bamako",
+      "Worked",
+      "Sabali",
+      "Bamako"
+    ]
+  },
+  {
+    "id": "taboo_global_music_035",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Michael Jackson",
+    "forbidden_en": [
+      "American pop singer",
+      "the Jackson 5",
+      "Thriller",
+      "Moonwalk",
+      "Billie Jean"
+    ]
+  },
+  {
+    "id": "taboo_global_music_036",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Rihanna",
+    "forbidden_en": [
+      "Barbadian singer",
+      "Anti",
+      "Umbrella",
+      "Fenty",
+      "Diamonds"
+    ]
+  },
+  {
+    "id": "taboo_global_music_037",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Bruno Mars",
+    "forbidden_en": [
+      "American singer",
+      "Performs in Silk Sonic",
+      "Just the Way You Are",
+      "Uptown Funk",
+      "Locked Out of Heaven"
+    ]
+  },
+  {
+    "id": "taboo_global_music_038",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Beyoncé",
+    "forbidden_en": [
+      "American singer",
+      "Destiny’s Child",
+      "Lemonade",
+      "Renaissance",
+      "Single Ladies"
+    ]
+  },
+  {
+    "id": "taboo_global_music_039",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Usher",
+    "forbidden_en": [
+      "American R&B singer",
+      "Confessions",
+      "Yeah!",
+      "U Got It Bad",
+      "Atlanta"
+    ]
+  },
+  {
+    "id": "taboo_global_music_040",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Chris Brown",
+    "forbidden_en": [
+      "American R&B singer",
+      "Run It!",
+      "Exclusive",
+      "With You",
+      "Forever"
+    ]
+  },
+  {
+    "id": "taboo_global_music_041",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Eminem",
+    "forbidden_en": [
+      "American rapper",
+      "The Marshall Mathers LP",
+      "8 Mile",
+      "Slim Shady",
+      "Detroit"
+    ]
+  },
+  {
+    "id": "taboo_global_music_042",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Drake",
+    "forbidden_en": [
+      "Canadian rapper",
+      "Jimmy Brooks on Degrassi",
+      "Take Care",
+      "Toronto",
+      "Hotline Bling"
+    ]
+  },
+  {
+    "id": "taboo_global_music_043",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Tupac Shakur",
+    "forbidden_en": [
+      "All Eyez on Me",
+      "Juice",
+      "California Love",
+      "Death Row",
+      "West Coast rap"
+    ]
+  },
+  {
+    "id": "taboo_global_music_044",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Kendrick Lamar",
+    "forbidden_en": [
+      "American rapper",
+      "To Pimp a Butterfly",
+      "Won a Pulitzer Prize for DAMN.",
+      "Compton",
+      "HUMBLE."
+    ]
+  },
+  {
+    "id": "taboo_global_music_045",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Nicki Minaj",
+    "forbidden_en": [
+      "Trinidadian-born rapper",
+      "Pink Friday",
+      "Super Bass",
+      "Anaconda",
+      "Young Money"
+    ]
+  },
+  {
+    "id": "taboo_global_music_046",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Snoop Dogg",
+    "forbidden_en": [
+      "American rapper",
+      "Doggystyle",
+      "Drop It Like It’s Hot",
+      "Long Beach",
+      "Gin and Juice"
+    ]
+  },
+  {
+    "id": "taboo_global_music_047",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Jay-Z",
+    "forbidden_en": [
+      "American rapper",
+      "The Blueprint",
+      "Empire State of Mind",
+      "Roc-A-Fella",
+      "Brooklyn"
+    ]
+  },
+  {
+    "id": "taboo_global_music_048",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Lauryn Hill",
+    "forbidden_en": [
+      "American singer and rapper",
+      "the Fugees",
+      "The Miseducation of Lauryn Hill",
+      "Doo Wop",
+      "Sister Act 2"
+    ]
+  },
+  {
+    "id": "taboo_global_music_049",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "The Weeknd",
+    "forbidden_en": [
+      "Canadian singer",
+      "After Hours",
+      "Blinding Lights",
+      "Starboy",
+      "Toronto"
+    ]
+  },
+  {
+    "id": "taboo_global_music_050",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Adele",
+    "forbidden_en": [
+      "English singer",
+      "21",
+      "the theme for Skyfall",
+      "Hello",
+      "Someone Like You"
+    ]
+  },
+  {
+    "id": "taboo_global_music_051",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Whitney Houston",
+    "forbidden_en": [
+      "American singer",
+      "The Bodyguard",
+      "I Wanna Dance",
+      "New Jersey",
+      "I Will Always Love You"
+    ]
+  },
+  {
+    "id": "taboo_global_music_052",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Mariah Carey",
+    "forbidden_en": [
+      "American singer",
+      "Vision of Love",
+      "Daydream",
+      "Fantasy",
+      "Christmas"
+    ]
+  },
+  {
+    "id": "taboo_global_music_053",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Céline Dion",
+    "forbidden_en": [
+      "Canadian singer",
+      "Represented Switzerland at Eurovision in 1988",
+      "My Heart Will Go On",
+      "Québec",
+      "Las Vegas"
+    ]
+  },
+  {
+    "id": "taboo_global_music_054",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Alicia Keys",
+    "forbidden_en": [
+      "American singer and pianist",
+      "Songs in A Minor",
+      "No One",
+      "Fallin’",
+      "New York"
+    ]
+  },
+  {
+    "id": "taboo_global_music_055",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Lady Gaga",
+    "forbidden_en": [
+      "American singer",
+      "The Fame",
+      "Ally in A Star Is Born",
+      "Poker Face",
+      "Bad Romance"
+    ]
+  },
+  {
+    "id": "taboo_global_music_056",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Shakira",
+    "forbidden_en": [
+      "Colombian singer",
+      "Laundry Service",
+      "Waka Waka",
+      "Hips Don’t Lie",
+      "Barranquilla"
+    ]
+  },
+  {
+    "id": "taboo_global_music_057",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Ed Sheeran",
+    "forbidden_en": [
+      "English singer-songwriter",
+      "the album Divide",
+      "Shape of You",
+      "Loop pedal",
+      "Thinking Out Loud"
+    ]
+  },
+  {
+    "id": "taboo_global_music_058",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Bob Marley",
+    "forbidden_en": [
+      "Jamaican reggae singer",
+      "the Wailers",
+      "One Love",
+      "Trenchtown",
+      "Exodus"
+    ]
+  },
+  {
+    "id": "taboo_global_music_059",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Shaggy",
+    "forbidden_en": [
+      "Jamaican singer",
+      "Hot Shot",
+      "It Wasn’t Me",
+      "Angel",
+      "Boombastic"
+    ]
+  },
+  {
+    "id": "taboo_global_music_060",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Sean Paul",
+    "forbidden_en": [
+      "Jamaican dancehall artist",
+      "Dutty Rock",
+      "Get Busy",
+      "Temperature",
+      "Kingston"
+    ]
+  },
+  {
+    "id": "taboo_global_music_061",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Damian Marley",
+    "forbidden_en": [
+      "Jamaican reggae artist",
+      "Welcome to Jamrock",
+      "Distant Relatives",
+      "Junior Gong",
+      "Kingston"
+    ]
+  },
+  {
+    "id": "taboo_global_music_062",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Queen",
+    "forbidden_en": [
+      "British rock band",
+      "Freddie Mercury was its lead singer",
+      "Bohemian Rhapsody",
+      "Brian May",
+      "Live Aid"
+    ]
+  },
+  {
+    "id": "taboo_global_music_063",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "ABBA",
+    "forbidden_en": [
+      "Sweden",
+      "Waterloo",
+      "Eurovision",
+      "Dancing Queen",
+      "Mamma Mia"
+    ]
+  },
+  {
+    "id": "taboo_global_music_064",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "BTS",
+    "forbidden_en": [
+      "South Korean group",
+      "Dynamite",
+      "RM is a member",
+      "ARMY",
+      "Butter"
+    ]
+  },
+  {
+    "id": "taboo_global_music_065",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "One Direction",
+    "forbidden_en": [
+      "Pop group formed on The X Factor",
+      "What Makes You Beautiful",
+      "Up All Night",
+      "Harry Styles",
+      "Zayn Malik"
+    ]
+  },
+  {
+    "id": "taboo_global_music_066",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Backstreet Boys",
+    "forbidden_en": [
+      "American vocal group",
+      "Millennium",
+      "I Want It That Way",
+      "Orlando",
+      "Larger Than Life"
+    ]
+  },
+  {
+    "id": "taboo_global_music_067",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Spice Girls",
+    "forbidden_en": [
+      "Wannabe",
+      "Spiceworld",
+      "Girl Power",
+      "Scary Spice",
+      "British pop"
+    ]
+  },
+  {
+    "id": "taboo_global_music_068",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Coldplay",
+    "forbidden_en": [
+      "British rock band",
+      "Fronted by Chris Martin",
+      "Parachutes",
+      "Yellow",
+      "Viva la Vida"
+    ]
+  },
+  {
+    "id": "taboo_global_music_069",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Daft Punk",
+    "forbidden_en": [
+      "French electronic duo",
+      "Discovery",
+      "Get Lucky",
+      "Helmets",
+      "One More Time"
+    ]
+  },
+  {
+    "id": "taboo_global_music_070",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Bad Bunny",
+    "forbidden_en": [
+      "Puerto Rican artist",
+      "Un Verano Sin Ti",
+      "Tití Me Preguntó",
+      "Reggaeton",
+      "San Juan"
+    ]
+  },
+  {
+    "id": "taboo_global_music_071",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Luis Fonsi",
+    "forbidden_en": [
+      "Puerto Rican singer",
+      "Despacito",
+      "Échame la Culpa",
+      "Vida",
+      "Guitar"
+    ]
+  },
+  {
+    "id": "taboo_global_music_072",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Daddy Yankee",
+    "forbidden_en": [
+      "Puerto Rican reggaeton artist",
+      "Gasolina",
+      "Barrio Fino",
+      "Despacito",
+      "Big Boss"
+    ]
+  },
+  {
+    "id": "taboo_global_music_073",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "PSY",
+    "forbidden_en": [
+      "South Korean singer",
+      "Gangnam Style",
+      "Gentleman",
+      "Horse dance",
+      "Seoul"
+    ]
+  },
+  {
+    "id": "taboo_global_music_101",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Waka Waka",
+    "forbidden_en": [
+      "Shakira",
+      "Freshlyground",
+      "South Africa",
+      "2010",
+      "World Cup"
+    ]
+  },
+  {
+    "id": "taboo_global_music_102",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Despacito",
+    "forbidden_en": [
+      "Luis Fonsi",
+      "Daddy Yankee",
+      "Puerto Rico",
+      "reggaeton",
+      "Spanish"
+    ]
+  },
+  {
+    "id": "taboo_global_music_103",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Shape of You",
+    "forbidden_en": [
+      "Ed Sheeran",
+      "Divide",
+      "marimba",
+      "2017",
+      "boxing"
+    ]
+  },
+  {
+    "id": "taboo_global_music_104",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Jerusalema",
+    "forbidden_en": [
+      "Master KG",
+      "Nomcebo Zikode",
+      "dance challenge",
+      "South Africa",
+      "gospel"
+    ]
+  },
+  {
+    "id": "taboo_global_music_105",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Calm Down",
+    "forbidden_en": [
+      "Rema",
+      "Selena Gomez",
+      "Rave & Roses",
+      "Nigeria",
+      "Afrobeats"
+    ]
+  },
+  {
+    "id": "taboo_global_music_106",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Pata Pata",
+    "forbidden_en": [
+      "Miriam Makeba",
+      "South Africa",
+      "Mama Africa",
+      "dance",
+      "1967"
+    ]
+  },
+  {
+    "id": "taboo_global_music_110",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Bohemian Rhapsody",
+    "forbidden_en": [
+      "Queen",
+      "Freddie Mercury",
+      "opera",
+      "piano",
+      "A Night at the Opera"
+    ]
+  },
+  {
+    "id": "taboo_global_music_111",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Dancing Queen",
+    "forbidden_en": [
+      "ABBA",
+      "Sweden",
+      "disco",
+      "1976",
+      "Arrival"
+    ]
+  },
+  {
+    "id": "taboo_global_music_112",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "difficulty": "medium",
+    "target_en": "Billie Jean",
+    "forbidden_en": [
+      "Michael Jackson",
+      "Thriller",
+      "moonwalk",
+      "bassline",
+      "Motown 25"
+    ]
   }
 ]

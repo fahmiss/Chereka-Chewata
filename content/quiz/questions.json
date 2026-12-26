@@ -22779,5 +22779,530 @@
     "source_url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
     "source_license": null,
     "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_001",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "In which country did the Bongo Flava style develop?",
+    "correct_answer_en": "Tanzania",
+    "incorrect_answers_en": [
+      "Kenya",
+      "Uganda",
+      "Ghana"
+    ],
+    "explanation_en": "Bongo Flava developed in Tanzania, where artists such as Diamond Platnumz helped popularize it.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/directory/harmonize/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_002",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Who founded the Konde Music Worldwide label?",
+    "correct_answer_en": "Harmonize",
+    "incorrect_answers_en": [
+      "Rayvanny",
+      "Diamond Platnumz",
+      "Bien"
+    ],
+    "explanation_en": "Harmonize launched Konde Music Worldwide after leaving WCB Wasafi.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/directory/harmonize/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_003",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Kenyan group released the album Midnight Train?",
+    "correct_answer_en": "Sauti Sol",
+    "incorrect_answers_en": [
+      "Camp Mulla",
+      "Elani",
+      "Just a Band"
+    ],
+    "explanation_en": "Midnight Train is a studio album by Sauti Sol.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/node/144619",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_004",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which guitarist recorded Talking Timbuktu with Ry Cooder?",
+    "correct_answer_en": "Ali Farka Touré",
+    "incorrect_answers_en": [
+      "Vieux Farka Touré",
+      "Habib Koité",
+      "Boubacar Traoré"
+    ],
+    "explanation_en": "Ali Farka Touré and Ry Cooder collaborated on the album Talking Timbuktu.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Recording Academy",
+    "source_url": "https://www.grammy.com/news/african-grammy-winners-in-history-2024-grammys/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_005",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which nickname is associated with South African singer Miriam Makeba?",
+    "correct_answer_en": "Mama Africa",
+    "incorrect_answers_en": [
+      "Queen of Soul",
+      "Queen of Disco",
+      "Lady Day"
+    ],
+    "explanation_en": "Miriam Makeba was widely known as Mama Africa.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Recording Academy",
+    "source_url": "https://www.grammy.com/news/african-grammy-winners-in-history-2024-grammys/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_006",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which instrument did Hugh Masekela play on Grazing in the Grass?",
+    "correct_answer_en": "Trumpet",
+    "incorrect_answers_en": [
+      "Alto saxophone",
+      "Trombone",
+      "Clarinet"
+    ],
+    "explanation_en": "Masekela was a trumpeter, and the recording features his trumpet.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "LA Philharmonic",
+    "source_url": "https://www.laphil.com/people/hugh-masekela",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_007",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Senegalese singer recorded 7 Seconds with Neneh Cherry?",
+    "correct_answer_en": "Youssou N’Dour",
+    "incorrect_answers_en": [
+      "Baaba Maal",
+      "Ismaël Lô",
+      "Thione Seck"
+    ],
+    "explanation_en": "The recording is a duet between Youssou N’Dour and Neneh Cherry.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_008",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which band did Koffi Olomidé lead?",
+    "correct_answer_en": "Quartier Latin International",
+    "incorrect_answers_en": [
+      "Wenge Musica",
+      "Zaïko Langa Langa",
+      "OK Jazz"
+    ],
+    "explanation_en": "Quartier Latin International was Koffi Olomidé’s band.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/node/11509",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_009",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Congolese artist recorded Coupé Bibamba?",
+    "correct_answer_en": "Awilo Longomba",
+    "incorrect_answers_en": [
+      "Koffi Olomidé",
+      "Fally Ipupa",
+      "Papa Wemba"
+    ],
+    "explanation_en": "Coupé Bibamba is one of Awilo Longomba’s best-known tracks.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/node/6125",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_010",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Beninese singer joined Burna Boy on Do Yourself?",
+    "correct_answer_en": "Angélique Kidjo",
+    "incorrect_answers_en": [
+      "Yemi Alade",
+      "Tiwa Savage",
+      "Miriam Makeba"
+    ],
+    "explanation_en": "Do Yourself pairs Angélique Kidjo with Burna Boy.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Recording Academy",
+    "source_url": "https://www.grammy.com/news/african-grammy-winners-in-history-2024-grammys/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_011",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which song did Kizz Daniel record with Tekno?",
+    "correct_answer_en": "Buga",
+    "incorrect_answers_en": [
+      "Skelewu",
+      "Ojuelegba",
+      "Lonely at the Top"
+    ],
+    "explanation_en": "Buga was released by Kizz Daniel and Tekno.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_012",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Nigerian singer recorded Somebody’s Son with Brandy?",
+    "correct_answer_en": "Tiwa Savage",
+    "incorrect_answers_en": [
+      "Ayra Starr",
+      "Tems",
+      "Yemi Alade"
+    ],
+    "explanation_en": "Tiwa Savage and Brandy collaborated on Somebody’s Son.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_013",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Ghanaian rapper recorded Adonai with Castro?",
+    "correct_answer_en": "Sarkodie",
+    "incorrect_answers_en": [
+      "Black Sherif",
+      "M.anifest",
+      "Shatta Wale"
+    ],
+    "explanation_en": "The remix of Adonai features Sarkodie and Castro.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_014",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which South African vocalist sang on Master KG’s original Jerusalema?",
+    "correct_answer_en": "Nomcebo Zikode",
+    "incorrect_answers_en": [
+      "Sho Madjozi",
+      "Bucie",
+      "Simmy"
+    ],
+    "explanation_en": "Nomcebo Zikode is the featured vocalist on the original recording.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Music In Africa",
+    "source_url": "https://musicinafrica.net/node/144619",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_015",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which South African band performed Waka Waka with Shakira at the 2010 World Cup closing ceremony?",
+    "correct_answer_en": "Freshlyground",
+    "incorrect_answers_en": [
+      "Mafikizolo",
+      "Ladysmith Black Mambazo",
+      "Mi Casa"
+    ],
+    "explanation_en": "Freshlyground joined Shakira for the performance in Johannesburg.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": "FIFA",
+    "source_url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/artists-musicians-singers-perform-ceremonies-photos",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_016",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which singer performed with the Fugees before releasing a solo album in 1998?",
+    "correct_answer_en": "Lauryn Hill",
+    "incorrect_answers_en": [
+      "Alicia Keys",
+      "Mary J. Blige",
+      "Missy Elliott"
+    ],
+    "explanation_en": "Lauryn Hill was a member of the Fugees before releasing The Miseducation of Lauryn Hill.",
+    "difficulty": "easy",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_017",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which singer released Songs in A Minor as her debut album?",
+    "correct_answer_en": "Alicia Keys",
+    "incorrect_answers_en": [
+      "Aaliyah",
+      "Ashanti",
+      "Brandy"
+    ],
+    "explanation_en": "Songs in A Minor was Alicia Keys’s debut studio album.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_018",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "What was the title of Shaggy’s album that included It Wasn’t Me and Angel?",
+    "correct_answer_en": "Hot Shot",
+    "incorrect_answers_en": [
+      "Dutty Rock",
+      "Welcome to Jamrock",
+      "The Trinity"
+    ],
+    "explanation_en": "Both singles appeared on Hot Shot.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_019",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which name do Bruno Mars and Anderson .Paak use as a duo?",
+    "correct_answer_en": "Silk Sonic",
+    "incorrect_answers_en": [
+      "Gnarls Barkley",
+      "The Neptunes",
+      "Outkast"
+    ],
+    "explanation_en": "The two artists formed Silk Sonic and released an album together.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_020",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which singer played the lead role of Rachel Marron in The Bodyguard?",
+    "correct_answer_en": "Whitney Houston",
+    "incorrect_answers_en": [
+      "Diana Ross",
+      "Janet Jackson",
+      "Tina Turner"
+    ],
+    "explanation_en": "Whitney Houston starred as Rachel Marron and sang on the soundtrack.",
+    "difficulty": "easy",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_021",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which vocal group released the album Millennium?",
+    "correct_answer_en": "Backstreet Boys",
+    "incorrect_answers_en": [
+      "NSYNC",
+      "Westlife",
+      "Boyz II Men"
+    ],
+    "explanation_en": "Millennium includes I Want It That Way.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_022",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Spice Girls member was known as Sporty Spice?",
+    "correct_answer_en": "Melanie Chisholm",
+    "incorrect_answers_en": [
+      "Melanie Brown",
+      "Emma Bunton",
+      "Geri Halliwell"
+    ],
+    "explanation_en": "Melanie Chisholm performed as Sporty Spice.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_023",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which guitarist and producer played on Daft Punk’s Get Lucky?",
+    "correct_answer_en": "Nile Rodgers",
+    "incorrect_answers_en": [
+      "Mark Ronson",
+      "Calvin Harris",
+      "David Guetta"
+    ],
+    "explanation_en": "Nile Rodgers played guitar on the recording.",
+    "difficulty": "hard",
+    "tags": [
+      "music"
+    ],
+    "source_name": "Recording Academy",
+    "source_url": "https://www.grammy.com/songs/get-lucky/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_music_new_024",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which album includes Daddy Yankee’s original Gasolina?",
+    "correct_answer_en": "Barrio Fino",
+    "incorrect_answers_en": [
+      "Vida",
+      "Un Verano Sin Ti",
+      "Don Omar Presents MTO2"
+    ],
+    "explanation_en": "Gasolina was released on Barrio Fino.",
+    "difficulty": "medium",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_music_new_025",
+    "category_id": "global_music",
+    "active": true,
+    "question_en": "Which Colombian singer released Hips Don’t Lie with Wyclef Jean?",
+    "correct_answer_en": "Shakira",
+    "incorrect_answers_en": [
+      "Karol G",
+      "Paulina Rubio",
+      "Becky G"
+    ],
+    "explanation_en": "Shakira and Wyclef Jean recorded the song together.",
+    "difficulty": "easy",
+    "tags": [
+      "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
   }
 ]

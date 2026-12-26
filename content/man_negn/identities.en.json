@@ -3945,5 +3945,485 @@
       "played Tara Carpenter",
       "played Astrid in Beetlejuice Beetlejuice"
     ]
+  },
+  {
+    "id": "mn_global_music_001",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Burna Boy",
+    "facts_en": [
+      "Nigerian Afro-fusion artist",
+      "Released African Giant",
+      "Released Twice as Tall"
+    ]
+  },
+  {
+    "id": "mn_global_music_002",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Wizkid",
+    "facts_en": [
+      "Nigerian Afrobeats artist",
+      "Recorded Ojuelegba",
+      "Released Made in Lagos"
+    ]
+  },
+  {
+    "id": "mn_global_music_003",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Davido",
+    "facts_en": [
+      "Nigerian Afrobeats artist",
+      "Released Timeless",
+      "Recorded Dami Duro"
+    ]
+  },
+  {
+    "id": "mn_global_music_004",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Rema",
+    "facts_en": [
+      "Nigerian pop artist",
+      "Released Rave & Roses",
+      "Recorded Calm Down"
+    ]
+  },
+  {
+    "id": "mn_global_music_005",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Ayra Starr",
+    "facts_en": [
+      "Nigerian pop singer",
+      "Released 19 & Dangerous",
+      "Recorded Rush"
+    ]
+  },
+  {
+    "id": "mn_global_music_006",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Asake",
+    "facts_en": [
+      "Nigerian singer",
+      "Released Work of Art",
+      "Recorded Lonely at the Top"
+    ]
+  },
+  {
+    "id": "mn_global_music_007",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Omah Lay",
+    "facts_en": [
+      "Nigerian singer",
+      "Released Boy Alone",
+      "Recorded Bad Influence"
+    ]
+  },
+  {
+    "id": "mn_global_music_008",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Tiwa Savage",
+    "facts_en": [
+      "Nigerian singer",
+      "Released Once Upon a Time",
+      "Recorded Somebody’s Son with Brandy"
+    ]
+  },
+  {
+    "id": "mn_global_music_009",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Yemi Alade",
+    "facts_en": [
+      "Nigerian pop singer",
+      "Recorded Johnny",
+      "Released King of Queens"
+    ]
+  },
+  {
+    "id": "mn_global_music_010",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "CKay",
+    "facts_en": [
+      "Nigerian singer and producer",
+      "Recorded Love Nwantiti",
+      "Released Sad Romance"
+    ]
+  },
+  {
+    "id": "mn_global_music_011",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kizz Daniel",
+    "facts_en": [
+      "Nigerian singer",
+      "Recorded Buga with Tekno",
+      "Released New Era"
+    ]
+  },
+  {
+    "id": "mn_global_music_012",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Tekno",
+    "facts_en": [
+      "Nigerian singer and producer",
+      "Recorded Pana",
+      "Produced If for Davido"
+    ]
+  },
+  {
+    "id": "mn_global_music_013",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Fela Kuti",
+    "facts_en": [
+      "Nigerian Afrobeat pioneer",
+      "Played saxophone",
+      "Recorded Zombie"
+    ]
+  },
+  {
+    "id": "mn_global_music_014",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Angélique Kidjo",
+    "facts_en": [
+      "Beninese singer",
+      "Released Mother Nature",
+      "Recorded Do Yourself with Burna Boy"
+    ]
+  },
+  {
+    "id": "mn_global_music_015",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Youssou N’Dour",
+    "facts_en": [
+      "Senegalese singer",
+      "Known for mbalax",
+      "Recorded 7 Seconds with Neneh Cherry"
+    ]
+  },
+  {
+    "id": "mn_global_music_016",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Miriam Makeba",
+    "facts_en": [
+      "South African singer",
+      "Known as Mama Africa",
+      "Recorded Pata Pata"
+    ]
+  },
+  {
+    "id": "mn_global_music_017",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Hugh Masekela",
+    "facts_en": [
+      "South African trumpeter",
+      "Recorded Grazing in the Grass",
+      "Recorded Bring Him Back Home"
+    ]
+  },
+  {
+    "id": "mn_global_music_019",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Ali Farka Touré",
+    "facts_en": [
+      "Malian guitarist",
+      "Recorded Talking Timbuktu with Ry Cooder",
+      "Released Savane"
+    ]
+  },
+  {
+    "id": "mn_global_music_020",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Diamond Platnumz",
+    "facts_en": [
+      "Tanzanian singer",
+      "Known for Bongo Flava",
+      "Founded WCB Wasafi"
+    ]
+  },
+  {
+    "id": "mn_global_music_021",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Harmonize",
+    "facts_en": [
+      "Tanzanian Bongo Flava singer",
+      "Recorded Kwangwaru with Diamond Platnumz",
+      "Founded Konde Music Worldwide"
+    ]
+  },
+  {
+    "id": "mn_global_music_022",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Rayvanny",
+    "facts_en": [
+      "Tanzanian singer",
+      "Released Sound from Africa",
+      "Recorded Tetema with Diamond Platnumz"
+    ]
+  },
+  {
+    "id": "mn_global_music_024",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Bien",
+    "facts_en": [
+      "Kenyan singer",
+      "Performed with Sauti Sol",
+      "Released Alusa Why Are You Topless?"
+    ]
+  },
+  {
+    "id": "mn_global_music_025",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Sarkodie",
+    "facts_en": [
+      "Ghanaian rapper",
+      "Released Sarkology",
+      "Recorded Adonai with Castro"
+    ]
+  },
+  {
+    "id": "mn_global_music_026",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Black Sherif",
+    "facts_en": [
+      "Ghanaian singer and rapper",
+      "Released The Villain I Never Was",
+      "Recorded Kwaku the Traveller"
+    ]
+  },
+  {
+    "id": "mn_global_music_028",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Master KG",
+    "facts_en": [
+      "South African producer",
+      "Recorded Jerusalema with Nomcebo Zikode",
+      "Recorded Skeleton Move"
+    ]
+  },
+  {
+    "id": "mn_global_music_029",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Nomcebo Zikode",
+    "facts_en": [
+      "South African singer",
+      "Sang on Master KG’s Jerusalema",
+      "Recorded Xola Moya Wam"
+    ]
+  },
+  {
+    "id": "mn_global_music_030",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Koffi Olomidé",
+    "facts_en": [
+      "Congolese singer",
+      "Led Quartier Latin International",
+      "Known for soukous and rumba"
+    ]
+  },
+  {
+    "id": "mn_global_music_031",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Awilo Longomba",
+    "facts_en": [
+      "Congolese musician",
+      "Recorded Coupé Bibamba",
+      "Released Techno Soukous"
+    ]
+  },
+  {
+    "id": "mn_global_music_037",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Bruno Mars",
+    "facts_en": [
+      "American singer",
+      "Performs in Silk Sonic",
+      "Recorded Just the Way You Are"
+    ]
+  },
+  {
+    "id": "mn_global_music_039",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Usher",
+    "facts_en": [
+      "American R&B singer",
+      "Released Confessions",
+      "Recorded Yeah! with Lil Jon and Ludacris"
+    ]
+  },
+  {
+    "id": "mn_global_music_040",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Chris Brown",
+    "facts_en": [
+      "American R&B singer",
+      "Recorded Run It!",
+      "Released Exclusive"
+    ]
+  },
+  {
+    "id": "mn_global_music_043",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Tupac Shakur",
+    "facts_en": [
+      "American rapper",
+      "Released All Eyez on Me",
+      "Appeared in Juice"
+    ]
+  },
+  {
+    "id": "mn_global_music_044",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kendrick Lamar",
+    "facts_en": [
+      "American rapper",
+      "Released To Pimp a Butterfly",
+      "Won a Pulitzer Prize for DAMN."
+    ]
+  },
+  {
+    "id": "mn_global_music_045",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Nicki Minaj",
+    "facts_en": [
+      "Trinidadian-born rapper",
+      "Released Pink Friday",
+      "Recorded Super Bass"
+    ]
+  },
+  {
+    "id": "mn_global_music_051",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Whitney Houston",
+    "facts_en": [
+      "American singer",
+      "Starred in The Bodyguard",
+      "Recorded I Wanna Dance with Somebody"
+    ]
+  },
+  {
+    "id": "mn_global_music_053",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Céline Dion",
+    "facts_en": [
+      "Canadian singer",
+      "Represented Switzerland at Eurovision in 1988",
+      "Recorded My Heart Will Go On"
+    ]
+  },
+  {
+    "id": "mn_global_music_054",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Alicia Keys",
+    "facts_en": [
+      "American singer and pianist",
+      "Released Songs in A Minor",
+      "Recorded No One"
+    ]
+  },
+  {
+    "id": "mn_global_music_056",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Shakira",
+    "facts_en": [
+      "Colombian singer",
+      "Released Laundry Service",
+      "Recorded Waka Waka"
+    ]
+  },
+  {
+    "id": "mn_global_music_059",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Shaggy",
+    "facts_en": [
+      "Jamaican singer",
+      "Released Hot Shot",
+      "Recorded It Wasn’t Me with RikRok"
+    ]
+  },
+  {
+    "id": "mn_global_music_060",
+    "category_id": "global_music",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Sean Paul",
+    "facts_en": [
+      "Jamaican dancehall artist",
+      "Released Dutty Rock",
+      "Recorded Get Busy"
+    ]
   }
 ]

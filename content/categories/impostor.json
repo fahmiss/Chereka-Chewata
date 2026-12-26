@@ -38,7 +38,7 @@
     "id": "global_music",
     "name_en": "Global Music",
     "sort_order": 60,
-    "active": false,
+    "active": true,
     "name_am": "ዓለም አቀፍ ሙዚቃ"
   },
   {
