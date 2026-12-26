@@ -7243,5 +7243,365 @@
     "difficulty": "medium",
     "word_en": "Billie Jean",
     "hint_en": "Footwork"
+  },
+  {
+    "id": "imp_global_celeb_001",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "MrBeast",
+    "hint_en": "Scale",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_002",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "PewDiePie",
+    "hint_en": "Commentary",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_003",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "KSI",
+    "hint_en": "Competition",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_004",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "IShowSpeed",
+    "hint_en": "Energy",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_005",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Kai Cenat",
+    "hint_en": "Marathon",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_006",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Ninja",
+    "hint_en": "Squad",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_007",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "xQc",
+    "hint_en": "Reactions",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_008",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Khaby Lame",
+    "hint_en": "Simplicity",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_009",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Charli D’Amelio",
+    "hint_en": "Choreography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_010",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Zach King",
+    "hint_en": "Perspective",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_011",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Naomi Campbell",
+    "hint_en": "Runway",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_012",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Bella Hadid",
+    "hint_en": "Silhouette",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_013",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Gigi Hadid",
+    "hint_en": "Knitwear",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_014",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Oprah Winfrey",
+    "hint_en": "Conversation",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_015",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Gordon Ramsay",
+    "hint_en": "Standards",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_016",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Steve Harvey",
+    "hint_en": "Survey",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_017",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Kim Kardashian",
+    "hint_en": "Branding",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_018",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Kylie Jenner",
+    "hint_en": "Beauty",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_019",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Kris Jenner",
+    "hint_en": "Management",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_020",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Mark Rober",
+    "hint_en": "Experiments",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_021",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Marques Brownlee",
+    "hint_en": "Reviews",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_022",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Ryan Trahan",
+    "hint_en": "Resourcefulness",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_023",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Emma Chamberlain",
+    "hint_en": "Everyday",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_024",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Huda Kattan",
+    "hint_en": "Beauty",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_025",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "NikkieTutorials",
+    "hint_en": "Makeover",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_026",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Bretman Rock",
+    "hint_en": "Personality",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_027",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Alek Wek",
+    "hint_en": "Runway",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_028",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Iman",
+    "hint_en": "Elegance",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_029",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Tyra Banks",
+    "hint_en": "Competition",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_030",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Heidi Klum",
+    "hint_en": "Judging",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_031",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Trevor Noah",
+    "hint_en": "Commentary",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_032",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Jimmy Fallon",
+    "hint_en": "Games",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_033",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Simon Cowell",
+    "hint_en": "Auditions",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_034",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Jacksepticeye",
+    "hint_en": "Enthusiasm",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_035",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Markiplier",
+    "hint_en": "Suspense",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_036",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Pokimane",
+    "hint_en": "Community",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_037",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Lilly Singh",
+    "hint_en": "Sketches",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_038",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Nas Daily",
+    "hint_en": "Brevity",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_039",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "Dude Perfect",
+    "hint_en": "Precision",
+    "difficulty": "medium"
+  },
+  {
+    "id": "imp_global_celeb_040",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "word_en": "James Charles",
+    "hint_en": "Makeover",
+    "difficulty": "medium"
   }
 ]

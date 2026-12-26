@@ -547,7 +547,8 @@ const manNegnContent = load(resolve(root, 'src/content/manNegn.ts'));
 const visibleQuiz = quizContent.getQuizCategories().map((category) => category.id);
 assert.ok(!visibleQuiz.includes('music'));
 assert.ok(visibleQuiz.includes('ethiopian_celebrities'));
-assert.ok(!visibleQuiz.includes('global_celebrities'));
+assert.ok(visibleQuiz.includes('global_celebrities'));
+assert.ok(quizContent.countQuizQuestions({ categoryIds: ['global_celebrities'], difficulty: 'mixed', contentLanguage: 'en' }) >= 25);
 assert.deepEqual(
   migration.migrateCategoryIds('quiz', ['music'], visibleQuiz).sort(),
   ['ethiopian_music', 'global_music'],

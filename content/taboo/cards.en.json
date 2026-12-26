@@ -14527,5 +14527,605 @@
       "bassline",
       "Motown 25"
     ]
+  },
+  {
+    "id": "taboo_global_celeb_001",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "MrBeast",
+    "forbidden_en": [
+      "Jimmy Donaldson",
+      "Feastables",
+      "Beast Games",
+      "YouTube",
+      "challenges"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_002",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "PewDiePie",
+    "forbidden_en": [
+      "Felix Kjellberg",
+      "Sweden",
+      "Amnesia",
+      "Let’s Play",
+      "YouTube"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_003",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "KSI",
+    "forbidden_en": [
+      "Sidemen",
+      "PRIME",
+      "YouTube",
+      "boxing",
+      "Logan Paul"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_004",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "IShowSpeed",
+    "forbidden_en": [
+      "Darren Watkins Jr.",
+      "livestreams",
+      "football",
+      "Cristiano Ronaldo",
+      "travel"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_005",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kai Cenat",
+    "forbidden_en": [
+      "Twitch",
+      "AMP",
+      "Mafiathon",
+      "livestreams",
+      "comedy"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_006",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ninja",
+    "forbidden_en": [
+      "Tyler Blevins",
+      "Fortnite",
+      "Twitch",
+      "Mixer",
+      "battle royale"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_007",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "xQc",
+    "forbidden_en": [
+      "Félix Lengyel",
+      "Overwatch",
+      "Canada",
+      "Twitch",
+      "tank"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_008",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Khaby Lame",
+    "forbidden_en": [
+      "silent",
+      "palms",
+      "life hacks",
+      "TikTok",
+      "Senegal"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_009",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Charli D’Amelio",
+    "forbidden_en": [
+      "TikTok",
+      "dance",
+      "Dancing with the Stars",
+      "mirrorball",
+      "Hulu"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_010",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Zach King",
+    "forbidden_en": [
+      "Vine",
+      "illusions",
+      "editing",
+      "TikTok",
+      "magic"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_011",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Naomi Campbell",
+    "forbidden_en": [
+      "supermodel",
+      "London",
+      "Vogue",
+      "The Face",
+      "catwalk"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_012",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Bella Hadid",
+    "forbidden_en": [
+      "Coperni",
+      "spray-on dress",
+      "runway",
+      "Orebella",
+      "model"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_013",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Gigi Hadid",
+    "forbidden_en": [
+      "Guest in Residence",
+      "Next in Fashion",
+      "runway",
+      "Tommy Hilfiger",
+      "model"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_014",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Oprah Winfrey",
+    "forbidden_en": [
+      "OWN",
+      "talk show",
+      "book club",
+      "Chicago",
+      "interviews"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_015",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Gordon Ramsay",
+    "forbidden_en": [
+      "chef",
+      "Hell’s Kitchen",
+      "Kitchen Nightmares",
+      "MasterChef",
+      "restaurants"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_016",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Steve Harvey",
+    "forbidden_en": [
+      "Family Feud",
+      "game show",
+      "radio",
+      "Miss Universe",
+      "comedian"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_017",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kim Kardashian",
+    "forbidden_en": [
+      "SKIMS",
+      "reality television",
+      "shapewear",
+      "E!",
+      "KKW Beauty"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_018",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kylie Jenner",
+    "forbidden_en": [
+      "lip kits",
+      "Kylie Cosmetics",
+      "makeup",
+      "reality television",
+      "lip liner"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_019",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kris Jenner",
+    "forbidden_en": [
+      "producer",
+      "E!",
+      "manager",
+      "reality television",
+      "momager"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_020",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Mark Rober",
+    "forbidden_en": [
+      "engineering",
+      "NASA",
+      "glitter bomb",
+      "squirrels",
+      "CrunchLabs"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_021",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Marques Brownlee",
+    "forbidden_en": [
+      "MKBHD",
+      "smartphones",
+      "Waveform",
+      "gadgets",
+      "YouTube"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_022",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ryan Trahan",
+    "forbidden_en": [
+      "penny",
+      "road trip",
+      "YouTube",
+      "challenges",
+      "charity"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_023",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Emma Chamberlain",
+    "forbidden_en": [
+      "coffee",
+      "vlogs",
+      "Met Gala",
+      "Vogue",
+      "Anything Goes"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_024",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Huda Kattan",
+    "forbidden_en": [
+      "Huda Beauty",
+      "makeup",
+      "lashes",
+      "beauty blog",
+      "Dubai"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_025",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "NikkieTutorials",
+    "forbidden_en": [
+      "Nikkie de Jager",
+      "makeup",
+      "Netherlands",
+      "Power of Makeup",
+      "Eurovision"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_026",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Bretman Rock",
+    "forbidden_en": [
+      "Vine",
+      "makeup",
+      "MTV",
+      "Hawaii",
+      "YouTube"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_027",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Alek Wek",
+    "forbidden_en": [
+      "South Sudan",
+      "model",
+      "Chanel",
+      "Vogue",
+      "humanitarian"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_028",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Iman",
+    "forbidden_en": [
+      "Somalia",
+      "cosmetics",
+      "runway",
+      "model",
+      "Iman Cosmetics"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_029",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Tyra Banks",
+    "forbidden_en": [
+      "America’s Next Top Model",
+      "runway",
+      "Smize",
+      "talk show",
+      "modeling"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_030",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Heidi Klum",
+    "forbidden_en": [
+      "Project Runway",
+      "Germany",
+      "America’s Got Talent",
+      "fashion",
+      "model"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_031",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Trevor Noah",
+    "forbidden_en": [
+      "South Africa",
+      "The Daily Show",
+      "Born a Crime",
+      "comedy",
+      "Grammys"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_032",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jimmy Fallon",
+    "forbidden_en": [
+      "Tonight Show",
+      "NBC",
+      "Saturday Night Live",
+      "lip sync",
+      "talk show"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_033",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Simon Cowell",
+    "forbidden_en": [
+      "The X Factor",
+      "judging",
+      "Britain’s Got Talent",
+      "American Idol",
+      "Syco"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_034",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jacksepticeye",
+    "forbidden_en": [
+      "Seán McLoughlin",
+      "Ireland",
+      "gaming",
+      "Thankmas",
+      "YouTube"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_035",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Markiplier",
+    "forbidden_en": [
+      "Mark Fischbach",
+      "horror games",
+      "Five Nights at Freddy’s",
+      "YouTube",
+      "In Space"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_036",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Pokimane",
+    "forbidden_en": [
+      "Imane Anys",
+      "Twitch",
+      "OfflineTV",
+      "gaming",
+      "Morocco"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_037",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Lilly Singh",
+    "forbidden_en": [
+      "Superwoman",
+      "YouTube",
+      "Canada",
+      "late night",
+      "NBC"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_038",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Nas Daily",
+    "forbidden_en": [
+      "Nuseir Yassin",
+      "one minute",
+      "travel",
+      "Facebook",
+      "videos"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_039",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Dude Perfect",
+    "forbidden_en": [
+      "trick shots",
+      "YouTube",
+      "Texas",
+      "sports",
+      "stereotypes"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_celeb_040",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "target_en": "James Charles",
+    "forbidden_en": [
+      "makeup",
+      "CoverGirl",
+      "YouTube",
+      "beauty",
+      "tutorials"
+    ],
+    "difficulty": "medium"
   }
 ]

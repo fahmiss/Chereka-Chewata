@@ -13,6 +13,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
     'ethiopian_movies_tv',
     'global_music',
     'global_movies_tv',
+    'global_celebrities',
   ],
   insider: [
     'ethiopian_celebrities',
@@ -20,6 +21,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
     'ethiopian_movies_tv',
     'global_music',
     'global_movies_tv',
+    'global_celebrities',
   ],
   taboo: [
     'ethiopian_celebrities',
@@ -27,6 +29,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
     'ethiopian_movies_tv',
     'global_music',
     'global_movies_tv',
+    'global_celebrities',
   ],
   quiz: [
     'ethiopian_music',
@@ -50,6 +53,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
     'ethiopian_celebrities',
     'global_music',
     'global_movies_tv',
+    'global_celebrities',
   ],
 };
 

@@ -53,7 +53,7 @@
     "name_en": "Global Celebrities & Influencers",
     "name_am": "ዓለም አቀፍ ታዋቂዎች እና ተጽዕኖ ፈጣሪዎች",
     "sort_order": 8,
-    "active": false
+    "active": true
   },
   {
     "id": "general_knowledge",

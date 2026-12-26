@@ -1796,7 +1796,7 @@
   {
     "id": "mn_mrbeast",
     "name_en": "MrBeast",
-    "category_id": "world_famous",
+    "category_id": "global_celebrities",
     "facts_en": [
       "Real person",
       "YouTube creator",
@@ -1809,7 +1809,7 @@
   {
     "id": "mn_ramsay",
     "name_en": "Gordon Ramsay",
-    "category_id": "world_famous",
+    "category_id": "global_celebrities",
     "facts_en": [
       "Real person",
       "British chef",
@@ -1822,7 +1822,7 @@
   {
     "id": "mn_oprah",
     "name_en": "Oprah Winfrey",
-    "category_id": "world_famous",
+    "category_id": "global_celebrities",
     "facts_en": [
       "Real person",
       "American TV host",
@@ -4424,6 +4424,366 @@
       "Jamaican dancehall artist",
       "Released Dutty Rock",
       "Recorded Get Busy"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_002",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "PewDiePie",
+    "facts_en": [
+      "Swedish video creator",
+      "Became known through gaming commentary",
+      "Posted Let’s Plays of Amnesia"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_003",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "KSI",
+    "facts_en": [
+      "Co-founded the Sidemen",
+      "Co-founded PRIME with Logan Paul",
+      "Competed in influencer boxing"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_004",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "IShowSpeed",
+    "facts_en": [
+      "Known for livestreams and travel broadcasts",
+      "Incorporates football into his content",
+      "Publicly supports Cristiano Ronaldo"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_005",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kai Cenat",
+    "facts_en": [
+      "Streams on Twitch",
+      "A member of AMP",
+      "Ran the Mafiathon streaming marathons"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_006",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Ninja",
+    "facts_en": [
+      "Known for streaming Fortnite",
+      "Streamed on Mixer",
+      "Public name of Tyler Blevins"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_007",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "xQc",
+    "facts_en": [
+      "Canadian livestreamer",
+      "Former professional Overwatch player",
+      "Public name of Félix Lengyel"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_008",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Khaby Lame",
+    "facts_en": [
+      "Born in Senegal",
+      "Built a career in Italy",
+      "Known for wordless reactions to elaborate life hacks"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_009",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Charli D’Amelio",
+    "facts_en": [
+      "Known for short dance videos",
+      "Won Dancing with the Stars with Mark Ballas",
+      "Appeared in The D’Amelio Show"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_010",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Zach King",
+    "facts_en": [
+      "Known for video illusions",
+      "Made short videos on Vine",
+      "Uses editing to create visual magic tricks"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_011",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Naomi Campbell",
+    "facts_en": [
+      "British fashion model",
+      "Appeared on the cover of French Vogue",
+      "Served as a coach on The Face"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_012",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Bella Hadid",
+    "facts_en": [
+      "Fashion model",
+      "Wore Coperni’s spray-on dress on the runway",
+      "Launched Orebella"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_013",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Gigi Hadid",
+    "facts_en": [
+      "Founded Guest in Residence",
+      "Co-hosted Next in Fashion",
+      "Collaborated with Tommy Hilfiger on fashion collections"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_016",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Steve Harvey",
+    "facts_en": [
+      "Hosted Family Feud",
+      "Hosted Miss Universe",
+      "Hosts a radio morning show"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_017",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kim Kardashian",
+    "facts_en": [
+      "Co-founded SKIMS",
+      "Appeared on Keeping Up with the Kardashians",
+      "Launched KKW Beauty"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_018",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kylie Jenner",
+    "facts_en": [
+      "Launched Kylie Cosmetics",
+      "Started with lip kits",
+      "Appeared on Keeping Up with the Kardashians"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_019",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kris Jenner",
+    "facts_en": [
+      "Executive produced Keeping Up with the Kardashians",
+      "Known for managing entertainment careers",
+      "Appeared on The Kardashians"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_020",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Mark Rober",
+    "facts_en": [
+      "Worked as a NASA engineer",
+      "Made engineering videos about squirrel obstacle courses",
+      "Founded CrunchLabs"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_021",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Marques Brownlee",
+    "facts_en": [
+      "Known online as MKBHD",
+      "Reviews consumer technology",
+      "Co-hosts Waveform"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_022",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Ryan Trahan",
+    "facts_en": [
+      "Known for travel challenge videos",
+      "Made a series starting with one penny",
+      "Raised money for Feeding America through the series"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_023",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Emma Chamberlain",
+    "facts_en": [
+      "Known for YouTube vlogs",
+      "Founded Chamberlain Coffee",
+      "Hosts Anything Goes"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_024",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Huda Kattan",
+    "facts_en": [
+      "Founded Huda Beauty",
+      "Started as a beauty blogger",
+      "Launched false lashes as an early product"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_025",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "NikkieTutorials",
+    "facts_en": [
+      "Dutch makeup creator",
+      "Made The Power of Makeup video",
+      "Co-hosted Eurovision in 2021"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_026",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Bretman Rock",
+    "facts_en": [
+      "Beauty creator and entertainer",
+      "Made comedy videos on Vine",
+      "Starred in MTV Following: Bretman Rock"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_027",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Alek Wek",
+    "facts_en": [
+      "Born in what is now South Sudan",
+      "Walked major fashion runways",
+      "Closed a Chanel haute couture show in 2004"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_028",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Iman",
+    "facts_en": [
+      "Born in Somalia",
+      "Became an international fashion model",
+      "Founded Iman Cosmetics"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_029",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Tyra Banks",
+    "facts_en": [
+      "Created America’s Next Top Model",
+      "Hosted The Tyra Banks Show",
+      "Worked as a fashion model"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_030",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Heidi Klum",
+    "facts_en": [
+      "German model and presenter",
+      "Hosted Project Runway",
+      "Judged America’s Got Talent"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_031",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Trevor Noah",
+    "facts_en": [
+      "South African comedian",
+      "Hosted The Daily Show",
+      "Wrote Born a Crime"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_032",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jimmy Fallon",
+    "facts_en": [
+      "Hosted The Tonight Show",
+      "Was a Saturday Night Live cast member",
+      "Hosted Late Night on NBC"
+    ]
+  },
+  {
+    "id": "mn_global_celeb_033",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Simon Cowell",
+    "facts_en": [
+      "Created The X Factor",
+      "Judged American Idol",
+      "Judged Britain’s Got Talent"
     ]
   }
 ]

@@ -7,21 +7,21 @@ Bundled decks live under [`content/`](content/). Loaders in [`src/content/`](src
 | Game | Path | Status |
 |---|---|---|
 | Impostor categories | `content/categories/impostor.json` | Visible entertainment split; thin decks stay inactive |
-| Impostor words | `content/impostor/words.en.json` | 692 |
+| Impostor words | `content/impostor/words.en.json` | 732 |
 | Who’s the Liar categories | `content/categories/whos_the_liar.json` | 9 with `name_am` |
 | Who’s the Liar pairs | `content/whos_the_liar/pairs.en.json` | 231 |
 | Taboo categories | `content/categories/taboo.json` | Visible entertainment split; thin decks stay inactive |
-| Taboo cards | `content/taboo/cards.en.json` | 739 |
+| Taboo cards | `content/taboo/cards.en.json` | 779 |
 | Most Likely categories | `content/categories/most_likely.json` | 7 with `name_am` |
 | Most Likely prompts | `content/most_likely/prompts.en.json` | 266 |
 | Would You Rather categories | `content/categories/would_you_rather.json` | 10 with `name_am` |
 | Would You Rather dilemmas | `content/would_you_rather/dilemmas.en.json` | 257 |
 | Bomb categories | `content/categories/bomb.json` | Ethiopian/global music and movies; thin decks stay inactive |
-| Bomb category prompts | `content/bomb/cards.json` | 256 |
+| Bomb category prompts | `content/bomb/cards.json` | 271 |
 | Quiz categories | `content/categories/quiz.json` | Knowledge subjects plus Ethiopian/global music and movies |
-| Quiz questions | `content/quiz/questions.json` | 1063 |
+| Quiz questions | `content/quiz/questions.json` | 1088 |
 | Gimbar own cards | `content/gimbar/cards.en.json` | 313 silent-acting cards. Gembar no longer inherits Impostor or Taboo automatically. |
-| Man Negn identities | `content/man_negn/identities.en.json` | 349 |
+| Man Negn identities | `content/man_negn/identities.en.json` | 379 |
 
 ## Category taxonomy
 

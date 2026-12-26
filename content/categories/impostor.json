@@ -49,6 +49,13 @@
     "name_am": "ዓለም አቀፍ ፊልም እና ቲቪ"
   },
   {
+    "id": "global_celebrities",
+    "name_en": "Global Celebrities & Influencers",
+    "sort_order": 75,
+    "active": true,
+    "name_am": "ዓለም አቀፍ ታዋቂዎች እና ተጽዕኖ ፈጣሪዎች"
+  },
+  {
     "id": "everyday_life",
     "name_en": "Everyday Life",
     "sort_order": 80,

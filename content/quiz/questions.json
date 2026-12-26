@@ -6064,7 +6064,7 @@
       "Lexi"
     ],
     "explanation_en": "Zendaya plays Rue Bennett in Euphoria, a role that earned her two Lead Actress Emmys.",
-    "category_id": "global_celebrities",
+    "category_id": "global_movies_tv",
     "difficulty": "easy",
     "tags": [
       "television",
@@ -6336,7 +6336,7 @@
     "source_url": "https://www.grammy.com/news",
     "source_license": null,
     "verified_at": "2026-10-31",
-    "active": true,
+    "active": false,
     "id": "quiz_pub_012",
     "question_en": "Which artist has the most Grammy Awards of all time?",
     "correct_answer_en": "Beyoncé",
@@ -6410,7 +6410,7 @@
       "Canada"
     ],
     "explanation_en": "Adele Adkins was born in Tottenham, London, England.",
-    "category_id": "global_celebrities",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -6474,7 +6474,7 @@
       "Jay-Z"
     ],
     "explanation_en": "Eminem’s full name is Marshall Bruce Mathers III.",
-    "category_id": "global_celebrities",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -7692,7 +7692,7 @@
       "Billie Eilish"
     ],
     "explanation_en": "Taylor Swift’s Eras Tour celebrated her albums across her career eras.",
-    "category_id": "global_celebrities",
+    "category_id": "global_music",
     "difficulty": "easy",
     "tags": [
       "music",
@@ -14721,7 +14721,7 @@
       "Adele"
     ],
     "explanation_en": "Beyoncé is widely nicknamed Queen Bey by fans and the media.",
-    "category_id": "global_celebrities",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14784,7 +14784,7 @@
       "Jonas Brothers"
     ],
     "explanation_en": "Harry Styles and Zayn Malik were both members of One Direction.",
-    "category_id": "global_celebrities",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -14944,21 +14944,21 @@
   },
   {
     "id": "quiz_pub_449",
-    "question_en": "What reality show features families and the Kardashian name?",
-    "correct_answer_en": "Keeping Up with the Kardashians",
+    "question_en": "Which US cable network originally aired Keeping Up with the Kardashians?",
+    "correct_answer_en": "E!",
     "incorrect_answers_en": [
-      "The Osbournes",
-      "Jersey Shore",
-      "The Real Housewives of Beverly Hills"
+      "Bravo",
+      "Lifetime",
+      "TLC"
     ],
-    "explanation_en": "Keeping Up with the Kardashians followed the personal and business lives of the Kardashian-Jenner family.",
+    "explanation_en": "The original reality series aired on E!.",
     "category_id": "global_celebrities",
     "difficulty": "medium",
     "active": true,
-    "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
-    "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
+    "source_name": "Forbes interview with Kris Jenner",
+    "source_url": "https://tollbit.forbes.com/sites/danschawbel/2012/01/17/kris-jenner-on-building-the-kardashian-family-brand/",
     "source_license": null,
-    "verified_at": "2026-10-31",
+    "verified_at": "2026-12-26",
     "tags": [
       "Celebrity"
     ]
@@ -15143,7 +15143,7 @@
     "explanation_en": "Rapper and entrepreneur Jay-Z married Beyoncé in 2008.",
     "category_id": "global_celebrities",
     "difficulty": "medium",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -23299,6 +23299,556 @@
     "difficulty": "easy",
     "tags": [
       "music"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_001",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which YouTube creator launched Feastables?",
+    "correct_answer_en": "MrBeast",
+    "incorrect_answers_en": [
+      "Mark Rober",
+      "KSI",
+      "Ryan Trahan"
+    ],
+    "explanation_en": "Feastables is the snack brand launched by MrBeast.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_002",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator became known through comedic Let’s Plays of horror games such as Amnesia?",
+    "correct_answer_en": "PewDiePie",
+    "incorrect_answers_en": [
+      "Ninja",
+      "Kai Cenat",
+      "Marques Brownlee"
+    ],
+    "explanation_en": "PewDiePie made Amnesia playthroughs during his early YouTube career.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_003",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which YouTube group did KSI help start?",
+    "correct_answer_en": "The Sidemen",
+    "incorrect_answers_en": [
+      "AMP",
+      "OfflineTV",
+      "Dude Perfect"
+    ],
+    "explanation_en": "KSI is one of the founders of the Sidemen.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_004",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which streamer ran the Mafiathon livestream events?",
+    "correct_answer_en": "Kai Cenat",
+    "incorrect_answers_en": [
+      "IShowSpeed",
+      "xQc",
+      "Ninja"
+    ],
+    "explanation_en": "The Mafiathon is a series of livestream marathons run by Kai Cenat.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_005",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Before becoming a full-time streamer, which game did xQc play professionally?",
+    "correct_answer_en": "Overwatch",
+    "incorrect_answers_en": [
+      "Counter-Strike",
+      "League of Legends",
+      "Rocket League"
+    ],
+    "explanation_en": "xQc played tank in professional Overwatch.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_006",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator is known for wordless reactions that simplify overcomplicated life hacks?",
+    "correct_answer_en": "Khaby Lame",
+    "incorrect_answers_en": [
+      "Zach King",
+      "Nas Daily",
+      "Mark Rober"
+    ],
+    "explanation_en": "Khaby Lame uses silent gestures to show a simpler way to do everyday tasks.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "TIME100 Creators",
+    "source_url": "https://time.com/collections/time100-creators-2025/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_007",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator won Dancing with the Stars alongside Mark Ballas in 2022?",
+    "correct_answer_en": "Charli D’Amelio",
+    "incorrect_answers_en": [
+      "JoJo Siwa",
+      "Addison Rae",
+      "Emma Chamberlain"
+    ],
+    "explanation_en": "Charli D’Amelio and Mark Ballas won season 31.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_008",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator is known for using clever edits to make everyday objects seem to disappear or transform?",
+    "correct_answer_en": "Zach King",
+    "incorrect_answers_en": [
+      "Ryan Trahan",
+      "Marques Brownlee",
+      "Nas Daily"
+    ],
+    "explanation_en": "Zach King makes short visual illusions through camera work and editing.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_009",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which model wore the dress that Coperni sprayed on during its Paris runway show?",
+    "correct_answer_en": "Bella Hadid",
+    "incorrect_answers_en": [
+      "Gigi Hadid",
+      "Naomi Campbell",
+      "Kendall Jenner"
+    ],
+    "explanation_en": "Coperni’s spring 2023 runway show ended with a dress sprayed onto Bella Hadid.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Vogue",
+    "source_url": "https://www.vogue.com/article/a-spray-on-dress-and-a-solid-gold-bag-coperni-goes-after-gen-z-with-novelty-and-fun",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_010",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which model joined Tan France as co-host for season two of Next in Fashion?",
+    "correct_answer_en": "Gigi Hadid",
+    "incorrect_answers_en": [
+      "Bella Hadid",
+      "Tyra Banks",
+      "Heidi Klum"
+    ],
+    "explanation_en": "Gigi Hadid co-hosted the second season with Tan France.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Netflix Media Center",
+    "source_url": "https://media.netflix.com/en/only-on-netflix/81026300",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_011",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which host launched a book club as part of her daytime talk show?",
+    "correct_answer_en": "Oprah Winfrey",
+    "incorrect_answers_en": [
+      "Ellen DeGeneres",
+      "Tyra Banks",
+      "Kelly Clarkson"
+    ],
+    "explanation_en": "Oprah’s Book Club started on her daytime program.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Oprah’s Book Club",
+    "source_url": "https://www.oprah.com/oprahsbookclub/how-oprahs-book-club-came-to-be",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_012",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "On which Gordon Ramsay show does he help struggling restaurant owners?",
+    "correct_answer_en": "Kitchen Nightmares",
+    "incorrect_answers_en": [
+      "MasterChef",
+      "Hell’s Kitchen",
+      "The F Word"
+    ],
+    "explanation_en": "In Kitchen Nightmares, Ramsay works with struggling restaurants and their teams.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Gordon Ramsay",
+    "source_url": "https://www.gordonramsay.com/gr/tv/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_013",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which game show has Steve Harvey hosted, where teams try to guess popular survey answers?",
+    "correct_answer_en": "Family Feud",
+    "incorrect_answers_en": [
+      "Hollywood Squares",
+      "Wheel of Fortune",
+      "The Price Is Right"
+    ],
+    "explanation_en": "Family Feud asks contestants to guess answers given by a survey group.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "ABC",
+    "source_url": "https://abc.com/cast/3b73e146-30aa-4815-a447-ecb1e188b1b1",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_014",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which reality TV personality co-founded the clothing brand SKIMS?",
+    "correct_answer_en": "Kim Kardashian",
+    "incorrect_answers_en": [
+      "Kylie Jenner",
+      "Kris Jenner",
+      "Khloé Kardashian"
+    ],
+    "explanation_en": "Kim Kardashian co-founded SKIMS, which began with shapewear.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Forbes",
+    "source_url": "https://tollbit.forbes.com/sites/jemimamcevoy/2022/06/14/keeping-up-with-the-kardashians-meet-the-woman-who-made-a-fortune-helping-build-the-familys-billion-dollar-business-empire",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_015",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "What type of product did Kylie Cosmetics first become known for?",
+    "correct_answer_en": "Lip kits",
+    "incorrect_answers_en": [
+      "Foundation palettes",
+      "False lashes",
+      "Nail polish"
+    ],
+    "explanation_en": "The brand launched with lip kits pairing lipstick and liner.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Forbes",
+    "source_url": "https://tollbit.forbes.com/profile/kylie-jenner/?list=celebrities",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_016",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which former NASA engineer founded CrunchLabs?",
+    "correct_answer_en": "Mark Rober",
+    "incorrect_answers_en": [
+      "Marques Brownlee",
+      "Zach King",
+      "Ryan Trahan"
+    ],
+    "explanation_en": "CrunchLabs is Mark Rober’s engineering education company.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Mark Rober",
+    "source_url": "https://www.youtube.com/watch?v=-k-V3ESHcfA",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_017",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "The tech reviewer known as MKBHD is better known by which full name?",
+    "correct_answer_en": "Marques Brownlee",
+    "incorrect_answers_en": [
+      "Austin Evans",
+      "Linus Sebastian",
+      "Dave Lee"
+    ],
+    "explanation_en": "MKBHD is Marques Brownlee’s online name.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Marques Brownlee",
+    "source_url": "https://www.youtube.com/watch?v=oZVLZDBLROs",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_018",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator started a travel challenge with one penny to raise money for Feeding America?",
+    "correct_answer_en": "Ryan Trahan",
+    "incorrect_answers_en": [
+      "Mark Rober",
+      "MrBeast",
+      "Nas Daily"
+    ],
+    "explanation_en": "Ryan Trahan’s penny challenge supported Feeding America.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_019",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which creator launched a coffee brand and hosts the podcast Anything Goes?",
+    "correct_answer_en": "Emma Chamberlain",
+    "incorrect_answers_en": [
+      "Lilly Singh",
+      "Charli D’Amelio",
+      "Bretman Rock"
+    ],
+    "explanation_en": "Emma Chamberlain founded Chamberlain Coffee and hosts Anything Goes.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_020",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which cosmetics founder started out blogging about makeup and launched her brand with false lashes?",
+    "correct_answer_en": "Huda Kattan",
+    "incorrect_answers_en": [
+      "Iman",
+      "Kylie Jenner",
+      "Rihanna"
+    ],
+    "explanation_en": "Huda Kattan launched Huda Beauty after building an audience as a beauty blogger.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": "Forbes",
+    "source_url": "https://tollbit.forbes.com/sites/alexandrasternlicht/2022/09/06/top-creators-2022",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_celeb_new_021",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which YouTube makeup creator co-hosted the Eurovision Song Contest in Rotterdam in 2021?",
+    "correct_answer_en": "NikkieTutorials",
+    "incorrect_answers_en": [
+      "Bretman Rock",
+      "James Charles",
+      "Huda Kattan"
+    ],
+    "explanation_en": "Nikkie de Jager, known as NikkieTutorials, was one of the hosts of Eurovision 2021.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_022",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which Somali-born model launched a cosmetics line under her own name?",
+    "correct_answer_en": "Iman",
+    "incorrect_answers_en": [
+      "Alek Wek",
+      "Naomi Campbell",
+      "Adut Akech"
+    ],
+    "explanation_en": "Iman founded Iman Cosmetics to offer more shades for women of color.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_023",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which model created America’s Next Top Model?",
+    "correct_answer_en": "Tyra Banks",
+    "incorrect_answers_en": [
+      "Heidi Klum",
+      "Naomi Campbell",
+      "Gigi Hadid"
+    ],
+    "explanation_en": "Tyra Banks created and hosted America’s Next Top Model.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_024",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which former Daily Show host wrote Born a Crime?",
+    "correct_answer_en": "Trevor Noah",
+    "incorrect_answers_en": [
+      "Jon Stewart",
+      "Stephen Colbert",
+      "Hasan Minhaj"
+    ],
+    "explanation_en": "Born a Crime is Trevor Noah’s memoir.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
+    ],
+    "source_name": null,
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_celeb_new_025",
+    "category_id": "global_celebrities",
+    "active": true,
+    "question_en": "Which judge created the original UK version of The X Factor?",
+    "correct_answer_en": "Simon Cowell",
+    "incorrect_answers_en": [
+      "Louis Walsh",
+      "Gary Barlow",
+      "David Walliams"
+    ],
+    "explanation_en": "Simon Cowell created The X Factor, which began in the UK.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment",
+      "celebrity"
     ],
     "source_name": null,
     "source_url": null,

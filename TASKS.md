@@ -21,7 +21,7 @@ _Last updated: 2026-12-26._
 - [ ] Expand Ethiopian Celebrities & Influencers in Bomb before enabling the category
 - [x] Import and validate the Global Movies & TV expansion
 - [x] Import and validate the Global Music expansion
-- [ ] Expand Global Celebrities & Influencers
+- [x] Import and validate the Global Celebrities & Influencers expansion
 - [ ] Deploy and playtest the entertainment expansion
 
 ### Playtest fixes (2026-12-25)

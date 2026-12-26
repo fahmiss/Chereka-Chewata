@@ -556,7 +556,7 @@
     "tags": [
       "Couples"
     ],
-    "active": true
+    "active": false
   },
   {
     "id": "bomb_sport_001",
@@ -2073,5 +2073,110 @@
     "active": true,
     "content_level": "family",
     "prompt_en": "Name international music festivals"
+  },
+  {
+    "id": "bomb_global_celeb_001",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name YouTube creators known for challenges"
+  },
+  {
+    "id": "bomb_global_celeb_002",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name creators known for livestreaming video games"
+  },
+  {
+    "id": "bomb_global_celeb_003",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name tech reviewers on YouTube"
+  },
+  {
+    "id": "bomb_global_celeb_004",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name creators known for comedy sketches online"
+  },
+  {
+    "id": "bomb_global_celeb_005",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name creators known for makeup tutorials"
+  },
+  {
+    "id": "bomb_global_celeb_006",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name fashion models"
+  },
+  {
+    "id": "bomb_global_celeb_007",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name television chefs"
+  },
+  {
+    "id": "bomb_global_celeb_008",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name hosts of television game shows"
+  },
+  {
+    "id": "bomb_global_celeb_009",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name late-night talk show hosts"
+  },
+  {
+    "id": "bomb_global_celeb_010",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name hosts of daytime talk shows"
+  },
+  {
+    "id": "bomb_global_celeb_011",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name judges on televised talent competitions"
+  },
+  {
+    "id": "bomb_global_celeb_012",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name reality competition shows about cooking"
+  },
+  {
+    "id": "bomb_global_celeb_013",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name reality competition shows about fashion"
+  },
+  {
+    "id": "bomb_global_celeb_014",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name celebrities who launched beauty brands"
+  },
+  {
+    "id": "bomb_global_celeb_015",
+    "category_id": "global_celebrities",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name podcasts hosted by celebrities"
   }
 ]
