@@ -3465,5 +3465,485 @@
       "veteran entertainer"
     ],
     "content_level": "family"
+  },
+  {
+    "id": "mn_global_screen_079",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Brad Pitt",
+    "facts_en": [
+      "Played Tyler Durden",
+      "played Rusty Ryan",
+      "played Achilles in Troy"
+    ]
+  },
+  {
+    "id": "mn_global_screen_080",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Morgan Freeman",
+    "facts_en": [
+      "Played Red in Shawshank",
+      "played Somerset in Se7en",
+      "won an acting Oscar for Million Dollar Baby"
+    ]
+  },
+  {
+    "id": "mn_global_screen_081",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Samuel L. Jackson",
+    "facts_en": [
+      "Played Nick Fury",
+      "played Jules Winnfield",
+      "played Mace Windu"
+    ]
+  },
+  {
+    "id": "mn_global_screen_082",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Denzel Washington",
+    "facts_en": [
+      "Played Alonzo Harris",
+      "played Robert McCall",
+      "played Malcolm X"
+    ]
+  },
+  {
+    "id": "mn_global_screen_083",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kevin Hart",
+    "facts_en": [
+      "Performs stand-up",
+      "played an avatar in Jumanji",
+      "starred alongside Ice Cube in Ride Along"
+    ]
+  },
+  {
+    "id": "mn_global_screen_084",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Vin Diesel",
+    "facts_en": [
+      "Played Dominic Toretto",
+      "voiced Groot",
+      "played Riddick"
+    ]
+  },
+  {
+    "id": "mn_global_screen_085",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jason Statham",
+    "facts_en": [
+      "Played Frank Martin",
+      "played Chev Chelios",
+      "starred in The Meg"
+    ]
+  },
+  {
+    "id": "mn_global_screen_086",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Keanu Reeves",
+    "facts_en": [
+      "Played Neo",
+      "played John Wick",
+      "played Jack Traven in Speed"
+    ]
+  },
+  {
+    "id": "mn_global_screen_087",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Johnny Depp",
+    "facts_en": [
+      "Played Jack Sparrow",
+      "played Edward Scissorhands",
+      "played Willy Wonka in the 2005 film"
+    ]
+  },
+  {
+    "id": "mn_global_screen_088",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jim Carrey",
+    "facts_en": [
+      "Played the title role in Ace Ventura",
+      "played Truman Burbank",
+      "played the Grinch"
+    ]
+  },
+  {
+    "id": "mn_global_screen_089",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Rowan Atkinson",
+    "facts_en": [
+      "Played Mr. Bean",
+      "led Blackadder",
+      "played Johnny English"
+    ]
+  },
+  {
+    "id": "mn_global_screen_090",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Adam Sandler",
+    "facts_en": [
+      "Played Happy Gilmore",
+      "played Bobby Boucher",
+      "played Howard Ratner"
+    ]
+  },
+  {
+    "id": "mn_global_screen_091",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Robert Downey Jr.",
+    "facts_en": [
+      "Played Tony Stark",
+      "played Sherlock Holmes in the 2009 film",
+      "won an acting Oscar for Oppenheimer"
+    ]
+  },
+  {
+    "id": "mn_global_screen_092",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Chris Evans",
+    "facts_en": [
+      "Played Steve Rogers",
+      "played Johnny Storm in the 2005 Fantastic Four",
+      "played Ransom in Knives Out"
+    ]
+  },
+  {
+    "id": "mn_global_screen_093",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Chris Hemsworth",
+    "facts_en": [
+      "Played Thor",
+      "played Tyler Rake",
+      "played James Hunt in Rush"
+    ]
+  },
+  {
+    "id": "mn_global_screen_094",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Tom Holland",
+    "facts_en": [
+      "Played Peter Parker in the Marvel Cinematic Universe",
+      "Played Nathan Drake in Uncharted",
+      "Performed in Billy Elliot the Musical"
+    ]
+  },
+  {
+    "id": "mn_global_screen_095",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Christian Bale",
+    "facts_en": [
+      "Played Batman in Nolan’s trilogy",
+      "played Patrick Bateman",
+      "won an acting Oscar for The Fighter"
+    ]
+  },
+  {
+    "id": "mn_global_screen_096",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Heath Ledger",
+    "facts_en": [
+      "Played the Joker in The Dark Knight",
+      "played Ennis Del Mar",
+      "played Patrick Verona"
+    ]
+  },
+  {
+    "id": "mn_global_screen_097",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Sylvester Stallone",
+    "facts_en": [
+      "Played Rocky Balboa",
+      "played John Rambo",
+      "played Barney Ross"
+    ]
+  },
+  {
+    "id": "mn_global_screen_098",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Arnold Schwarzenegger",
+    "facts_en": [
+      "Played the Terminator",
+      "played Dutch in Predator",
+      "played Conan"
+    ]
+  },
+  {
+    "id": "mn_global_screen_099",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Bruce Lee",
+    "facts_en": [
+      "Played Kato in The Green Hornet",
+      "Starred in Enter the Dragon",
+      "Developed Jeet Kune Do"
+    ]
+  },
+  {
+    "id": "mn_global_screen_100",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jet Li",
+    "facts_en": [
+      "Practiced competitive wushu",
+      "played Wong Fei-hung",
+      "played Nameless in Hero"
+    ]
+  },
+  {
+    "id": "mn_global_screen_101",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Paul Walker",
+    "facts_en": [
+      "Played Brian O’Conner",
+      "appeared in Eight Below",
+      "appeared in Into the Blue"
+    ]
+  },
+  {
+    "id": "mn_global_screen_102",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jack Black",
+    "facts_en": [
+      "Played Dewey Finn",
+      "voiced Po",
+      "voiced Bowser in The Super Mario Bros. Movie"
+    ]
+  },
+  {
+    "id": "mn_global_screen_103",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Aamir Khan",
+    "facts_en": [
+      "Played Rancho",
+      "played Mahavir Singh Phogat",
+      "played Bhuvan in Lagaan"
+    ]
+  },
+  {
+    "id": "mn_global_screen_104",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Salman Khan",
+    "facts_en": [
+      "Played Chulbul Pandey",
+      "played Bajrangi",
+      "hosted Bigg Boss"
+    ]
+  },
+  {
+    "id": "mn_global_screen_105",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Amitabh Bachchan",
+    "facts_en": [
+      "Played Jai in Sholay",
+      "played Vijay in Deewaar",
+      "hosted Kaun Banega Crorepati"
+    ]
+  },
+  {
+    "id": "mn_global_screen_106",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jennifer Aniston",
+    "facts_en": [
+      "Played Rachel Green",
+      "played Alex Levy",
+      "appeared in Marley & Me"
+    ]
+  },
+  {
+    "id": "mn_global_screen_107",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jennifer Lawrence",
+    "facts_en": [
+      "Played Katniss Everdeen",
+      "played Mystique",
+      "won an acting Oscar for Silver Linings Playbook"
+    ]
+  },
+  {
+    "id": "mn_global_screen_108",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Emma Watson",
+    "facts_en": [
+      "Played Hermione Granger",
+      "played Belle in the 2017 film",
+      "played Meg March in the 2019 Little Women"
+    ]
+  },
+  {
+    "id": "mn_global_screen_109",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Scarlett Johansson",
+    "facts_en": [
+      "Played Natasha Romanoff",
+      "played Charlotte in Lost in Translation",
+      "played Lucy"
+    ]
+  },
+  {
+    "id": "mn_global_screen_110",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Margot Robbie",
+    "facts_en": [
+      "Played Barbie",
+      "played Harley Quinn",
+      "portrayed Tonya Harding"
+    ]
+  },
+  {
+    "id": "mn_global_screen_111",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Zendaya",
+    "facts_en": [
+      "Played Rue Bennett",
+      "played MJ in the MCU",
+      "played Chani"
+    ]
+  },
+  {
+    "id": "mn_global_screen_112",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Kate Winslet",
+    "facts_en": [
+      "Played Rose in Titanic",
+      "won an acting Oscar for The Reader",
+      "played Mare Sheehan"
+    ]
+  },
+  {
+    "id": "mn_global_screen_113",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Sandra Bullock",
+    "facts_en": [
+      "Played Annie in Speed",
+      "played Ryan Stone in Gravity",
+      "played Gracie Hart"
+    ]
+  },
+  {
+    "id": "mn_global_screen_114",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Julia Roberts",
+    "facts_en": [
+      "Played Vivian Ward",
+      "won an acting Oscar for Erin Brockovich",
+      "played Anna Scott"
+    ]
+  },
+  {
+    "id": "mn_global_screen_115",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Deepika Padukone",
+    "facts_en": [
+      "Played Shantipriya",
+      "played the lead in Piku",
+      "played Rubai in Pathaan"
+    ]
+  },
+  {
+    "id": "mn_global_screen_116",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Priyanka Chopra",
+    "facts_en": [
+      "Played Alex Parrish",
+      "played Nadia Sinh",
+      "won Miss World in 2000"
+    ]
+  },
+  {
+    "id": "mn_global_screen_117",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Millie Bobby Brown",
+    "facts_en": [
+      "Played Eleven",
+      "played Enola Holmes",
+      "played Madison Russell in Godzilla: King of the Monsters"
+    ]
+  },
+  {
+    "id": "mn_global_screen_118",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "name_en": "Jenna Ortega",
+    "facts_en": [
+      "Played Wednesday Addams",
+      "played Tara Carpenter",
+      "played Astrid in Beetlejuice Beetlejuice"
+    ]
   }
 ]

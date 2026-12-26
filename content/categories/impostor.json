@@ -45,7 +45,7 @@
     "id": "global_movies_tv",
     "name_en": "Global Movies & TV",
     "sort_order": 70,
-    "active": false,
+    "active": true,
     "name_am": "ዓለም አቀፍ ፊልም እና ቲቪ"
   },
   {

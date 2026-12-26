@@ -26,6 +26,7 @@ const SPLIT_IDS: Record<EntertainmentGameId, string[]> = {
     'ethiopian_music',
     'ethiopian_movies_tv',
     'global_music',
+    'global_movies_tv',
   ],
   quiz: [
     'ethiopian_music',

@@ -6189,7 +6189,7 @@
     "source_url": null,
     "source_license": null,
     "verified_at": null,
-    "active": true,
+    "active": false,
     "id": "quiz_pub_005",
     "question_en": "What is the longest-running animated TV series in the United States?",
     "correct_answer_en": "The Simpsons",
@@ -7790,7 +7790,7 @@
     "source_url": null,
     "source_license": null,
     "verified_at": null,
-    "active": true,
+    "active": false,
     "id": "quiz_pub_086",
     "question_en": "Which animated show with a yellow family started in 1989?",
     "correct_answer_en": "The Simpsons",
@@ -10244,7 +10244,7 @@
     "explanation_en": "The \"Star Wars\" films open with the words \"A long time ago in a galaxy far, far away.\"",
     "category_id": "global_movies_tv",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -10266,7 +10266,7 @@
     "explanation_en": "Woody is a pull-string cowboy doll in \"Toy Story.\"",
     "category_id": "global_movies_tv",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -10420,7 +10420,7 @@
     "explanation_en": "Tom Hanks plays the title character who delivers the famous line in \"Forrest Gump.\"",
     "category_id": "global_movies_tv",
     "difficulty": "easy",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -14931,7 +14931,7 @@
       "Stray Kids"
     ],
     "explanation_en": "RM, Jin, and Jungkook are three of the seven members of BTS.",
-    "category_id": "global_movies_tv",
+    "category_id": "global_music",
     "difficulty": "medium",
     "active": true,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
@@ -15101,7 +15101,7 @@
     "explanation_en": "Stranger Things follows supernatural events around Hawkins, Indiana, during the 1980s.",
     "category_id": "global_movies_tv",
     "difficulty": "medium",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -15185,7 +15185,7 @@
     "explanation_en": "Elsa performs Let It Go in Disney's Frozen.",
     "category_id": "global_movies_tv",
     "difficulty": "medium",
-    "active": true,
+    "active": false,
     "source_name": "SmallPPT — 500+ Trivia Questions With Answers",
     "source_url": "https://smallppt.com/blog/basics/trivia-questions-with-answers",
     "source_license": null,
@@ -19228,7 +19228,7 @@
       "film"
     ],
     "category_id": "global_movies_tv",
-    "active": true,
+    "active": false,
     "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
     "source_url": null,
     "source_license": null,
@@ -19489,14 +19489,14 @@
   },
   {
     "id": "quiz_movies_029",
-    "question_en": "In 'Friends', who accidentally reveals that Ross is the father of Rachel's baby?",
+    "question_en": "What item leads the group to figure out who fathered Rachel’s baby in Friends?",
     "correct_answer_en": "A red sweater",
     "incorrect_answers_en": [
       "A pregnancy test",
       "A wedding invitation",
       "A photograph"
     ],
-    "explanation_en": "The mysterious red sweater reveals Ross's connection to Rachel.",
+    "explanation_en": "Ross recognizes the sweater as his own.",
     "difficulty": "hard",
     "tags": [
       "entertainment",
@@ -19505,8 +19505,8 @@
     ],
     "category_id": "global_movies_tv",
     "active": true,
-    "source_name": "AFI / EBS / Kana / Ethiopian film & TV listings",
-    "source_url": null,
+    "source_name": "Friends official channel",
+    "source_url": "https://www.youtube.com/watch?v=LJGvvlA_sd8",
     "source_license": null,
     "verified_at": "2026-11-02"
   },
@@ -22315,6 +22315,468 @@
     ],
     "source_name": "Capital Newspaper",
     "source_url": "https://capitalethiopia.com/2026/02/01/keepers-of-the-laugh-in-classic-contemporary-architecture-of-ethiopian-comedy/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_001",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "In Home Alone, where is Kevin's family flying when they leave him behind?",
+    "correct_answer_en": "Paris",
+    "incorrect_answers_en": [
+      "London",
+      "Rome",
+      "New York"
+    ],
+    "explanation_en": "The McCallisters are heading to Paris for Christmas when Kevin is left at home.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_002",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What kind of business does the family in The Godfather use as its legitimate front?",
+    "correct_answer_en": "Olive oil importing",
+    "incorrect_answers_en": [
+      "Wine making",
+      "Hotel management",
+      "Construction"
+    ],
+    "explanation_en": "Genco Pura Olive Oil is the Corleone family’s legitimate front.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Smithsonian Magazine",
+    "source_url": "https://www.smithsonianmag.com/travel/a-guide-to-the-godfather-filming-locations-in-new-york-city-180979785/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_003",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which sport is at the center of Dangal?",
+    "correct_answer_en": "Wrestling",
+    "incorrect_answers_en": [
+      "Boxing",
+      "Weightlifting",
+      "Athletics"
+    ],
+    "explanation_en": "Mahavir trains his daughters Geeta and Babita to compete on the wrestling mat.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Dangal film credits",
+    "source_url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_004",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What career does Mike Ross pursue without the required degree in Suits?",
+    "correct_answer_en": "Law",
+    "incorrect_answers_en": [
+      "Advertising",
+      "Finance",
+      "Journalism"
+    ],
+    "explanation_en": "Mike joins a New York law firm despite lacking a law degree.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_005",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What type of business employs most of the main characters in the US version of The Office?",
+    "correct_answer_en": "Paper supplier",
+    "incorrect_answers_en": [
+      "Insurance agency",
+      "Office furniture retailer",
+      "Printing company"
+    ],
+    "explanation_en": "Dunder Mifflin sells paper, and the show follows its Scranton branch.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_006",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which instrument does Zack play in the band in School of Rock?",
+    "correct_answer_en": "Guitar",
+    "incorrect_answers_en": [
+      "Keyboard",
+      "Drums",
+      "Bass"
+    ],
+    "explanation_en": "Zack plays lead guitar.",
+    "difficulty": "easy",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_007",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What does Maximus do before he is forced into the arena in Gladiator?",
+    "correct_answer_en": "Commands a Roman army",
+    "incorrect_answers_en": [
+      "Serves as a senator",
+      "Trains gladiators",
+      "Guards the palace"
+    ],
+    "explanation_en": "Maximus begins the film as a Roman general.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_008",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What kind of facility is The Continental in John Wick?",
+    "correct_answer_en": "Hotel",
+    "incorrect_answers_en": [
+      "Bank",
+      "Private hospital",
+      "Restaurant"
+    ],
+    "explanation_en": "The Continental offers assassins lodging and forbids business on its grounds.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_009",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What do the first Money Heist robbers plan to do inside the Royal Mint?",
+    "correct_answer_en": "Print money",
+    "incorrect_answers_en": [
+      "Steal gold reserves",
+      "Exchange counterfeit bonds",
+      "Empty safe-deposit boxes"
+    ],
+    "explanation_en": "The crew plans to manufacture banknotes at the mint.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Netflix Tudum",
+    "source_url": "https://www.netflix.com/tudum/articles/money-heist-plot-fact-check-sara-solomando",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_010",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "What was Oppenheimer’s job at the Los Alamos laboratory in the film?",
+    "correct_answer_en": "Scientific director",
+    "incorrect_answers_en": [
+      "Chief military commander",
+      "Lead pilot",
+      "Facility architect"
+    ],
+    "explanation_en": "He leads the laboratory’s scientific work.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_011",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Where does Lightning McQueen get stranded in Cars?",
+    "correct_answer_en": "Radiator Springs",
+    "incorrect_answers_en": [
+      "Hill Valley",
+      "Gravity Falls",
+      "Twin Peaks"
+    ],
+    "explanation_en": "Radiator Springs is the Route 66 town where Lightning gets stranded.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_012",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "In Ben 10, what is the name of the device that lets Ben take alien forms?",
+    "correct_answer_en": "Omnitrix",
+    "incorrect_answers_en": [
+      "Power Morpher",
+      "Arc Reactor",
+      "Digivice"
+    ],
+    "explanation_en": "Ben uses the Omnitrix to transform.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_013",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who runs the noodle shop where Po works in Kung Fu Panda?",
+    "correct_answer_en": "Mr. Ping",
+    "incorrect_answers_en": [
+      "Shifu",
+      "Oogway",
+      "Zeng"
+    ],
+    "explanation_en": "Mr. Ping runs the noodle shop and raised Po.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_014",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which Quidditch position does Harry play for Gryffindor in his first year?",
+    "correct_answer_en": "Seeker",
+    "incorrect_answers_en": [
+      "Keeper",
+      "Chaser",
+      "Beater"
+    ],
+    "explanation_en": "Harry plays Seeker for Gryffindor.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_015",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which fictional kingdom is the center of the succession conflict in Baahubali?",
+    "correct_answer_en": "Mahishmati",
+    "incorrect_answers_en": [
+      "Ayodhya",
+      "Mithila",
+      "Kalinga"
+    ],
+    "explanation_en": "The struggle for the throne of Mahishmati drives the story.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Film or series credits",
+    "source_url": null,
+    "source_license": null,
+    "verified_at": null
+  },
+  {
+    "id": "quiz_global_screen_016",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which Ottoman ruler is portrayed at the center of Magnificent Century?",
+    "correct_answer_en": "Suleiman the Magnificent",
+    "incorrect_answers_en": [
+      "Mehmed the Conqueror",
+      "Selim I",
+      "Murad III"
+    ],
+    "explanation_en": "The series follows Suleiman and the power struggles at his court.",
+    "difficulty": "medium",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Global Agency",
+    "source_url": "https://www.theglobalagency.tv/magnificent-century",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_019",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who directs Train to Busan?",
+    "correct_answer_en": "Yeon Sang-ho",
+    "incorrect_answers_en": [
+      "Bong Joon Ho",
+      "Park Chan-wook",
+      "Kim Jee-woon"
+    ],
+    "explanation_en": "Yeon Sang-ho directed the 2016 Korean film.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Korean Film Council",
+    "source_url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20156564",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_020",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who plays Jumong in the historical Korean series?",
+    "correct_answer_en": "Song Il-kook",
+    "incorrect_answers_en": [
+      "Choi Soo-jong",
+      "Lee Joon-gi",
+      "Bae Yong-joon"
+    ],
+    "explanation_en": "MBC credits Song Il-kook in the title role.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "MBC Global Media",
+    "source_url": "https://content.mbc.co.kr/english/drama/06/1670479_56065.html",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_021",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who plays Ertugrul in Diriliş: Ertuğrul?",
+    "correct_answer_en": "Engin Altan Düzyatan",
+    "incorrect_answers_en": [
+      "Burak Özçivit",
+      "Halit Ergenç",
+      "Kenan İmirzalıoğlu"
+    ],
+    "explanation_en": "TRT credits Engin Altan Düzyatan as Ertuğrul Bey.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "TRT 1",
+    "source_url": "https://www.trt1.com.tr/diziler/dirilis-ertugrul",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_022",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Which actor plays the adult son in the central Kim family in Parasite?",
+    "correct_answer_en": "Choi Woo-shik",
+    "incorrect_answers_en": [
+      "Park Seo-joon",
+      "Lee Sun-kyun",
+      "Song Kang-ho"
+    ],
+    "explanation_en": "Choi Woo-shik plays Ki-woo, the son who takes a tutoring job with the Park family.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "TIFF cast and crew Q&A",
+    "source_url": "https://www.youtube.com/watch?v=rnofTL3X1sA",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_023",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who directed 3 Idiots?",
+    "correct_answer_en": "Rajkumar Hirani",
+    "incorrect_answers_en": [
+      "Karan Johar",
+      "Farhan Akhtar",
+      "Sanjay Leela Bhansali"
+    ],
+    "explanation_en": "Rajkumar Hirani directed the film about Rancho and his engineering classmates.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Vidhu Vinod Chopra Films",
+    "source_url": "https://vinodchoprafilms.com/movies/3-idiots/",
+    "source_license": null,
+    "verified_at": "2026-12-26"
+  },
+  {
+    "id": "quiz_global_screen_024",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "question_en": "Who directed Dangal?",
+    "correct_answer_en": "Nitesh Tiwari",
+    "incorrect_answers_en": [
+      "Kabir Khan",
+      "Ashutosh Gowariker",
+      "Rakeysh Omprakash Mehra"
+    ],
+    "explanation_en": "Nitesh Tiwari directed the film about the Phogat wrestling family.",
+    "difficulty": "hard",
+    "tags": [
+      "entertainment"
+    ],
+    "source_name": "Dangal film credits",
+    "source_url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
     "source_license": null,
     "verified_at": "2026-12-26"
   }

@@ -9000,13 +9000,14 @@
     "id": "taboo_cur_018",
     "target_en": "Spider-Man",
     "forbidden_en": [
+      "Peter Parker",
       "web",
-      "hero",
-      "Marvel",
-      "Peter"
+      "wall-crawling",
+      "Green Goblin",
+      "Queens"
     ],
     "difficulty": "easy",
-    "category_id": "entertainment_pop_culture",
+    "category_id": "global_movies_tv",
     "content_level": "family",
     "active": true
   },
@@ -11840,6 +11841,1491 @@
       "stage"
     ],
     "content_level": "family",
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_001",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Fast & Furious",
+    "forbidden_en": [
+      "Dominic Toretto",
+      "street racing",
+      "NOS",
+      "Vin Diesel",
+      "heist"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_002",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Harry Potter",
+    "forbidden_en": [
+      "Hogwarts",
+      "wand",
+      "Voldemort",
+      "scar",
+      "Quidditch"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_003",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "John Wick",
+    "forbidden_en": [
+      "Continental",
+      "Keanu Reeves",
+      "assassin",
+      "dog",
+      "pencil"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_004",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Mission: Impossible",
+    "forbidden_en": [
+      "Ethan Hunt",
+      "Tom Cruise",
+      "IMF",
+      "masks",
+      "self-destruct"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_005",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Avengers",
+    "forbidden_en": [
+      "Iron Man",
+      "Captain America",
+      "Thor",
+      "Loki",
+      "New York"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_007",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Batman",
+    "forbidden_en": [
+      "Bruce Wayne",
+      "Gotham",
+      "Joker",
+      "Alfred",
+      "cape"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_008",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Matrix",
+    "forbidden_en": [
+      "Neo",
+      "Morpheus",
+      "red pill",
+      "simulation",
+      "Agent Smith"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_009",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Avatar",
+    "forbidden_en": [
+      "Pandora",
+      "Na’vi",
+      "Jake Sully",
+      "blue",
+      "James Cameron"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_010",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Gladiator",
+    "forbidden_en": [
+      "Maximus",
+      "Commodus",
+      "Rome",
+      "Russell Crowe",
+      "Colosseum"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_011",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Hunger Games",
+    "forbidden_en": [
+      "Katniss",
+      "Panem",
+      "District 12",
+      "tribute",
+      "bow"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_012",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Pirates of the Caribbean",
+    "forbidden_en": [
+      "Jack Sparrow",
+      "Black Pearl",
+      "Davy Jones",
+      "treasure",
+      "Johnny Depp"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_013",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Lord of the Rings",
+    "forbidden_en": [
+      "Frodo",
+      "Mordor",
+      "Gandalf",
+      "Mount Doom",
+      "Fellowship"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_014",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Transformers",
+    "forbidden_en": [
+      "Optimus Prime",
+      "Megatron",
+      "Autobots",
+      "vehicles",
+      "robots"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_015",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jurassic Park",
+    "forbidden_en": [
+      "dinosaurs",
+      "island",
+      "amber",
+      "Spielberg",
+      "theme park"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_016",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Karate Kid",
+    "forbidden_en": [
+      "Daniel LaRusso",
+      "Miyagi",
+      "Cobra Kai",
+      "tournament",
+      "crane kick"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_017",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Home Alone",
+    "forbidden_en": [
+      "Kevin McCallister",
+      "burglars",
+      "traps",
+      "Christmas",
+      "Macaulay Culkin"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_018",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Godfather",
+    "forbidden_en": [
+      "Corleone",
+      "mafia",
+      "Marlon Brando",
+      "Sicily",
+      "family business"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_019",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Black Panther",
+    "forbidden_en": [
+      "Wakanda",
+      "T’Challa",
+      "vibranium",
+      "Killmonger",
+      "Chadwick Boseman"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_020",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Rush Hour",
+    "forbidden_en": [
+      "Jackie Chan",
+      "Chris Tucker",
+      "detective",
+      "Los Angeles",
+      "kidnapping"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_021",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Hangover",
+    "forbidden_en": [
+      "Las Vegas",
+      "bachelor party",
+      "missing groom",
+      "tiger",
+      "Bradley Cooper"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_022",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Inception",
+    "forbidden_en": [
+      "dreams",
+      "spinning top",
+      "Cobb",
+      "Nolan",
+      "subconscious"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_023",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Interstellar",
+    "forbidden_en": [
+      "Cooper",
+      "wormhole",
+      "time dilation",
+      "cornfield",
+      "Nolan"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_024",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Dark Knight",
+    "forbidden_en": [
+      "Joker",
+      "Gotham",
+      "Harvey Dent",
+      "Heath Ledger",
+      "Batman"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_025",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jumanji",
+    "forbidden_en": [
+      "jungle",
+      "board game",
+      "dice",
+      "Robin Williams",
+      "stampede"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_026",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Barbie",
+    "forbidden_en": [
+      "Ken",
+      "doll",
+      "pink",
+      "Margot Robbie",
+      "Mattel"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_027",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Oppenheimer",
+    "forbidden_en": [
+      "Manhattan Project",
+      "Los Alamos",
+      "atomic bomb",
+      "Cillian Murphy",
+      "Nolan"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_028",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Conjuring",
+    "forbidden_en": [
+      "Warrens",
+      "haunted farmhouse",
+      "possession",
+      "James Wan",
+      "paranormal"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_029",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Shawshank Redemption",
+    "forbidden_en": [
+      "Andy Dufresne",
+      "Red",
+      "prison",
+      "tunnel",
+      "Morgan Freeman"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_030",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Forrest Gump",
+    "forbidden_en": [
+      "Tom Hanks",
+      "Jenny",
+      "running",
+      "shrimp boat",
+      "chocolates"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_031",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Prison Break",
+    "forbidden_en": [
+      "Michael Scofield",
+      "Lincoln Burrows",
+      "Fox River",
+      "tattoo",
+      "escape"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_032",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Breaking Bad",
+    "forbidden_en": [
+      "Walter White",
+      "Jesse Pinkman",
+      "chemistry teacher",
+      "Albuquerque",
+      "Heisenberg"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_033",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Game of Thrones",
+    "forbidden_en": [
+      "Westeros",
+      "Iron Throne",
+      "dragons",
+      "Stark",
+      "Lannister"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_034",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Money Heist",
+    "forbidden_en": [
+      "Professor",
+      "red jumpsuits",
+      "Royal Mint",
+      "Dalí masks",
+      "Tokyo"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_035",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Squid Game",
+    "forbidden_en": [
+      "Gi-hun",
+      "red light green light",
+      "numbered tracksuits",
+      "prize money",
+      "South Korea"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_036",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Stranger Things",
+    "forbidden_en": [
+      "Eleven",
+      "Hawkins",
+      "Upside Down",
+      "Demogorgon",
+      "waffles"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_037",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Friends",
+    "forbidden_en": [
+      "Central Perk",
+      "Rachel",
+      "Ross",
+      "Monica",
+      "sitcom"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_038",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Walking Dead",
+    "forbidden_en": [
+      "Rick Grimes",
+      "walkers",
+      "Daryl Dixon",
+      "apocalypse",
+      "sheriff"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_039",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Peaky Blinders",
+    "forbidden_en": [
+      "Tommy Shelby",
+      "Birmingham",
+      "flat caps",
+      "Cillian Murphy",
+      "gang"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_040",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Blacklist",
+    "forbidden_en": [
+      "Raymond Reddington",
+      "Elizabeth Keen",
+      "FBI",
+      "James Spader",
+      "fugitives"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_041",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Suits",
+    "forbidden_en": [
+      "Harvey Specter",
+      "Mike Ross",
+      "lawyer",
+      "Manhattan",
+      "law firm"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_042",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Boys",
+    "forbidden_en": [
+      "Homelander",
+      "Vought",
+      "Butcher",
+      "Compound V",
+      "superheroes"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_043",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Wednesday",
+    "forbidden_en": [
+      "Addams",
+      "Nevermore",
+      "Thing",
+      "Jenna Ortega",
+      "Enid"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_044",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Narcos",
+    "forbidden_en": [
+      "Pablo Escobar",
+      "Medellín",
+      "DEA",
+      "Colombia",
+      "Wagner Moura"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_045",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Last of Us",
+    "forbidden_en": [
+      "Joel",
+      "Ellie",
+      "Cordyceps",
+      "Fireflies",
+      "Pedro Pascal"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_046",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Vikings",
+    "forbidden_en": [
+      "Ragnar",
+      "Lagertha",
+      "longships",
+      "Kattegat",
+      "Norse"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_047",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Office",
+    "forbidden_en": [
+      "Dunder Mifflin",
+      "Michael Scott",
+      "Scranton",
+      "paper",
+      "mockumentary"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_048",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Lost",
+    "forbidden_en": [
+      "Oceanic 815",
+      "plane crash",
+      "island",
+      "hatch",
+      "smoke monster"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_049",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Merlin",
+    "forbidden_en": [
+      "Camelot",
+      "Arthur",
+      "magic",
+      "Gaius",
+      "Uther"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_050",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Vampire Diaries",
+    "forbidden_en": [
+      "Mystic Falls",
+      "Elena",
+      "Damon",
+      "Stefan",
+      "blood"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_051",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Supernatural",
+    "forbidden_en": [
+      "Winchester",
+      "brothers",
+      "Impala",
+      "demons",
+      "Castiel"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_052",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Smallville",
+    "forbidden_en": [
+      "Clark Kent",
+      "Kansas",
+      "Lex Luthor",
+      "kryptonite",
+      "farm"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_053",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Lucifer",
+    "forbidden_en": [
+      "Morningstar",
+      "Chloe Decker",
+      "Los Angeles",
+      "devil",
+      "nightclub"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_054",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "The Lion King",
+    "forbidden_en": [
+      "Simba",
+      "Mufasa",
+      "Scar",
+      "Pride Rock",
+      "Timon"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_055",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Shrek",
+    "forbidden_en": [
+      "ogre",
+      "Donkey",
+      "Fiona",
+      "swamp",
+      "Farquaad"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_056",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Madagascar",
+    "forbidden_en": [
+      "zoo",
+      "Alex",
+      "Marty",
+      "penguins",
+      "island"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_057",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kung Fu Panda",
+    "forbidden_en": [
+      "Po",
+      "Shifu",
+      "Dragon Warrior",
+      "noodle shop",
+      "Tai Lung"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_058",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Frozen",
+    "forbidden_en": [
+      "Elsa",
+      "Anna",
+      "Olaf",
+      "Arendelle",
+      "ice"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_059",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Toy Story",
+    "forbidden_en": [
+      "Woody",
+      "Buzz Lightyear",
+      "Andy",
+      "Pixar",
+      "playroom"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_060",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Finding Nemo",
+    "forbidden_en": [
+      "Marlin",
+      "Dory",
+      "clownfish",
+      "Sydney",
+      "dentist"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_061",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ice Age",
+    "forbidden_en": [
+      "Manny",
+      "Sid",
+      "Diego",
+      "mammoth",
+      "acorn"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_062",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Tom and Jerry",
+    "forbidden_en": [
+      "cat",
+      "mouse",
+      "chase",
+      "cheese",
+      "cartoon"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_063",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "SpongeBob SquarePants",
+    "forbidden_en": [
+      "Bikini Bottom",
+      "Krusty Krab",
+      "Patrick",
+      "pineapple",
+      "Squidward"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_064",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Minions",
+    "forbidden_en": [
+      "yellow",
+      "Gru",
+      "goggles",
+      "bananas",
+      "Despicable Me"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_065",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ratatouille",
+    "forbidden_en": [
+      "Remy",
+      "Paris",
+      "chef",
+      "Linguini",
+      "rat"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_066",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Cars",
+    "forbidden_en": [
+      "Lightning McQueen",
+      "Mater",
+      "Radiator Springs",
+      "Pixar",
+      "racing"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_067",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ben 10",
+    "forbidden_en": [
+      "Omnitrix",
+      "aliens",
+      "Gwen",
+      "Grandpa Max",
+      "watch"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_068",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Naruto",
+    "forbidden_en": [
+      "ninja",
+      "Uzumaki",
+      "Hidden Leaf",
+      "Sasuke",
+      "Hokage"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_069",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "3 Idiots",
+    "forbidden_en": [
+      "Rancho",
+      "engineering",
+      "Aamir Khan",
+      "college",
+      "classmates"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_070",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Dangal",
+    "forbidden_en": [
+      "wrestling",
+      "Phogat",
+      "Aamir Khan",
+      "daughters",
+      "mat"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_071",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "My Name Is Khan",
+    "forbidden_en": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Rizvan",
+      "United States",
+      "journey"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_072",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kuch Kuch Hota Hai",
+    "forbidden_en": [
+      "Rahul",
+      "Anjali",
+      "Tina",
+      "Shah Rukh Khan",
+      "Kajol"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_073",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Baahubali",
+    "forbidden_en": [
+      "Mahishmati",
+      "Prabhas",
+      "Kattappa",
+      "throne",
+      "waterfall"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_074",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Parasite",
+    "forbidden_en": [
+      "Bong Joon Ho",
+      "Seoul",
+      "basement",
+      "Kim family",
+      "Oscar"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_075",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Train to Busan",
+    "forbidden_en": [
+      "zombies",
+      "passengers",
+      "Gong Yoo",
+      "father",
+      "South Korea"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_076",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jumong",
+    "forbidden_en": [
+      "Goguryeo",
+      "archery",
+      "Song Il-kook",
+      "Sosuhno",
+      "historical drama"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_077",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Magnificent Century",
+    "forbidden_en": [
+      "Suleiman",
+      "Hürrem",
+      "Ottoman",
+      "palace",
+      "dynasty"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_078",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Ertugrul",
+    "forbidden_en": [
+      "Kayı",
+      "Engin Altan Düzyatan",
+      "Halime",
+      "Osman",
+      "tribe"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_079",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Brad Pitt",
+    "forbidden_en": [
+      "Fight Club",
+      "Ocean’s Eleven",
+      "Tyler Durden",
+      "Troy",
+      "Achilles"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_080",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Morgan Freeman",
+    "forbidden_en": [
+      "Shawshank",
+      "Red",
+      "Se7en",
+      "detective",
+      "Million Dollar Baby"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_081",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Samuel L. Jackson",
+    "forbidden_en": [
+      "Nick Fury",
+      "Pulp Fiction",
+      "Jules",
+      "Mace Windu",
+      "purple lightsaber"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_082",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Denzel Washington",
+    "forbidden_en": [
+      "Training Day",
+      "Alonzo",
+      "Equalizer",
+      "Malcolm X",
+      "Glory"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_083",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Kevin Hart",
+    "forbidden_en": [
+      "stand-up",
+      "Jumanji",
+      "Moose Finbar",
+      "Ride Along",
+      "Ice Cube"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_084",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Vin Diesel",
+    "forbidden_en": [
+      "Dom",
+      "Fast & Furious",
+      "Groot",
+      "Riddick",
+      "racing"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_085",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jason Statham",
+    "forbidden_en": [
+      "Transporter",
+      "Frank Martin",
+      "Crank",
+      "The Meg",
+      "shark"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_086",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Keanu Reeves",
+    "forbidden_en": [
+      "Neo",
+      "John Wick",
+      "Matrix",
+      "Speed",
+      "bus"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_087",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Johnny Depp",
+    "forbidden_en": [
+      "Jack Sparrow",
+      "Edward Scissorhands",
+      "Willy Wonka",
+      "Pirates",
+      "Mad Hatter"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_088",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jim Carrey",
+    "forbidden_en": [
+      "Mask",
+      "Ace Ventura",
+      "Truman",
+      "Grinch",
+      "rubber face"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_089",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Rowan Atkinson",
+    "forbidden_en": [
+      "Mr. Bean",
+      "Blackadder",
+      "Johnny English",
+      "Teddy",
+      "Mini"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_091",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Robert Downey Jr.",
+    "forbidden_en": [
+      "Iron Man",
+      "Tony Stark",
+      "Sherlock Holmes",
+      "Marvel",
+      "Oppenheimer"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_094",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Tom Holland",
+    "forbidden_en": [
+      "Peter Parker",
+      "Uncharted",
+      "Nathan Drake",
+      "ballet",
+      "Marvel"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_095",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Christian Bale",
+    "forbidden_en": [
+      "Batman",
+      "Bruce Wayne",
+      "American Psycho",
+      "Patrick Bateman",
+      "The Fighter"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_097",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Sylvester Stallone",
+    "forbidden_en": [
+      "Rocky",
+      "Rambo",
+      "boxing",
+      "Philadelphia",
+      "Expendables"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_098",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Arnold Schwarzenegger",
+    "forbidden_en": [
+      "Terminator",
+      "Predator",
+      "Conan",
+      "bodybuilding",
+      "California"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_099",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Bruce Lee",
+    "forbidden_en": [
+      "Enter the Dragon",
+      "Jeet Kune Do",
+      "nunchaku",
+      "Green Hornet",
+      "Kato"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_103",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Aamir Khan",
+    "forbidden_en": [
+      "Rancho",
+      "3 Idiots",
+      "Dangal",
+      "wrestling",
+      "Lagaan"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_106",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Jennifer Aniston",
+    "forbidden_en": [
+      "Rachel Green",
+      "Friends",
+      "Central Perk",
+      "Morning Show",
+      "Alex Levy"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_108",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Emma Watson",
+    "forbidden_en": [
+      "Hermione",
+      "Hogwarts",
+      "Harry Potter",
+      "Belle",
+      "Beauty and the Beast"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_110",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Margot Robbie",
+    "forbidden_en": [
+      "Barbie",
+      "Harley Quinn",
+      "I Tonya",
+      "skating",
+      "pink"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "taboo_global_screen_111",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "target_en": "Zendaya",
+    "forbidden_en": [
+      "Rue",
+      "Euphoria",
+      "MJ",
+      "Chani",
+      "Dune"
+    ],
     "difficulty": "medium"
   }
 ]

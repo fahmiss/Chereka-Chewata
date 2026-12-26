@@ -19,7 +19,8 @@ _Last updated: 2026-12-26._
 - [x] Import and validate the Ethiopian Music batch
 - [x] Import and validate 60 Ethiopian Celebrities & Influencers cards across five games
 - [ ] Expand Ethiopian Celebrities & Influencers in Bomb before enabling the category
-- [ ] Expand Global Movies & TV, Global Music, and Global Celebrities & Influencers
+- [x] Import and validate the Global Movies & TV expansion
+- [ ] Expand Global Music and Global Celebrities & Influencers
 - [ ] Deploy and playtest the entertainment expansion
 
 ### Playtest fixes (2026-12-25)

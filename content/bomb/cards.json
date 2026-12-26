@@ -1870,5 +1870,103 @@
     "active": true,
     "prompt_en": "Name Ethiopian female content creators",
     "content_level": "family"
+  },
+  {
+    "id": "bomb_global_screen_001",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name animated feature films"
+  },
+  {
+    "id": "bomb_global_screen_002",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name actors who have played Batman"
+  },
+  {
+    "id": "bomb_global_screen_003",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name characters from the Harry Potter films"
+  },
+  {
+    "id": "bomb_global_screen_004",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name films about aliens"
+  },
+  {
+    "id": "bomb_global_screen_005",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name films featuring time travel"
+  },
+  {
+    "id": "bomb_global_screen_006",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name films set largely in space"
+  },
+  {
+    "id": "bomb_global_screen_007",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name films in which a team plans a heist"
+  },
+  {
+    "id": "bomb_global_screen_008",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name films about sports or athletes"
+  },
+  {
+    "id": "bomb_global_screen_009",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name movies that take place at a school or university"
+  },
+  {
+    "id": "bomb_global_screen_010",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name Indian films"
+  },
+  {
+    "id": "bomb_global_screen_011",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name South Korean films or series"
+  },
+  {
+    "id": "bomb_global_screen_012",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name Turkish television series"
+  },
+  {
+    "id": "bomb_global_screen_013",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name sitcoms set mainly around a workplace"
+  },
+  {
+    "id": "bomb_global_screen_014",
+    "category_id": "global_movies_tv",
+    "active": true,
+    "content_level": "family",
+    "prompt_en": "Name television detective or crime series"
   }
 ]

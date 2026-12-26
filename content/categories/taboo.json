@@ -42,6 +42,13 @@
     "name_am": "ዓለም አቀፍ ሙዚቃ"
   },
   {
+    "id": "global_movies_tv",
+    "name_en": "Global Movies & TV",
+    "sort_order": 65,
+    "active": true,
+    "name_am": "ዓለም አቀፍ ፊልም እና ቲቪ"
+  },
+  {
     "id": "everyday_life",
     "name_en": "Everyday Life",
     "sort_order": 70,
